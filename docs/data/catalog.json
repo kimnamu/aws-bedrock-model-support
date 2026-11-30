@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-28T16:36:49Z",
+ "generated_at": "2026-11-30T08:36:55Z",
  "models": {
   "amazon.nova-2-5-sonic": {
    "batch": false,
@@ -8735,9 +8735,9 @@
    "customization": [],
    "default_max_tokens": null,
    "documents": [],
-   "eol": "2026-11-30T08:00:00Z",
-   "extended": "2026-08-29T08:00:00Z",
-   "family": "Marengo",
+   "eol": null,
+   "extended": null,
+   "family": null,
    "guardrails": false,
    "images": [],
    "input": [
@@ -8746,7 +8746,7 @@
     "SPEECH",
     "VIDEO"
    ],
-   "legacy": "2026-05-29T08:00:00Z",
+   "legacy": null,
    "max_tokens": null,
    "name": "Marengo Embed v2.7",
    "no_sampling": false,
@@ -8766,17 +8766,17 @@
    "reasoning_levels": [],
    "regions": {
     "ap-northeast-2": [
-     "INFERENCE_PROFILE"
+     "ON_DEMAND"
     ],
     "eu-west-1": [
-     "INFERENCE_PROFILE"
+     "ON_DEMAND"
     ],
     "us-east-1": [
-     "INFERENCE_PROFILE"
+     "ON_DEMAND"
     ]
    },
-   "released": "2025-07-15T00:00:00Z",
-   "status": "LEGACY",
+   "released": "2025-07-15T08:00:00Z",
+   "status": "ACTIVE",
    "streaming": false,
    "system_role": null,
    "videos": []
