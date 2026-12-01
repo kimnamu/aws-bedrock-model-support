@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T18:36:59Z",
+ "generated_at": "2026-12-01T19:36:59Z",
  "models": {
   "amazon.ergo-1.0": {
    "batch": true,
@@ -92,7 +92,7 @@
      "INFERENCE_PROFILE"
     ]
    },
-   "released": "2026-12-01T10:00:00Z",
+   "released": "2026-12-01T17:30:00Z",
    "status": "ACTIVE",
    "streaming": true,
    "system_role": true,
