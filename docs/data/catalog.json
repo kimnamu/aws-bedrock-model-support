@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T17:36:58Z",
+ "generated_at": "2026-12-01T18:36:59Z",
  "models": {
   "amazon.ergo-1.0": {
    "batch": true,
@@ -40,10 +40,52 @@
     "max"
    ],
    "regions": {
+    "ap-northeast-1": [
+     "INFERENCE_PROFILE"
+    ],
+    "ap-northeast-2": [
+     "INFERENCE_PROFILE"
+    ],
+    "ap-northeast-3": [
+     "INFERENCE_PROFILE"
+    ],
+    "ap-south-1": [
+     "INFERENCE_PROFILE"
+    ],
+    "ap-southeast-1": [
+     "INFERENCE_PROFILE"
+    ],
+    "ap-southeast-2": [
+     "INFERENCE_PROFILE"
+    ],
+    "ca-central-1": [
+     "INFERENCE_PROFILE"
+    ],
+    "eu-central-1": [
+     "INFERENCE_PROFILE"
+    ],
+    "eu-north-1": [
+     "INFERENCE_PROFILE"
+    ],
+    "eu-west-1": [
+     "INFERENCE_PROFILE"
+    ],
+    "eu-west-2": [
+     "INFERENCE_PROFILE"
+    ],
+    "eu-west-3": [
+     "INFERENCE_PROFILE"
+    ],
+    "sa-east-1": [
+     "INFERENCE_PROFILE"
+    ],
     "us-east-1": [
      "INFERENCE_PROFILE"
     ],
     "us-east-2": [
+     "INFERENCE_PROFILE"
+    ],
+    "us-west-1": [
      "INFERENCE_PROFILE"
     ],
     "us-west-2": [
@@ -10663,7 +10705,21 @@
    "from": [
     "us-east-1",
     "us-east-2",
-    "us-west-2"
+    "us-west-1",
+    "us-west-2",
+    "ca-central-1",
+    "sa-east-1",
+    "eu-central-1",
+    "eu-west-1",
+    "eu-west-2",
+    "eu-west-3",
+    "eu-north-1",
+    "ap-northeast-1",
+    "ap-northeast-2",
+    "ap-northeast-3",
+    "ap-south-1",
+    "ap-southeast-1",
+    "ap-southeast-2"
    ],
    "models": [
     "amazon.ergo-1.0"
@@ -10671,8 +10727,22 @@
    "name": "Global Amazon Ergo 1.0",
    "scope": "global",
    "to": [
+    "ap-northeast-1",
+    "ap-northeast-2",
+    "ap-northeast-3",
+    "ap-south-1",
+    "ap-southeast-1",
+    "ap-southeast-2",
+    "ca-central-1",
+    "eu-central-1",
+    "eu-north-1",
+    "eu-west-1",
+    "eu-west-2",
+    "eu-west-3",
+    "sa-east-1",
     "us-east-1",
     "us-east-2",
+    "us-west-1",
     "us-west-2"
    ]
   },
@@ -12532,6 +12602,7 @@
    "from": [
     "us-east-1",
     "us-east-2",
+    "us-west-1",
     "us-west-2"
    ],
    "models": [
