@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T08:36:55Z",
+ "generated_at": "2026-12-01T04:37:00Z",
  "models": {
   "amazon.nova-2-5-sonic": {
    "batch": false,
@@ -5600,7 +5600,6 @@
    "reasoning_field": "reasoning_config",
    "reasoning_levels": [
     "none",
-    "minimal",
     "low",
     "medium",
     "high",
