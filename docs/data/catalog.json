@@ -1,6 +1,61 @@
 {
- "generated_at": "2026-12-01T04:37:00Z",
+ "generated_at": "2026-12-01T17:36:58Z",
  "models": {
+  "amazon.ergo-1.0": {
+   "batch": true,
+   "converse": true,
+   "count_tokens": false,
+   "customization": [],
+   "default_max_tokens": null,
+   "documents": [],
+   "eol": null,
+   "extended": null,
+   "family": "Ergo",
+   "guardrails": true,
+   "images": [],
+   "input": [
+    "TEXT"
+   ],
+   "legacy": null,
+   "max_tokens": 131072,
+   "name": "Ergo 1.0",
+   "no_sampling": true,
+   "openai_chat": true,
+   "openai_responses": true,
+   "output": [
+    "TEXT"
+   ],
+   "profiles": [
+    "us.amazon.ergo-1.0",
+    "global.amazon.ergo-1.0"
+   ],
+   "prompt_caching": true,
+   "provider": "Amazon",
+   "reasoning_field": "reasoning_config",
+   "reasoning_levels": [
+    "low",
+    "medium",
+    "high",
+    "xhigh",
+    "max"
+   ],
+   "regions": {
+    "us-east-1": [
+     "INFERENCE_PROFILE"
+    ],
+    "us-east-2": [
+     "INFERENCE_PROFILE"
+    ],
+    "us-west-2": [
+     "INFERENCE_PROFILE"
+    ]
+   },
+   "released": "2026-12-01T10:00:00Z",
+   "status": "ACTIVE",
+   "streaming": true,
+   "system_role": true,
+   "videos": []
+  },
   "amazon.nova-2-5-sonic": {
    "batch": false,
    "converse": false,
@@ -10604,6 +10659,23 @@
     "eu-west-3"
    ]
   },
+  "global.amazon.ergo-1.0": {
+   "from": [
+    "us-east-1",
+    "us-east-2",
+    "us-west-2"
+   ],
+   "models": [
+    "amazon.ergo-1.0"
+   ],
+   "name": "Global Amazon Ergo 1.0",
+   "scope": "global",
+   "to": [
+    "us-east-1",
+    "us-east-2",
+    "us-west-2"
+   ]
+  },
   "global.amazon.nova-2-lite-v1:0": {
    "from": [
     "us-east-1",
@@ -12454,6 +12526,24 @@
    "to": [
     "ap-northeast-1",
     "ap-northeast-3"
+   ]
+  },
+  "us.amazon.ergo-1.0": {
+   "from": [
+    "us-east-1",
+    "us-east-2",
+    "us-west-2"
+   ],
+   "models": [
+    "amazon.ergo-1.0"
+   ],
+   "name": "US Amazon Ergo 1.0",
+   "scope": "us",
+   "to": [
+    "us-east-1",
+    "us-east-2",
+    "us-west-1",
+    "us-west-2"
    ]
   },
   "us.amazon.nova-2-lite-v1:0": {
