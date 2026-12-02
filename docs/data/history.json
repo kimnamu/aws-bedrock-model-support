@@ -1,6 +1,6 @@
 {
 "baseline": "2026-01-26T13:20Z",
-"last_commit": "e220374bc9e45a3a7c6d467818da3e165d5062a2",
+"last_commit": "ce39fc42dd0d4e463788c25bfd5ccfabb06017c9",
 "events": [
 {
 "t": "2026-02-03T03:10Z",
@@ -3391,6 +3391,15 @@
 "us-west-2"
 ],
 "removed": []
+},
+{
+"t": "2026-12-02T17:10Z",
+"model": "amazon.ergo-1.0",
+"provider": "Amazon",
+"added": [],
+"removed": [
+"us-east-1"
+]
 }
 ]
 }
