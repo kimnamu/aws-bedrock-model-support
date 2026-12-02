@@ -1,6 +1,6 @@
 {
 "baseline": "2026-01-26T13:20Z",
-"last_commit": "ce39fc42dd0d4e463788c25bfd5ccfabb06017c9",
+"last_commit": "0c1e00d7d50f4a78ac3c9d0bd24b9c0b6c9241ae",
 "events": [
 {
 "t": "2026-02-03T03:10Z",
@@ -3399,6 +3399,27 @@
 "added": [],
 "removed": [
 "us-east-1"
+]
+},
+{
+"t": "2026-12-02T18:11Z",
+"model": "amazon.ergo-1.0",
+"provider": "Amazon",
+"added": [],
+"removed": [
+"ap-northeast-1",
+"ap-northeast-2",
+"ap-south-1",
+"ap-southeast-1",
+"ap-southeast-2",
+"ca-central-1",
+"eu-central-1",
+"eu-west-1",
+"eu-west-2",
+"eu-west-3",
+"sa-east-1",
+"us-east-2",
+"us-west-2"
 ]
 }
 ]
