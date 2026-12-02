@@ -14,13 +14,13 @@ Track AWS Bedrock model availability across regions.
 
 | UTC | PST (US West) | KST (Korea) |
 |:---:|:---:|:---:|
-| 2026-12-02 17:10 | 2026-12-02 09:10 | 2026-12-03 02:10 |
+| 2026-12-02 18:10 | 2026-12-02 10:10 | 2026-12-03 03:10 |
 
 ## Table of Contents
 
 | Provider | Models | Regions |
 |:---------|-------:|--------:|
-| [Amazon](#amazon) | 23 | 14 |
+| [Amazon](#amazon) | 22 | 14 |
 | [Anthropic](#anthropic) | 16 | 14 |
 | [Cohere](#cohere) | 6 | 14 |
 | [DeepSeek](#deepseek) | 3 | 8 |
@@ -42,7 +42,7 @@ Track AWS Bedrock model availability across regions.
 ---
 
 <details>
-<summary><h3 id="amazon">Amazon (23 models, 14 regions)</h3></summary>
+<summary><h3 id="amazon">Amazon (22 models, 14 regions)</h3></summary>
 
 | Model | us-east-1 | us-east-2 | us-west-2 | ca-central-1 | eu-central-1 | eu-west-1 | eu-west-2 | eu-west-3 | ap-northeast-1 | ap-northeast-2 | ap-southeast-1 | ap-southeast-2 | ap-south-1 | sa-east-1 |
 |:------|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
@@ -68,7 +68,6 @@ Track AWS Bedrock model availability across regions.
 | Titan Embed Image | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ | ✅ | ✅ | ✅ |
 | Amazon Rerank | ❌ | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ |
 | Nova 2.5 Sonic | ✅ | ❌ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ |
-| Ergo 1.0 | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 
 </details>
 
@@ -331,7 +330,7 @@ Track AWS Bedrock model availability across regions.
 
 | Metric | Value |
 |--------|-------|
-| Total Models | **139** |
+| Total Models | **138** |
 | Total Regions | **14** |
 | Providers | **18** |
 
@@ -339,7 +338,7 @@ Track AWS Bedrock model availability across regions.
 
 | Provider | Models | Regions |
 |----------|--------|---------|
-| Amazon | 23 | 14 |
+| Amazon | 22 | 14 |
 | Anthropic | 16 | 14 |
 | Cohere | 6 | 14 |
 | DeepSeek | 3 | 8 |
