@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T17:36:57Z",
+ "generated_at": "2026-12-04T04:37:03Z",
  "models": {
   "amazon.nova-2-5-sonic": {
    "batch": false,
@@ -1626,7 +1626,7 @@
      "INFERENCE_PROFILE"
     ]
    },
-   "released": "2026-10-14T10:00:00Z",
+   "released": "2026-11-09T10:00:00Z",
    "status": "ACTIVE",
    "streaming": true,
    "system_role": true,
