@@ -1,5 +1,5 @@
 {
-"measured_at": "2026-12-04T21:43Z",
+"measured_at": "2026-12-05T21:39Z",
 "models": {
 "amazon.nova-2-lite-v1:0": {
 "baseline": "",
@@ -1461,8 +1461,8 @@ false,
 "403 You invoked an unsupported model or your request did not allow prompt caching. See the documentation for more information."
 ],
 "prefill": [
-false,
-"network The read operation timed out"
+true,
+""
 ],
 "stop_sequences": [
 false,
@@ -1473,16 +1473,16 @@ true,
 ""
 ],
 "temperature": [
-false,
-"network The read operation timed out"
+true,
+""
 ],
 "tool_auto": [
 true,
 ""
 ],
 "tool_forced": [
-false,
-"network The read operation timed out"
+true,
+""
 ],
 "top_p": [
 true,
