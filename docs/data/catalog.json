@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T04:37:03Z",
+ "generated_at": "2026-12-05T01:37:01Z",
  "models": {
   "amazon.nova-2-5-sonic": {
    "batch": false,
@@ -12284,6 +12284,51 @@
     "us-west-2"
    ]
   },
+  "global.zai.glm-5.4": {
+   "from": [
+    "us-east-1",
+    "us-east-2",
+    "us-west-1",
+    "us-west-2",
+    "ca-central-1",
+    "sa-east-1",
+    "eu-central-1",
+    "eu-west-1",
+    "eu-west-2",
+    "eu-west-3",
+    "eu-north-1",
+    "ap-northeast-1",
+    "ap-northeast-2",
+    "ap-northeast-3",
+    "ap-south-1",
+    "ap-southeast-1",
+    "ap-southeast-2"
+   ],
+   "models": [
+    "zai.glm-5.4"
+   ],
+   "name": "Global Z.AI GLM 5.4",
+   "scope": "global",
+   "to": [
+    "ap-northeast-1",
+    "ap-northeast-2",
+    "ap-northeast-3",
+    "ap-south-1",
+    "ap-southeast-1",
+    "ap-southeast-2",
+    "ca-central-1",
+    "eu-central-1",
+    "eu-north-1",
+    "eu-west-1",
+    "eu-west-2",
+    "eu-west-3",
+    "sa-east-1",
+    "us-east-1",
+    "us-east-2",
+    "us-west-1",
+    "us-west-2"
+   ]
+  },
   "in.anthropic.claude-haiku-4-5-20251001-v1:0": {
    "from": [
     "ap-south-1"
@@ -13873,6 +13918,25 @@
     "zai.glm-5.3"
    ],
    "name": "US Z.AI GLM 5.3",
+   "scope": "us",
+   "to": [
+    "us-east-1",
+    "us-east-2",
+    "us-west-1",
+    "us-west-2"
+   ]
+  },
+  "us.zai.glm-5.4": {
+   "from": [
+    "us-east-1",
+    "us-east-2",
+    "us-west-1",
+    "us-west-2"
+   ],
+   "models": [
+    "zai.glm-5.4"
+   ],
+   "name": "US Z.AI GLM 5.4",
    "scope": "us",
    "to": [
     "us-east-1",
