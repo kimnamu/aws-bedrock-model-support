@@ -14,7 +14,9 @@ git pull -q --rebase --autostash   # a human editing the clone must not break th
 python3 src/catalog.py
 python3 src/history.py
 [ "${1:-}" = probe ] && python3 src/probe.py
-git add docs/data/catalog.json docs/data/history.json docs/data/probes.json 2>/dev/null || true
+# default quotas need IAM credentials (Service Quotas ignores the Bedrock API key); a failure must not stop the catalog push
+[ "${1:-}" = probe ] && { AWS_PROFILE=${QUOTA_PROFILE:-lucasjhk} python3 src/quotas.py || echo "quotas skipped" >&2; }
+git add docs/data/catalog.json docs/data/history.json docs/data/probes.json docs/data/quotas.json 2>/dev/null || true
 git diff --cached --quiet && exit 0
 git -c user.name="Bedrock Tracker" -c user.email="tracker@example.com" commit -q -m "data: catalog/history/probes $(date -u +%Y-%m-%dT%H:%MZ)"
 git push -q || { git pull -q --rebase --autostash && git push -q; }

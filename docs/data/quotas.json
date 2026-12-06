@@ -1,0 +1,6058 @@
+{
+ "generated_at": "2026-12-06T14:42:29Z",
+ "models": {
+  "amazon.nova-2-lite-v1:0": {
+   "ap-northeast-1": {
+    "geo": {
+     "rpm": 2000,
+     "tpm": 8000000
+    },
+    "global": {
+     "rpm": 2000,
+     "tpm": 8000000
+    }
+   },
+   "ap-northeast-2": {
+    "global": {
+     "rpm": 2000,
+     "tpm": 8000000
+    }
+   },
+   "ap-south-1": {
+    "global": {
+     "rpm": 2000,
+     "tpm": 8000000
+    }
+   },
+   "ap-southeast-1": {
+    "global": {
+     "rpm": 2000,
+     "tpm": 8000000
+    }
+   },
+   "ap-southeast-2": {
+    "global": {
+     "rpm": 2000,
+     "tpm": 8000000
+    }
+   },
+   "ca-central-1": {
+    "geo": {
+     "rpm": 2000,
+     "tpm": 8000000
+    },
+    "global": {
+     "rpm": 2000,
+     "tpm": 8000000
+    }
+   },
+   "eu-central-1": {
+    "geo": {
+     "rpm": 2000,
+     "tpm": 8000000
+    },
+    "global": {
+     "rpm": 2000,
+     "tpm": 8000000
+    }
+   },
+   "eu-north-1": {
+    "geo": {
+     "rpm": 2000,
+     "tpm": 8000000
+    },
+    "global": {
+     "rpm": 2000,
+     "tpm": 8000000
+    }
+   },
+   "eu-west-1": {
+    "geo": {
+     "rpm": 2000,
+     "tpm": 8000000
+    },
+    "global": {
+     "rpm": 2000,
+     "tpm": 8000000
+    }
+   },
+   "eu-west-2": {
+    "global": {
+     "rpm": 2000,
+     "tpm": 8000000
+    }
+   },
+   "eu-west-3": {
+    "geo": {
+     "rpm": 2000,
+     "tpm": 8000000
+    },
+    "global": {
+     "rpm": 2000,
+     "tpm": 8000000
+    }
+   },
+   "us-east-1": {
+    "geo": {
+     "rpm": 2000,
+     "tpm": 8000000
+    },
+    "global": {
+     "rpm": 2000,
+     "tpm": 8000000
+    }
+   },
+   "us-east-2": {
+    "geo": {
+     "rpm": 2000,
+     "tpm": 8000000
+    },
+    "global": {
+     "rpm": 2000,
+     "tpm": 8000000
+    }
+   },
+   "us-west-1": {
+    "geo": {
+     "rpm": 2000,
+     "tpm": 8000000
+    },
+    "global": {
+     "rpm": 2000,
+     "tpm": 8000000
+    }
+   },
+   "us-west-2": {
+    "geo": {
+     "rpm": 2000,
+     "tpm": 8000000
+    },
+    "global": {
+     "rpm": 2000,
+     "tpm": 8000000
+    }
+   }
+  },
+  "amazon.nova-lite-v1:0": {
+   "ap-northeast-1": {
+    "geo": {
+     "rpm": 400,
+     "tpm": 400000
+    },
+    "in": {
+     "rpm": 200,
+     "tpm": 200000
+    }
+   },
+   "ap-northeast-2": {
+    "geo": {
+     "rpm": 400,
+     "tpm": 400000
+    }
+   },
+   "ap-south-1": {
+    "geo": {
+     "rpm": 400,
+     "tpm": 400000
+    }
+   },
+   "ap-southeast-1": {
+    "geo": {
+     "rpm": 400,
+     "tpm": 400000
+    }
+   },
+   "ap-southeast-2": {
+    "geo": {
+     "rpm": 400,
+     "tpm": 400000
+    },
+    "in": {
+     "rpm": 200,
+     "tpm": 200000
+    }
+   },
+   "ca-central-1": {
+    "geo": {
+     "rpm": 400,
+     "tpm": 400000
+    },
+    "in": {
+     "rpm": 200,
+     "tpm": 200000
+    }
+   },
+   "eu-central-1": {
+    "geo": {
+     "rpm": 400,
+     "tpm": 400000
+    }
+   },
+   "eu-north-1": {
+    "geo": {
+     "rpm": 400,
+     "tpm": 400000
+    },
+    "in": {
+     "rpm": 200,
+     "tpm": 200000
+    }
+   },
+   "eu-west-1": {
+    "geo": {
+     "rpm": 400,
+     "tpm": 400000
+    }
+   },
+   "eu-west-2": {
+    "in": {
+     "rpm": 2000,
+     "tpm": 4000000
+    }
+   },
+   "eu-west-3": {
+    "geo": {
+     "rpm": 400,
+     "tpm": 400000
+    }
+   },
+   "us-east-1": {
+    "geo": {
+     "rpm": 4000,
+     "tpm": 8000000
+    },
+    "in": {
+     "rpm": 2000,
+     "tpm": 4000000
+    }
+   },
+   "us-east-2": {
+    "geo": {
+     "rpm": 4000,
+     "tpm": 8000000
+    }
+   },
+   "us-west-1": {
+    "geo": {
+     "rpm": 4000,
+     "tpm": 8000000
+    }
+   },
+   "us-west-2": {
+    "geo": {
+     "rpm": 4000,
+     "tpm": 8000000
+    }
+   }
+  },
+  "amazon.nova-micro-v1:0": {
+   "ap-northeast-1": {
+    "geo": {
+     "rpm": 400,
+     "tpm": 400000
+    }
+   },
+   "ap-northeast-2": {
+    "geo": {
+     "rpm": 400,
+     "tpm": 400000
+    }
+   },
+   "ap-south-1": {
+    "geo": {
+     "rpm": 400,
+     "tpm": 400000
+    }
+   },
+   "ap-southeast-1": {
+    "geo": {
+     "rpm": 400,
+     "tpm": 400000
+    }
+   },
+   "ap-southeast-2": {
+    "geo": {
+     "rpm": 400,
+     "tpm": 400000
+    },
+    "in": {
+     "rpm": 200,
+     "tpm": 200000
+    }
+   },
+   "ca-central-1": {
+    "in": {
+     "rpm": 200,
+     "tpm": 200000
+    }
+   },
+   "eu-central-1": {
+    "geo": {
+     "rpm": 400,
+     "tpm": 400000
+    }
+   },
+   "eu-north-1": {
+    "geo": {
+     "rpm": 400,
+     "tpm": 400000
+    }
+   },
+   "eu-west-1": {
+    "geo": {
+     "rpm": 400,
+     "tpm": 400000
+    }
+   },
+   "eu-west-2": {
+    "in": {
+     "rpm": 2000,
+     "tpm": 4000000
+    }
+   },
+   "eu-west-3": {
+    "geo": {
+     "rpm": 400,
+     "tpm": 400000
+    }
+   },
+   "us-east-1": {
+    "geo": {
+     "rpm": 4000,
+     "tpm": 8000000
+    },
+    "in": {
+     "rpm": 2000,
+     "tpm": 4000000
+    }
+   },
+   "us-east-2": {
+    "geo": {
+     "rpm": 4000,
+     "tpm": 8000000
+    }
+   },
+   "us-west-2": {
+    "geo": {
+     "rpm": 4000,
+     "tpm": 8000000
+    }
+   }
+  },
+  "amazon.nova-pro-v1:0": {
+   "ap-northeast-1": {
+    "geo": {
+     "rpm": 500,
+     "tpm": 2000000
+    }
+   },
+   "ap-northeast-2": {
+    "geo": {
+     "rpm": 500,
+     "tpm": 2000000
+    }
+   },
+   "ap-south-1": {
+    "geo": {
+     "rpm": 500,
+     "tpm": 2000000
+    }
+   },
+   "ap-southeast-1": {
+    "geo": {
+     "rpm": 500,
+     "tpm": 2000000
+    }
+   },
+   "ap-southeast-2": {
+    "geo": {
+     "rpm": 500,
+     "tpm": 2000000
+    },
+    "in": {
+     "rpm": 250,
+     "tpm": 1000000
+    }
+   },
+   "ca-central-1": {
+    "in": {
+     "rpm": 250,
+     "tpm": 1000000
+    }
+   },
+   "eu-central-1": {
+    "geo": {
+     "rpm": 500,
+     "tpm": 2000000
+    }
+   },
+   "eu-north-1": {
+    "geo": {
+     "rpm": 500,
+     "tpm": 2000000
+    }
+   },
+   "eu-west-1": {
+    "geo": {
+     "rpm": 500,
+     "tpm": 2000000
+    }
+   },
+   "eu-west-2": {
+    "in": {
+     "rpm": 250,
+     "tpm": 1000000
+    }
+   },
+   "eu-west-3": {
+    "geo": {
+     "rpm": 500,
+     "tpm": 2000000
+    }
+   },
+   "us-east-1": {
+    "geo": {
+     "rpm": 500,
+     "tpm": 2000000
+    },
+    "in": {
+     "rpm": 250,
+     "tpm": 1000000
+    }
+   },
+   "us-east-2": {
+    "geo": {
+     "rpm": 500,
+     "tpm": 2000000
+    },
+    "in": {
+     "rpm": 250,
+     "tpm": 1000000
+    }
+   },
+   "us-west-1": {
+    "geo": {
+     "rpm": 500,
+     "tpm": 2000000
+    }
+   },
+   "us-west-2": {
+    "geo": {
+     "rpm": 500,
+     "tpm": 2000000
+    }
+   }
+  },
+  "amazon.rerank-v1:0": {
+   "ap-northeast-1": {
+    "in": {
+     "rpm": 200
+    }
+   },
+   "ca-central-1": {
+    "in": {
+     "rpm": 200
+    }
+   },
+   "eu-central-1": {
+    "in": {
+     "rpm": 200
+    }
+   },
+   "us-east-1": {
+    "in": {
+     "rpm": 200
+    }
+   },
+   "us-west-2": {
+    "in": {
+     "rpm": 200
+    }
+   }
+  },
+  "amazon.titan-embed-g1-text-02": {
+   "ap-northeast-1": {
+    "in": {
+     "rpm": 6000,
+     "tpm": 300000
+    }
+   },
+   "ap-northeast-2": {
+    "in": {
+     "rpm": 6000,
+     "tpm": 300000
+    }
+   },
+   "ap-south-1": {
+    "in": {
+     "rpm": 6000,
+     "tpm": 300000
+    }
+   },
+   "ap-southeast-1": {
+    "in": {
+     "rpm": 6000,
+     "tpm": 300000
+    }
+   },
+   "ap-southeast-2": {
+    "in": {
+     "rpm": 6000,
+     "tpm": 300000
+    }
+   },
+   "ca-central-1": {
+    "in": {
+     "rpm": 6000,
+     "tpm": 300000
+    }
+   },
+   "eu-central-1": {
+    "in": {
+     "rpm": 6000,
+     "tpm": 300000
+    }
+   },
+   "eu-west-1": {
+    "in": {
+     "rpm": 6000,
+     "tpm": 300000
+    }
+   },
+   "eu-west-2": {
+    "in": {
+     "rpm": 6000,
+     "tpm": 300000
+    }
+   },
+   "eu-west-3": {
+    "in": {
+     "rpm": 6000,
+     "tpm": 300000
+    }
+   },
+   "sa-east-1": {
+    "in": {
+     "rpm": 6000,
+     "tpm": 300000
+    }
+   },
+   "us-east-1": {
+    "in": {
+     "rpm": 6000,
+     "tpm": 300000
+    }
+   },
+   "us-east-2": {
+    "in": {
+     "rpm": 6000,
+     "tpm": 300000
+    }
+   },
+   "us-west-1": {
+    "in": {
+     "rpm": 6000,
+     "tpm": 300000
+    }
+   },
+   "us-west-2": {
+    "in": {
+     "rpm": 6000,
+     "tpm": 300000
+    }
+   }
+  },
+  "amazon.titan-embed-image-v1": {
+   "ap-northeast-1": {
+    "in": {
+     "rpm": 2000,
+     "tpm": 300000
+    }
+   },
+   "ap-northeast-2": {
+    "in": {
+     "rpm": 2000,
+     "tpm": 300000
+    }
+   },
+   "ap-south-1": {
+    "in": {
+     "rpm": 2000,
+     "tpm": 300000
+    }
+   },
+   "ap-southeast-1": {
+    "in": {
+     "rpm": 2000,
+     "tpm": 300000
+    }
+   },
+   "ap-southeast-2": {
+    "in": {
+     "rpm": 2000,
+     "tpm": 300000
+    }
+   },
+   "ca-central-1": {
+    "in": {
+     "rpm": 2000,
+     "tpm": 300000
+    }
+   },
+   "eu-central-1": {
+    "in": {
+     "rpm": 2000,
+     "tpm": 300000
+    }
+   },
+   "eu-west-1": {
+    "in": {
+     "rpm": 2000,
+     "tpm": 300000
+    }
+   },
+   "eu-west-2": {
+    "in": {
+     "rpm": 2000,
+     "tpm": 300000
+    }
+   },
+   "eu-west-3": {
+    "in": {
+     "rpm": 2000,
+     "tpm": 300000
+    }
+   },
+   "sa-east-1": {
+    "in": {
+     "rpm": 2000,
+     "tpm": 300000
+    }
+   },
+   "us-east-1": {
+    "in": {
+     "rpm": 2000,
+     "tpm": 300000
+    }
+   },
+   "us-west-2": {
+    "in": {
+     "rpm": 2000,
+     "tpm": 300000
+    }
+   }
+  },
+  "anthropic.claude-fable-5": {
+   "ap-northeast-1": {
+    "geo": {
+     "tpm": 4000000
+    },
+    "global": {
+     "tpm": 4000000
+    }
+   },
+   "ap-northeast-2": {
+    "global": {
+     "tpm": 4000000
+    }
+   },
+   "ap-northeast-3": {
+    "geo": {
+     "tpm": 4000000
+    },
+    "global": {
+     "tpm": 4000000
+    }
+   },
+   "ap-south-1": {
+    "global": {
+     "tpm": 4000000
+    }
+   },
+   "ap-southeast-1": {
+    "global": {
+     "tpm": 4000000
+    }
+   },
+   "ap-southeast-2": {
+    "geo": {
+     "tpm": 4000000
+    },
+    "global": {
+     "tpm": 4000000
+    }
+   },
+   "ca-central-1": {
+    "geo": {
+     "tpm": 4000000
+    },
+    "global": {
+     "tpm": 4000000
+    }
+   },
+   "eu-central-1": {
+    "geo": {
+     "tpm": 4000000
+    },
+    "global": {
+     "tpm": 4000000
+    }
+   },
+   "eu-north-1": {
+    "geo": {
+     "tpm": 4000000
+    },
+    "global": {
+     "tpm": 4000000
+    }
+   },
+   "eu-west-1": {
+    "geo": {
+     "tpm": 4000000
+    },
+    "global": {
+     "tpm": 4000000
+    }
+   },
+   "eu-west-2": {
+    "geo": {
+     "tpm": 4000000
+    },
+    "global": {
+     "tpm": 4000000
+    }
+   },
+   "eu-west-3": {
+    "geo": {
+     "tpm": 4000000
+    },
+    "global": {
+     "tpm": 4000000
+    }
+   },
+   "sa-east-1": {
+    "global": {
+     "tpm": 4000000
+    }
+   },
+   "us-east-1": {
+    "geo": {
+     "tpm": 4000000
+    },
+    "global": {
+     "tpm": 4000000
+    }
+   },
+   "us-east-2": {
+    "geo": {
+     "tpm": 4000000
+    },
+    "global": {
+     "tpm": 4000000
+    }
+   },
+   "us-west-1": {
+    "geo": {
+     "tpm": 4000000
+    },
+    "global": {
+     "tpm": 4000000
+    }
+   },
+   "us-west-2": {
+    "geo": {
+     "tpm": 4000000
+    },
+    "global": {
+     "tpm": 4000000
+    }
+   }
+  },
+  "anthropic.claude-fable-5-1": {
+   "ap-northeast-1": {
+    "global": {
+     "tpm": 10000000
+    }
+   },
+   "ap-northeast-2": {
+    "global": {
+     "tpm": 10000000
+    }
+   },
+   "ap-northeast-3": {
+    "global": {
+     "tpm": 10000000
+    }
+   },
+   "ap-south-1": {
+    "global": {
+     "tpm": 10000000
+    }
+   },
+   "ap-southeast-1": {
+    "global": {
+     "tpm": 10000000
+    }
+   },
+   "ap-southeast-2": {
+    "global": {
+     "tpm": 10000000
+    }
+   },
+   "ca-central-1": {
+    "geo": {
+     "tpm": 10000000
+    },
+    "global": {
+     "tpm": 10000000
+    }
+   },
+   "eu-central-1": {
+    "global": {
+     "tpm": 10000000
+    }
+   },
+   "eu-north-1": {
+    "global": {
+     "tpm": 10000000
+    }
+   },
+   "eu-west-1": {
+    "global": {
+     "tpm": 10000000
+    }
+   },
+   "eu-west-2": {
+    "global": {
+     "tpm": 10000000
+    }
+   },
+   "eu-west-3": {
+    "global": {
+     "tpm": 10000000
+    }
+   },
+   "sa-east-1": {
+    "global": {
+     "tpm": 10000000
+    }
+   },
+   "us-east-1": {
+    "geo": {
+     "tpm": 10000000
+    },
+    "global": {
+     "tpm": 10000000
+    }
+   },
+   "us-east-2": {
+    "geo": {
+     "tpm": 10000000
+    },
+    "global": {
+     "tpm": 10000000
+    }
+   },
+   "us-west-1": {
+    "geo": {
+     "tpm": 10000000
+    },
+    "global": {
+     "tpm": 10000000
+    }
+   },
+   "us-west-2": {
+    "geo": {
+     "tpm": 10000000
+    },
+    "global": {
+     "tpm": 10000000
+    }
+   }
+  },
+  "anthropic.claude-fable-5-2": {
+   "ap-northeast-1": {
+    "global": {
+     "tpm": 10000000
+    }
+   },
+   "ap-northeast-2": {
+    "global": {
+     "tpm": 10000000
+    }
+   },
+   "ap-northeast-3": {
+    "global": {
+     "tpm": 10000000
+    }
+   },
+   "ap-south-1": {
+    "global": {
+     "tpm": 10000000
+    }
+   },
+   "ap-southeast-1": {
+    "global": {
+     "tpm": 10000000
+    }
+   },
+   "ap-southeast-2": {
+    "global": {
+     "tpm": 10000000
+    }
+   },
+   "ca-central-1": {
+    "geo": {
+     "tpm": 10000000
+    },
+    "global": {
+     "tpm": 10000000
+    }
+   },
+   "eu-central-1": {
+    "global": {
+     "tpm": 10000000
+    }
+   },
+   "eu-north-1": {
+    "global": {
+     "tpm": 10000000
+    }
+   },
+   "eu-west-1": {
+    "global": {
+     "tpm": 10000000
+    }
+   },
+   "eu-west-2": {
+    "global": {
+     "tpm": 10000000
+    }
+   },
+   "eu-west-3": {
+    "global": {
+     "tpm": 10000000
+    }
+   },
+   "sa-east-1": {
+    "global": {
+     "tpm": 10000000
+    }
+   },
+   "us-east-1": {
+    "geo": {
+     "tpm": 10000000
+    },
+    "global": {
+     "tpm": 10000000
+    }
+   },
+   "us-east-2": {
+    "geo": {
+     "tpm": 10000000
+    },
+    "global": {
+     "tpm": 10000000
+    }
+   },
+   "us-west-1": {
+    "geo": {
+     "tpm": 10000000
+    },
+    "global": {
+     "tpm": 10000000
+    }
+   },
+   "us-west-2": {
+    "geo": {
+     "tpm": 10000000
+    },
+    "global": {
+     "tpm": 10000000
+    }
+   }
+  },
+  "anthropic.claude-haiku-4-5-20251001-v1:0": {
+   "ap-northeast-1": {
+    "geo": {
+     "rpm": 10000,
+     "tpm": 5000000
+    },
+    "global": {
+     "rpm": 10000,
+     "tpm": 5000000
+    }
+   },
+   "ap-northeast-2": {
+    "global": {
+     "rpm": 10000,
+     "tpm": 5000000
+    }
+   },
+   "ap-northeast-3": {
+    "geo": {
+     "rpm": 10000,
+     "tpm": 5000000
+    },
+    "global": {
+     "rpm": 10000,
+     "tpm": 5000000
+    }
+   },
+   "ap-south-1": {
+    "geo": {
+     "rpm": 10000,
+     "tpm": 5000000
+    },
+    "global": {
+     "rpm": 10000,
+     "tpm": 5000000
+    }
+   },
+   "ap-southeast-1": {
+    "global": {
+     "rpm": 10000,
+     "tpm": 5000000
+    }
+   },
+   "ap-southeast-2": {
+    "geo": {
+     "rpm": 10000,
+     "tpm": 5000000
+    },
+    "global": {
+     "rpm": 10000,
+     "tpm": 5000000
+    }
+   },
+   "ca-central-1": {
+    "geo": {
+     "rpm": 10000,
+     "tpm": 5000000
+    },
+    "global": {
+     "rpm": 10000,
+     "tpm": 5000000
+    }
+   },
+   "eu-central-1": {
+    "geo": {
+     "rpm": 10000,
+     "tpm": 5000000
+    },
+    "global": {
+     "rpm": 10000,
+     "tpm": 5000000
+    }
+   },
+   "eu-north-1": {
+    "geo": {
+     "rpm": 10000,
+     "tpm": 5000000
+    },
+    "global": {
+     "rpm": 10000,
+     "tpm": 5000000
+    }
+   },
+   "eu-west-1": {
+    "geo": {
+     "rpm": 10000,
+     "tpm": 5000000
+    },
+    "global": {
+     "rpm": 10000,
+     "tpm": 5000000
+    }
+   },
+   "eu-west-2": {
+    "geo": {
+     "rpm": 10000,
+     "tpm": 5000000
+    },
+    "global": {
+     "rpm": 10000,
+     "tpm": 5000000
+    }
+   },
+   "eu-west-3": {
+    "geo": {
+     "rpm": 10000,
+     "tpm": 5000000
+    },
+    "global": {
+     "rpm": 10000,
+     "tpm": 5000000
+    }
+   },
+   "sa-east-1": {
+    "global": {
+     "rpm": 10000,
+     "tpm": 5000000
+    }
+   },
+   "us-east-1": {
+    "geo": {
+     "rpm": 10000,
+     "tpm": 5000000
+    },
+    "global": {
+     "rpm": 10000,
+     "tpm": 5000000
+    }
+   },
+   "us-east-2": {
+    "geo": {
+     "rpm": 10000,
+     "tpm": 5000000
+    },
+    "global": {
+     "rpm": 10000,
+     "tpm": 5000000
+    }
+   },
+   "us-west-1": {
+    "geo": {
+     "rpm": 10000,
+     "tpm": 5000000
+    },
+    "global": {
+     "rpm": 10000,
+     "tpm": 5000000
+    }
+   },
+   "us-west-2": {
+    "geo": {
+     "rpm": 10000,
+     "tpm": 5000000
+    },
+    "global": {
+     "rpm": 10000,
+     "tpm": 5000000
+    }
+   }
+  },
+  "anthropic.claude-haiku-5-5": {
+   "ap-northeast-1": {
+    "geo": {
+     "tpm": 10000000
+    },
+    "global": {
+     "tpm": 10000000
+    }
+   },
+   "ap-northeast-2": {
+    "global": {
+     "tpm": 10000000
+    }
+   },
+   "ap-northeast-3": {
+    "geo": {
+     "tpm": 10000000
+    },
+    "global": {
+     "tpm": 10000000
+    }
+   },
+   "ap-south-1": {
+    "global": {
+     "tpm": 10000000
+    }
+   },
+   "ap-southeast-1": {
+    "global": {
+     "tpm": 10000000
+    }
+   },
+   "ap-southeast-2": {
+    "geo": {
+     "tpm": 10000000
+    },
+    "global": {
+     "tpm": 10000000
+    }
+   },
+   "ca-central-1": {
+    "geo": {
+     "tpm": 10000000
+    },
+    "global": {
+     "tpm": 10000000
+    }
+   },
+   "eu-central-1": {
+    "geo": {
+     "tpm": 10000000
+    },
+    "global": {
+     "tpm": 10000000
+    }
+   },
+   "eu-north-1": {
+    "geo": {
+     "tpm": 10000000
+    },
+    "global": {
+     "tpm": 10000000
+    }
+   },
+   "eu-west-1": {
+    "geo": {
+     "tpm": 10000000
+    },
+    "global": {
+     "tpm": 10000000
+    }
+   },
+   "eu-west-2": {
+    "geo": {
+     "tpm": 10000000
+    },
+    "global": {
+     "tpm": 10000000
+    }
+   },
+   "eu-west-3": {
+    "geo": {
+     "tpm": 10000000
+    },
+    "global": {
+     "tpm": 10000000
+    }
+   },
+   "sa-east-1": {
+    "global": {
+     "tpm": 10000000
+    }
+   },
+   "us-east-1": {
+    "geo": {
+     "tpm": 10000000
+    },
+    "global": {
+     "tpm": 10000000
+    }
+   },
+   "us-east-2": {
+    "geo": {
+     "tpm": 10000000
+    },
+    "global": {
+     "tpm": 10000000
+    }
+   },
+   "us-west-1": {
+    "geo": {
+     "tpm": 10000000
+    },
+    "global": {
+     "tpm": 10000000
+    }
+   },
+   "us-west-2": {
+    "geo": {
+     "tpm": 10000000
+    },
+    "global": {
+     "tpm": 10000000
+    }
+   }
+  },
+  "anthropic.claude-opus-4-5-20251101-v1:0": {
+   "ap-northeast-1": {
+    "global": {
+     "rpm": 10000,
+     "tpm": 2000000
+    }
+   },
+   "ap-northeast-2": {
+    "global": {
+     "rpm": 10000,
+     "tpm": 2000000
+    }
+   },
+   "ap-northeast-3": {
+    "global": {
+     "rpm": 10000,
+     "tpm": 2000000
+    }
+   },
+   "ap-south-1": {
+    "global": {
+     "rpm": 10000,
+     "tpm": 2000000
+    }
+   },
+   "ap-southeast-1": {
+    "global": {
+     "rpm": 10000,
+     "tpm": 2000000
+    }
+   },
+   "ap-southeast-2": {
+    "global": {
+     "rpm": 10000,
+     "tpm": 2000000
+    }
+   },
+   "ca-central-1": {
+    "geo": {
+     "rpm": 10000,
+     "tpm": 2000000
+    },
+    "global": {
+     "rpm": 10000,
+     "tpm": 2000000
+    }
+   },
+   "eu-central-1": {
+    "geo": {
+     "rpm": 10000,
+     "tpm": 2000000
+    },
+    "global": {
+     "rpm": 10000,
+     "tpm": 2000000
+    }
+   },
+   "eu-north-1": {
+    "geo": {
+     "rpm": 10000,
+     "tpm": 2000000
+    },
+    "global": {
+     "rpm": 10000,
+     "tpm": 2000000
+    }
+   },
+   "eu-west-1": {
+    "geo": {
+     "rpm": 10000,
+     "tpm": 2000000
+    },
+    "global": {
+     "rpm": 10000,
+     "tpm": 2000000
+    }
+   },
+   "eu-west-2": {
+    "geo": {
+     "rpm": 10000,
+     "tpm": 2000000
+    },
+    "global": {
+     "rpm": 10000,
+     "tpm": 2000000
+    }
+   },
+   "eu-west-3": {
+    "geo": {
+     "rpm": 10000,
+     "tpm": 2000000
+    },
+    "global": {
+     "rpm": 10000,
+     "tpm": 2000000
+    }
+   },
+   "sa-east-1": {
+    "global": {
+     "rpm": 10000,
+     "tpm": 2000000
+    }
+   },
+   "us-east-1": {
+    "geo": {
+     "rpm": 10000,
+     "tpm": 2000000
+    },
+    "global": {
+     "rpm": 10000,
+     "tpm": 2000000
+    }
+   },
+   "us-east-2": {
+    "geo": {
+     "rpm": 10000,
+     "tpm": 2000000
+    },
+    "global": {
+     "rpm": 10000,
+     "tpm": 2000000
+    }
+   },
+   "us-west-1": {
+    "geo": {
+     "rpm": 10000,
+     "tpm": 2000000
+    },
+    "global": {
+     "rpm": 10000,
+     "tpm": 2000000
+    }
+   },
+   "us-west-2": {
+    "geo": {
+     "rpm": 10000,
+     "tpm": 2000000
+    },
+    "global": {
+     "rpm": 10000,
+     "tpm": 2000000
+    }
+   }
+  },
+  "anthropic.claude-opus-4-6-v1": {
+   "ap-northeast-1": {
+    "global": {
+     "rpm": 10000,
+     "tpm": 3000000
+    }
+   },
+   "ap-northeast-2": {
+    "global": {
+     "rpm": 10000,
+     "tpm": 3000000
+    }
+   },
+   "ap-northeast-3": {
+    "global": {
+     "rpm": 10000,
+     "tpm": 3000000
+    }
+   },
+   "ap-south-1": {
+    "global": {
+     "rpm": 10000,
+     "tpm": 3000000
+    }
+   },
+   "ap-southeast-1": {
+    "global": {
+     "rpm": 10000,
+     "tpm": 3000000
+    }
+   },
+   "ap-southeast-2": {
+    "geo": {
+     "rpm": 10000,
+     "tpm": 3000000
+    },
+    "global": {
+     "rpm": 10000,
+     "tpm": 3000000
+    }
+   },
+   "ca-central-1": {
+    "geo": {
+     "rpm": 10000,
+     "tpm": 3000000
+    },
+    "global": {
+     "rpm": 10000,
+     "tpm": 3000000
+    }
+   },
+   "eu-central-1": {
+    "geo": {
+     "rpm": 10000,
+     "tpm": 3000000
+    },
+    "global": {
+     "rpm": 10000,
+     "tpm": 3000000
+    }
+   },
+   "eu-north-1": {
+    "geo": {
+     "rpm": 10000,
+     "tpm": 3000000
+    },
+    "global": {
+     "rpm": 10000,
+     "tpm": 3000000
+    }
+   },
+   "eu-west-1": {
+    "geo": {
+     "rpm": 10000,
+     "tpm": 3000000
+    },
+    "global": {
+     "rpm": 10000,
+     "tpm": 3000000
+    }
+   },
+   "eu-west-2": {
+    "geo": {
+     "rpm": 10000,
+     "tpm": 3000000
+    },
+    "global": {
+     "rpm": 10000,
+     "tpm": 3000000
+    },
+    "in": {
+     "rpm": 5000,
+     "tpm": 1500000
+    }
+   },
+   "eu-west-3": {
+    "geo": {
+     "rpm": 10000,
+     "tpm": 3000000
+    },
+    "global": {
+     "rpm": 10000,
+     "tpm": 3000000
+    }
+   },
+   "sa-east-1": {
+    "global": {
+     "rpm": 10000,
+     "tpm": 3000000
+    }
+   },
+   "us-east-1": {
+    "geo": {
+     "rpm": 10000,
+     "tpm": 3000000
+    },
+    "global": {
+     "rpm": 10000,
+     "tpm": 3000000
+    }
+   },
+   "us-east-2": {
+    "geo": {
+     "rpm": 10000,
+     "tpm": 3000000
+    },
+    "global": {
+     "rpm": 10000,
+     "tpm": 3000000
+    }
+   },
+   "us-west-1": {
+    "geo": {
+     "rpm": 10000,
+     "tpm": 3000000
+    },
+    "global": {
+     "rpm": 10000,
+     "tpm": 3000000
+    }
+   },
+   "us-west-2": {
+    "geo": {
+     "rpm": 10000,
+     "tpm": 3000000
+    },
+    "global": {
+     "rpm": 10000,
+     "tpm": 3000000
+    }
+   }
+  },
+  "anthropic.claude-opus-4-7": {
+   "ap-northeast-1": {
+    "geo": {
+     "tpm": 10000000
+    },
+    "global": {
+     "tpm": 10000000
+    }
+   },
+   "ap-northeast-2": {
+    "global": {
+     "tpm": 10000000
+    }
+   },
+   "ap-northeast-3": {
+    "geo": {
+     "tpm": 10000000
+    },
+    "global": {
+     "tpm": 10000000
+    }
+   },
+   "ap-south-1": {
+    "global": {
+     "tpm": 10000000
+    }
+   },
+   "ap-southeast-1": {
+    "global": {
+     "tpm": 10000000
+    }
+   },
+   "ap-southeast-2": {
+    "geo": {
+     "tpm": 10000000
+    },
+    "global": {
+     "tpm": 10000000
+    }
+   },
+   "ca-central-1": {
+    "geo": {
+     "tpm": 10000000
+    },
+    "global": {
+     "tpm": 10000000
+    }
+   },
+   "eu-central-1": {
+    "geo": {
+     "tpm": 10000000
+    },
+    "global": {
+     "tpm": 10000000
+    }
+   },
+   "eu-north-1": {
+    "geo": {
+     "tpm": 10000000
+    },
+    "global": {
+     "tpm": 10000000
+    }
+   },
+   "eu-west-1": {
+    "geo": {
+     "tpm": 10000000
+    },
+    "global": {
+     "tpm": 10000000
+    }
+   },
+   "eu-west-2": {
+    "geo": {
+     "tpm": 10000000
+    },
+    "global": {
+     "tpm": 10000000
+    }
+   },
+   "eu-west-3": {
+    "geo": {
+     "tpm": 10000000
+    },
+    "global": {
+     "tpm": 10000000
+    }
+   },
+   "sa-east-1": {
+    "global": {
+     "tpm": 10000000
+    }
+   },
+   "us-east-1": {
+    "geo": {
+     "tpm": 10000000
+    },
+    "global": {
+     "tpm": 10000000
+    }
+   },
+   "us-east-2": {
+    "geo": {
+     "tpm": 10000000
+    },
+    "global": {
+     "tpm": 10000000
+    }
+   },
+   "us-west-1": {
+    "geo": {
+     "tpm": 10000000
+    },
+    "global": {
+     "tpm": 10000000
+    }
+   },
+   "us-west-2": {
+    "geo": {
+     "tpm": 10000000
+    },
+    "global": {
+     "tpm": 10000000
+    }
+   }
+  },
+  "anthropic.claude-opus-4-8": {
+   "ap-northeast-1": {
+    "geo": {
+     "tpm": 30000000
+    },
+    "global": {
+     "tpm": 30000000
+    }
+   },
+   "ap-northeast-2": {
+    "global": {
+     "tpm": 30000000
+    }
+   },
+   "ap-northeast-3": {
+    "geo": {
+     "tpm": 30000000
+    },
+    "global": {
+     "tpm": 30000000
+    }
+   },
+   "ap-south-1": {
+    "global": {
+     "tpm": 30000000
+    }
+   },
+   "ap-southeast-1": {
+    "global": {
+     "tpm": 30000000
+    }
+   },
+   "ap-southeast-2": {
+    "geo": {
+     "tpm": 30000000
+    },
+    "global": {
+     "tpm": 30000000
+    }
+   },
+   "ca-central-1": {
+    "geo": {
+     "tpm": 30000000
+    },
+    "global": {
+     "tpm": 30000000
+    }
+   },
+   "eu-central-1": {
+    "geo": {
+     "tpm": 30000000
+    },
+    "global": {
+     "tpm": 30000000
+    }
+   },
+   "eu-north-1": {
+    "geo": {
+     "tpm": 30000000
+    },
+    "global": {
+     "tpm": 30000000
+    }
+   },
+   "eu-west-1": {
+    "geo": {
+     "tpm": 30000000
+    },
+    "global": {
+     "tpm": 30000000
+    }
+   },
+   "eu-west-2": {
+    "geo": {
+     "tpm": 30000000
+    },
+    "global": {
+     "tpm": 30000000
+    }
+   },
+   "eu-west-3": {
+    "geo": {
+     "tpm": 30000000
+    },
+    "global": {
+     "tpm": 30000000
+    }
+   },
+   "sa-east-1": {
+    "global": {
+     "tpm": 30000000
+    }
+   },
+   "us-east-1": {
+    "geo": {
+     "tpm": 30000000
+    },
+    "global": {
+     "tpm": 30000000
+    }
+   },
+   "us-east-2": {
+    "geo": {
+     "tpm": 30000000
+    },
+    "global": {
+     "tpm": 30000000
+    }
+   },
+   "us-west-1": {
+    "geo": {
+     "tpm": 30000000
+    },
+    "global": {
+     "tpm": 30000000
+    }
+   },
+   "us-west-2": {
+    "geo": {
+     "tpm": 30000000
+    },
+    "global": {
+     "tpm": 30000000
+    }
+   }
+  },
+  "anthropic.claude-opus-5": {
+   "ap-northeast-1": {
+    "geo": {
+     "tpm": 30000000
+    },
+    "global": {
+     "tpm": 30000000
+    }
+   },
+   "ap-northeast-2": {
+    "global": {
+     "tpm": 30000000
+    },
+    "in": {
+     "tpm": 15000000
+    }
+   },
+   "ap-northeast-3": {
+    "geo": {
+     "tpm": 30000000
+    },
+    "global": {
+     "tpm": 30000000
+    }
+   },
+   "ap-south-1": {
+    "geo": {
+     "tpm": 30000000
+    },
+    "global": {
+     "tpm": 30000000
+    }
+   },
+   "ap-southeast-1": {
+    "global": {
+     "tpm": 30000000
+    }
+   },
+   "ap-southeast-2": {
+    "geo": {
+     "tpm": 30000000
+    },
+    "global": {
+     "tpm": 30000000
+    }
+   },
+   "ca-central-1": {
+    "geo": {
+     "tpm": 30000000
+    },
+    "global": {
+     "tpm": 30000000
+    }
+   },
+   "eu-central-1": {
+    "geo": {
+     "tpm": 30000000
+    },
+    "global": {
+     "tpm": 30000000
+    }
+   },
+   "eu-north-1": {
+    "geo": {
+     "tpm": 30000000
+    },
+    "global": {
+     "tpm": 30000000
+    }
+   },
+   "eu-west-1": {
+    "geo": {
+     "tpm": 30000000
+    },
+    "global": {
+     "tpm": 30000000
+    }
+   },
+   "eu-west-2": {
+    "geo": {
+     "tpm": 30000000
+    },
+    "global": {
+     "tpm": 30000000
+    }
+   },
+   "eu-west-3": {
+    "geo": {
+     "tpm": 30000000
+    },
+    "global": {
+     "tpm": 30000000
+    }
+   },
+   "sa-east-1": {
+    "global": {
+     "tpm": 30000000
+    }
+   },
+   "us-east-1": {
+    "geo": {
+     "tpm": 30000000
+    },
+    "global": {
+     "tpm": 30000000
+    }
+   },
+   "us-east-2": {
+    "geo": {
+     "tpm": 30000000
+    },
+    "global": {
+     "tpm": 30000000
+    }
+   },
+   "us-west-1": {
+    "geo": {
+     "tpm": 30000000
+    },
+    "global": {
+     "tpm": 30000000
+    }
+   },
+   "us-west-2": {
+    "geo": {
+     "tpm": 30000000
+    },
+    "global": {
+     "tpm": 30000000
+    }
+   }
+  },
+  "anthropic.claude-opus-5-5": {
+   "ap-northeast-1": {
+    "geo": {
+     "tpm": 30000000
+    },
+    "global": {
+     "tpm": 30000000
+    }
+   },
+   "ap-northeast-2": {
+    "global": {
+     "tpm": 30000000
+    }
+   },
+   "ap-northeast-3": {
+    "geo": {
+     "tpm": 30000000
+    },
+    "global": {
+     "tpm": 30000000
+    }
+   },
+   "ap-south-1": {
+    "global": {
+     "tpm": 30000000
+    }
+   },
+   "ap-southeast-1": {
+    "global": {
+     "tpm": 30000000
+    }
+   },
+   "ap-southeast-2": {
+    "geo": {
+     "tpm": 30000000
+    },
+    "global": {
+     "tpm": 30000000
+    }
+   },
+   "ca-central-1": {
+    "geo": {
+     "tpm": 30000000
+    },
+    "global": {
+     "tpm": 30000000
+    }
+   },
+   "eu-central-1": {
+    "geo": {
+     "tpm": 30000000
+    },
+    "global": {
+     "tpm": 30000000
+    }
+   },
+   "eu-north-1": {
+    "geo": {
+     "tpm": 30000000
+    },
+    "global": {
+     "tpm": 30000000
+    }
+   },
+   "eu-west-1": {
+    "geo": {
+     "tpm": 30000000
+    },
+    "global": {
+     "tpm": 30000000
+    }
+   },
+   "eu-west-2": {
+    "geo": {
+     "tpm": 30000000
+    },
+    "global": {
+     "tpm": 30000000
+    },
+    "in": {
+     "tpm": 15000000
+    }
+   },
+   "eu-west-3": {
+    "geo": {
+     "tpm": 30000000
+    },
+    "global": {
+     "tpm": 30000000
+    }
+   },
+   "sa-east-1": {
+    "global": {
+     "tpm": 30000000
+    }
+   },
+   "us-east-1": {
+    "geo": {
+     "tpm": 30000000
+    },
+    "global": {
+     "tpm": 30000000
+    }
+   },
+   "us-east-2": {
+    "geo": {
+     "tpm": 30000000
+    },
+    "global": {
+     "tpm": 30000000
+    }
+   },
+   "us-west-1": {
+    "geo": {
+     "tpm": 30000000
+    },
+    "global": {
+     "tpm": 30000000
+    }
+   },
+   "us-west-2": {
+    "geo": {
+     "tpm": 30000000
+    },
+    "global": {
+     "tpm": 30000000
+    }
+   }
+  },
+  "anthropic.claude-sonnet-4-6": {
+   "ap-northeast-1": {
+    "geo": {
+     "rpm": 10000,
+     "tpm": 6000000
+    },
+    "global": {
+     "rpm": 10000,
+     "tpm": 6000000
+    }
+   },
+   "ap-northeast-2": {
+    "global": {
+     "rpm": 10000,
+     "tpm": 6000000
+    }
+   },
+   "ap-northeast-3": {
+    "geo": {
+     "rpm": 10000,
+     "tpm": 6000000
+    },
+    "global": {
+     "rpm": 10000,
+     "tpm": 6000000
+    }
+   },
+   "ap-south-1": {
+    "global": {
+     "rpm": 10000,
+     "tpm": 6000000
+    }
+   },
+   "ap-southeast-1": {
+    "global": {
+     "rpm": 10000,
+     "tpm": 6000000
+    }
+   },
+   "ap-southeast-2": {
+    "geo": {
+     "rpm": 10000,
+     "tpm": 6000000
+    },
+    "global": {
+     "rpm": 10000,
+     "tpm": 6000000
+    }
+   },
+   "ca-central-1": {
+    "geo": {
+     "rpm": 10000,
+     "tpm": 6000000
+    },
+    "global": {
+     "rpm": 10000,
+     "tpm": 6000000
+    }
+   },
+   "eu-central-1": {
+    "geo": {
+     "rpm": 10000,
+     "tpm": 6000000
+    },
+    "global": {
+     "rpm": 10000,
+     "tpm": 6000000
+    }
+   },
+   "eu-north-1": {
+    "geo": {
+     "rpm": 10000,
+     "tpm": 6000000
+    },
+    "global": {
+     "rpm": 10000,
+     "tpm": 6000000
+    }
+   },
+   "eu-west-1": {
+    "geo": {
+     "rpm": 10000,
+     "tpm": 6000000
+    },
+    "global": {
+     "rpm": 10000,
+     "tpm": 6000000
+    }
+   },
+   "eu-west-2": {
+    "geo": {
+     "rpm": 10000,
+     "tpm": 6000000
+    },
+    "global": {
+     "rpm": 10000,
+     "tpm": 6000000
+    },
+    "in": {
+     "rpm": 5000,
+     "tpm": 3000000
+    }
+   },
+   "eu-west-3": {
+    "geo": {
+     "rpm": 10000,
+     "tpm": 6000000
+    },
+    "global": {
+     "rpm": 10000,
+     "tpm": 6000000
+    }
+   },
+   "sa-east-1": {
+    "global": {
+     "rpm": 10000,
+     "tpm": 6000000
+    }
+   },
+   "us-east-1": {
+    "geo": {
+     "rpm": 10000,
+     "tpm": 6000000
+    },
+    "global": {
+     "rpm": 10000,
+     "tpm": 6000000
+    }
+   },
+   "us-east-2": {
+    "geo": {
+     "rpm": 10000,
+     "tpm": 6000000
+    },
+    "global": {
+     "rpm": 10000,
+     "tpm": 6000000
+    }
+   },
+   "us-west-1": {
+    "geo": {
+     "rpm": 10000,
+     "tpm": 6000000
+    },
+    "global": {
+     "rpm": 10000,
+     "tpm": 6000000
+    }
+   },
+   "us-west-2": {
+    "geo": {
+     "rpm": 10000,
+     "tpm": 6000000
+    },
+    "global": {
+     "rpm": 10000,
+     "tpm": 6000000
+    }
+   }
+  },
+  "anthropic.claude-sonnet-5": {
+   "ap-northeast-1": {
+    "geo": {
+     "tpm": 6000000
+    },
+    "global": {
+     "tpm": 6000000
+    }
+   },
+   "ap-northeast-2": {
+    "global": {
+     "tpm": 6000000
+    },
+    "in": {
+     "tpm": 3000000
+    }
+   },
+   "ap-northeast-3": {
+    "geo": {
+     "tpm": 6000000
+    },
+    "global": {
+     "tpm": 6000000
+    }
+   },
+   "ap-south-1": {
+    "geo": {
+     "tpm": 6000000
+    },
+    "global": {
+     "tpm": 6000000
+    }
+   },
+   "ap-southeast-1": {
+    "global": {
+     "tpm": 6000000
+    },
+    "in": {
+     "tpm": 3000000
+    }
+   },
+   "ap-southeast-2": {
+    "geo": {
+     "tpm": 6000000
+    },
+    "global": {
+     "tpm": 6000000
+    }
+   },
+   "ca-central-1": {
+    "geo": {
+     "tpm": 6000000
+    },
+    "global": {
+     "tpm": 6000000
+    }
+   },
+   "eu-central-1": {
+    "geo": {
+     "tpm": 6000000
+    },
+    "global": {
+     "tpm": 6000000
+    }
+   },
+   "eu-north-1": {
+    "geo": {
+     "tpm": 6000000
+    },
+    "global": {
+     "tpm": 6000000
+    }
+   },
+   "eu-west-1": {
+    "geo": {
+     "tpm": 6000000
+    },
+    "global": {
+     "tpm": 6000000
+    }
+   },
+   "eu-west-2": {
+    "geo": {
+     "tpm": 6000000
+    },
+    "global": {
+     "tpm": 6000000
+    },
+    "in": {
+     "tpm": 3000000
+    }
+   },
+   "eu-west-3": {
+    "geo": {
+     "tpm": 6000000
+    },
+    "global": {
+     "tpm": 6000000
+    }
+   },
+   "sa-east-1": {
+    "global": {
+     "tpm": 6000000
+    }
+   },
+   "us-east-1": {
+    "geo": {
+     "tpm": 6000000
+    },
+    "global": {
+     "tpm": 6000000
+    }
+   },
+   "us-east-2": {
+    "geo": {
+     "tpm": 6000000
+    },
+    "global": {
+     "tpm": 6000000
+    }
+   },
+   "us-west-1": {
+    "geo": {
+     "tpm": 6000000
+    },
+    "global": {
+     "tpm": 6000000
+    }
+   },
+   "us-west-2": {
+    "geo": {
+     "tpm": 6000000
+    },
+    "global": {
+     "tpm": 6000000
+    }
+   }
+  },
+  "anthropic.claude-sonnet-5-5": {
+   "ap-northeast-1": {
+    "geo": {
+     "tpm": 6000000
+    },
+    "global": {
+     "tpm": 6000000
+    }
+   },
+   "ap-northeast-2": {
+    "global": {
+     "tpm": 6000000
+    }
+   },
+   "ap-northeast-3": {
+    "geo": {
+     "tpm": 6000000
+    },
+    "global": {
+     "tpm": 6000000
+    }
+   },
+   "ap-south-1": {
+    "global": {
+     "tpm": 6000000
+    }
+   },
+   "ap-southeast-1": {
+    "global": {
+     "tpm": 6000000
+    }
+   },
+   "ap-southeast-2": {
+    "geo": {
+     "tpm": 6000000
+    },
+    "global": {
+     "tpm": 6000000
+    }
+   },
+   "ca-central-1": {
+    "geo": {
+     "tpm": 6000000
+    },
+    "global": {
+     "tpm": 6000000
+    }
+   },
+   "eu-central-1": {
+    "geo": {
+     "tpm": 6000000
+    },
+    "global": {
+     "tpm": 6000000
+    }
+   },
+   "eu-north-1": {
+    "geo": {
+     "tpm": 6000000
+    },
+    "global": {
+     "tpm": 6000000
+    }
+   },
+   "eu-west-1": {
+    "geo": {
+     "tpm": 6000000
+    },
+    "global": {
+     "tpm": 6000000
+    }
+   },
+   "eu-west-2": {
+    "geo": {
+     "tpm": 6000000
+    },
+    "global": {
+     "tpm": 6000000
+    }
+   },
+   "eu-west-3": {
+    "geo": {
+     "tpm": 6000000
+    },
+    "global": {
+     "tpm": 6000000
+    }
+   },
+   "sa-east-1": {
+    "global": {
+     "tpm": 6000000
+    }
+   },
+   "us-east-1": {
+    "geo": {
+     "tpm": 6000000
+    },
+    "global": {
+     "tpm": 6000000
+    }
+   },
+   "us-east-2": {
+    "geo": {
+     "tpm": 6000000
+    },
+    "global": {
+     "tpm": 6000000
+    }
+   },
+   "us-west-1": {
+    "geo": {
+     "tpm": 6000000
+    },
+    "global": {
+     "tpm": 6000000
+    }
+   },
+   "us-west-2": {
+    "geo": {
+     "tpm": 6000000
+    },
+    "global": {
+     "tpm": 6000000
+    }
+   }
+  },
+  "cohere.embed-english-v3": {
+   "ap-northeast-1": {
+    "in": {
+     "rpm": 2000,
+     "tpm": 300000
+    }
+   },
+   "ap-northeast-2": {
+    "in": {
+     "rpm": 2000,
+     "tpm": 300000
+    }
+   },
+   "ap-south-1": {
+    "in": {
+     "rpm": 2000,
+     "tpm": 300000
+    }
+   },
+   "ap-southeast-1": {
+    "in": {
+     "rpm": 2000,
+     "tpm": 300000
+    }
+   },
+   "ap-southeast-2": {
+    "in": {
+     "rpm": 2000,
+     "tpm": 300000
+    }
+   },
+   "ca-central-1": {
+    "in": {
+     "rpm": 2000,
+     "tpm": 300000
+    }
+   },
+   "eu-central-1": {
+    "in": {
+     "rpm": 2000,
+     "tpm": 300000
+    }
+   },
+   "eu-west-1": {
+    "in": {
+     "rpm": 2000,
+     "tpm": 300000
+    }
+   },
+   "eu-west-2": {
+    "in": {
+     "rpm": 2000,
+     "tpm": 300000
+    }
+   },
+   "eu-west-3": {
+    "in": {
+     "rpm": 2000,
+     "tpm": 300000
+    }
+   },
+   "sa-east-1": {
+    "in": {
+     "rpm": 2000,
+     "tpm": 300000
+    }
+   },
+   "us-east-1": {
+    "in": {
+     "rpm": 2000,
+     "tpm": 300000
+    }
+   },
+   "us-west-2": {
+    "in": {
+     "rpm": 2000,
+     "tpm": 300000
+    }
+   }
+  },
+  "cohere.embed-multilingual-v3": {
+   "ap-northeast-1": {
+    "in": {
+     "rpm": 2000,
+     "tpm": 300000
+    }
+   },
+   "ap-northeast-2": {
+    "in": {
+     "rpm": 2000,
+     "tpm": 300000
+    }
+   },
+   "ap-south-1": {
+    "in": {
+     "rpm": 2000,
+     "tpm": 300000
+    }
+   },
+   "ap-southeast-1": {
+    "in": {
+     "rpm": 2000,
+     "tpm": 300000
+    }
+   },
+   "ap-southeast-2": {
+    "in": {
+     "rpm": 2000,
+     "tpm": 300000
+    }
+   },
+   "ca-central-1": {
+    "in": {
+     "rpm": 2000,
+     "tpm": 300000
+    }
+   },
+   "eu-central-1": {
+    "in": {
+     "rpm": 2000,
+     "tpm": 300000
+    }
+   },
+   "eu-west-1": {
+    "in": {
+     "rpm": 2000,
+     "tpm": 300000
+    }
+   },
+   "eu-west-2": {
+    "in": {
+     "rpm": 2000,
+     "tpm": 300000
+    }
+   },
+   "eu-west-3": {
+    "in": {
+     "rpm": 2000,
+     "tpm": 300000
+    }
+   },
+   "sa-east-1": {
+    "in": {
+     "rpm": 2000,
+     "tpm": 300000
+    }
+   },
+   "us-east-1": {
+    "in": {
+     "rpm": 2000,
+     "tpm": 300000
+    }
+   },
+   "us-west-2": {
+    "in": {
+     "rpm": 2000,
+     "tpm": 300000
+    }
+   }
+  },
+  "cohere.embed-v4:0": {
+   "ap-northeast-1": {
+    "global": {
+     "rpm": 2000,
+     "tpm": 300000
+    },
+    "in": {
+     "rpm": 1000,
+     "tpm": 150000
+    }
+   },
+   "ap-northeast-2": {
+    "global": {
+     "rpm": 2000,
+     "tpm": 300000
+    }
+   },
+   "ap-northeast-3": {
+    "global": {
+     "rpm": 2000,
+     "tpm": 300000
+    }
+   },
+   "ap-south-1": {
+    "global": {
+     "rpm": 2000,
+     "tpm": 300000
+    }
+   },
+   "ap-southeast-1": {
+    "global": {
+     "rpm": 2000,
+     "tpm": 300000
+    }
+   },
+   "ap-southeast-2": {
+    "global": {
+     "rpm": 2000,
+     "tpm": 300000
+    }
+   },
+   "ca-central-1": {
+    "global": {
+     "rpm": 2000,
+     "tpm": 300000
+    }
+   },
+   "eu-central-1": {
+    "geo": {
+     "rpm": 2000,
+     "tpm": 300000
+    },
+    "global": {
+     "rpm": 2000,
+     "tpm": 300000
+    }
+   },
+   "eu-north-1": {
+    "geo": {
+     "rpm": 2000,
+     "tpm": 300000
+    },
+    "global": {
+     "rpm": 2000,
+     "tpm": 300000
+    }
+   },
+   "eu-west-1": {
+    "geo": {
+     "rpm": 2000,
+     "tpm": 300000
+    },
+    "global": {
+     "rpm": 2000,
+     "tpm": 300000
+    },
+    "in": {
+     "rpm": 1000,
+     "tpm": 150000
+    }
+   },
+   "eu-west-2": {
+    "global": {
+     "rpm": 2000,
+     "tpm": 300000
+    }
+   },
+   "eu-west-3": {
+    "geo": {
+     "rpm": 2000,
+     "tpm": 300000
+    },
+    "global": {
+     "rpm": 2000,
+     "tpm": 300000
+    }
+   },
+   "sa-east-1": {
+    "global": {
+     "rpm": 2000,
+     "tpm": 300000
+    }
+   },
+   "us-east-1": {
+    "geo": {
+     "rpm": 2000,
+     "tpm": 300000
+    },
+    "global": {
+     "rpm": 2000,
+     "tpm": 300000
+    },
+    "in": {
+     "rpm": 1000,
+     "tpm": 150000
+    }
+   },
+   "us-east-2": {
+    "geo": {
+     "rpm": 2000,
+     "tpm": 300000
+    },
+    "global": {
+     "rpm": 2000,
+     "tpm": 300000
+    }
+   },
+   "us-west-1": {
+    "geo": {
+     "rpm": 2000,
+     "tpm": 300000
+    },
+    "global": {
+     "rpm": 2000,
+     "tpm": 300000
+    }
+   },
+   "us-west-2": {
+    "geo": {
+     "rpm": 2000,
+     "tpm": 300000
+    },
+    "global": {
+     "rpm": 2000,
+     "tpm": 300000
+    }
+   }
+  },
+  "cohere.rerank-v3-5:0": {
+   "ap-northeast-1": {
+    "in": {
+     "rpm": 250
+    }
+   },
+   "ca-central-1": {
+    "in": {
+     "rpm": 250
+    }
+   },
+   "eu-central-1": {
+    "in": {
+     "rpm": 250
+    }
+   },
+   "us-east-1": {
+    "in": {
+     "rpm": 250
+    }
+   },
+   "us-west-2": {
+    "in": {
+     "rpm": 250
+    }
+   }
+  },
+  "deepseek.v3.2": {
+   "ap-northeast-1": {
+    "in": {
+     "rpm": 10000,
+     "tpm": 100000000
+    }
+   },
+   "ap-south-1": {
+    "in": {
+     "rpm": 10000,
+     "tpm": 100000000
+    }
+   },
+   "ap-southeast-2": {
+    "in": {
+     "rpm": 10000,
+     "tpm": 100000000
+    }
+   },
+   "eu-north-1": {
+    "in": {
+     "rpm": 10000,
+     "tpm": 100000000
+    }
+   },
+   "eu-west-2": {
+    "in": {
+     "rpm": 10000,
+     "tpm": 100000000
+    }
+   },
+   "sa-east-1": {
+    "in": {
+     "rpm": 10000,
+     "tpm": 100000000
+    }
+   },
+   "us-east-1": {
+    "in": {
+     "rpm": 10000,
+     "tpm": 100000000
+    }
+   },
+   "us-east-2": {
+    "in": {
+     "rpm": 10000,
+     "tpm": 100000000
+    }
+   },
+   "us-west-2": {
+    "in": {
+     "rpm": 10000,
+     "tpm": 100000000
+    }
+   }
+  },
+  "minimax.minimax-m2": {
+   "ap-northeast-1": {
+    "in": {
+     "rpm": 10000,
+     "tpm": 100000000
+    }
+   },
+   "ap-south-1": {
+    "in": {
+     "rpm": 10000,
+     "tpm": 100000000
+    }
+   },
+   "ap-southeast-2": {
+    "in": {
+     "rpm": 10000,
+     "tpm": 100000000
+    }
+   },
+   "eu-west-1": {
+    "in": {
+     "rpm": 10000,
+     "tpm": 100000000
+    }
+   },
+   "eu-west-2": {
+    "in": {
+     "rpm": 10000,
+     "tpm": 100000000
+    }
+   },
+   "sa-east-1": {
+    "in": {
+     "rpm": 10000,
+     "tpm": 100000000
+    }
+   },
+   "us-east-1": {
+    "in": {
+     "rpm": 10000,
+     "tpm": 100000000
+    }
+   },
+   "us-east-2": {
+    "in": {
+     "rpm": 10000,
+     "tpm": 100000000
+    }
+   },
+   "us-west-2": {
+    "in": {
+     "rpm": 10000,
+     "tpm": 100000000
+    }
+   }
+  },
+  "minimax.minimax-m2.1": {
+   "ap-northeast-1": {
+    "in": {
+     "rpm": 10000,
+     "tpm": 100000000
+    }
+   },
+   "ap-south-1": {
+    "in": {
+     "rpm": 10000,
+     "tpm": 100000000
+    }
+   },
+   "ap-southeast-2": {
+    "in": {
+     "rpm": 10000,
+     "tpm": 100000000
+    }
+   },
+   "eu-central-1": {
+    "in": {
+     "rpm": 10000,
+     "tpm": 100000000
+    }
+   },
+   "eu-north-1": {
+    "in": {
+     "rpm": 10000,
+     "tpm": 100000000
+    }
+   },
+   "eu-west-1": {
+    "in": {
+     "rpm": 10000,
+     "tpm": 100000000
+    }
+   },
+   "eu-west-2": {
+    "in": {
+     "rpm": 10000,
+     "tpm": 100000000
+    }
+   },
+   "sa-east-1": {
+    "in": {
+     "rpm": 10000,
+     "tpm": 100000000
+    }
+   },
+   "us-east-1": {
+    "in": {
+     "rpm": 10000,
+     "tpm": 100000000
+    }
+   },
+   "us-east-2": {
+    "in": {
+     "rpm": 10000,
+     "tpm": 100000000
+    }
+   },
+   "us-west-2": {
+    "in": {
+     "rpm": 10000,
+     "tpm": 100000000
+    }
+   }
+  },
+  "minimax.minimax-m2.5": {
+   "ap-northeast-1": {
+    "in": {
+     "rpm": 10000,
+     "tpm": 100000000
+    }
+   },
+   "ap-south-1": {
+    "in": {
+     "rpm": 10000,
+     "tpm": 100000000
+    }
+   },
+   "ap-southeast-2": {
+    "in": {
+     "rpm": 10000,
+     "tpm": 100000000
+    }
+   },
+   "eu-central-1": {
+    "in": {
+     "rpm": 10000,
+     "tpm": 100000000
+    }
+   },
+   "eu-north-1": {
+    "in": {
+     "rpm": 10000,
+     "tpm": 100000000
+    }
+   },
+   "eu-west-1": {
+    "in": {
+     "rpm": 10000,
+     "tpm": 100000000
+    }
+   },
+   "eu-west-2": {
+    "in": {
+     "rpm": 10000,
+     "tpm": 100000000
+    }
+   },
+   "sa-east-1": {
+    "in": {
+     "rpm": 10000,
+     "tpm": 100000000
+    }
+   },
+   "us-east-1": {
+    "in": {
+     "rpm": 10000,
+     "tpm": 100000000
+    }
+   },
+   "us-east-2": {
+    "in": {
+     "rpm": 10000,
+     "tpm": 100000000
+    }
+   },
+   "us-west-2": {
+    "in": {
+     "rpm": 10000,
+     "tpm": 100000000
+    }
+   }
+  },
+  "mistral.ministral-3-14b-instruct": {
+   "ap-northeast-1": {
+    "in": {
+     "rpm": 10000,
+     "tpm": 100000000
+    }
+   },
+   "ap-south-1": {
+    "in": {
+     "rpm": 10000,
+     "tpm": 100000000
+    }
+   },
+   "ap-southeast-2": {
+    "in": {
+     "rpm": 10000,
+     "tpm": 100000000
+    }
+   },
+   "eu-west-1": {
+    "in": {
+     "rpm": 10000,
+     "tpm": 100000000
+    }
+   },
+   "eu-west-2": {
+    "in": {
+     "rpm": 10000,
+     "tpm": 100000000
+    }
+   },
+   "sa-east-1": {
+    "in": {
+     "rpm": 10000,
+     "tpm": 100000000
+    }
+   },
+   "us-east-1": {
+    "in": {
+     "rpm": 10000,
+     "tpm": 100000000
+    }
+   },
+   "us-east-2": {
+    "in": {
+     "rpm": 10000,
+     "tpm": 100000000
+    }
+   },
+   "us-west-2": {
+    "in": {
+     "rpm": 10000,
+     "tpm": 100000000
+    }
+   }
+  },
+  "mistral.mistral-large-2407-v1:0": {
+   "us-west-2": {
+    "in": {
+     "rpm": 400,
+     "tpm": 300000
+    }
+   }
+  },
+  "mistral.mistral-large-3-675b-instruct": {
+   "ap-northeast-1": {
+    "in": {
+     "rpm": 10000,
+     "tpm": 100000000
+    }
+   },
+   "ap-south-1": {
+    "in": {
+     "rpm": 10000,
+     "tpm": 100000000
+    }
+   },
+   "ap-southeast-2": {
+    "in": {
+     "rpm": 10000,
+     "tpm": 100000000
+    }
+   },
+   "sa-east-1": {
+    "in": {
+     "rpm": 10000,
+     "tpm": 100000000
+    }
+   },
+   "us-east-1": {
+    "in": {
+     "rpm": 10000,
+     "tpm": 100000000
+    }
+   },
+   "us-east-2": {
+    "in": {
+     "rpm": 10000,
+     "tpm": 100000000
+    }
+   },
+   "us-west-2": {
+    "in": {
+     "rpm": 10000,
+     "tpm": 100000000
+    }
+   }
+  },
+  "moonshot.kimi-k2-thinking": {
+   "ap-northeast-1": {
+    "in": {
+     "rpm": 10000,
+     "tpm": 100000000
+    }
+   },
+   "ap-south-1": {
+    "in": {
+     "rpm": 10000,
+     "tpm": 100000000
+    }
+   },
+   "ap-southeast-2": {
+    "in": {
+     "rpm": 10000,
+     "tpm": 100000000
+    }
+   },
+   "sa-east-1": {
+    "in": {
+     "rpm": 10000,
+     "tpm": 100000000
+    }
+   },
+   "us-east-1": {
+    "in": {
+     "rpm": 10000,
+     "tpm": 100000000
+    }
+   },
+   "us-east-2": {
+    "in": {
+     "rpm": 10000,
+     "tpm": 100000000
+    }
+   },
+   "us-west-2": {
+    "in": {
+     "rpm": 10000,
+     "tpm": 100000000
+    }
+   }
+  },
+  "moonshotai.kimi-k2.5": {
+   "ap-northeast-1": {
+    "in": {
+     "rpm": 10000,
+     "tpm": 100000000
+    }
+   },
+   "ap-south-1": {
+    "in": {
+     "rpm": 10000,
+     "tpm": 100000000
+    }
+   },
+   "ap-southeast-2": {
+    "in": {
+     "rpm": 10000,
+     "tpm": 100000000
+    }
+   },
+   "eu-north-1": {
+    "in": {
+     "rpm": 10000,
+     "tpm": 100000000
+    }
+   },
+   "eu-west-2": {
+    "in": {
+     "rpm": 10000,
+     "tpm": 100000000
+    }
+   },
+   "sa-east-1": {
+    "in": {
+     "rpm": 10000,
+     "tpm": 100000000
+    }
+   },
+   "us-east-1": {
+    "in": {
+     "rpm": 10000,
+     "tpm": 100000000
+    }
+   },
+   "us-east-2": {
+    "in": {
+     "rpm": 10000,
+     "tpm": 100000000
+    }
+   },
+   "us-west-2": {
+    "in": {
+     "rpm": 10000,
+     "tpm": 100000000
+    }
+   }
+  },
+  "moonshotai.kimi-k3": {
+   "ap-northeast-1": {
+    "global": {
+     "tpm": 10000000
+    }
+   },
+   "ap-northeast-2": {
+    "global": {
+     "tpm": 10000000
+    }
+   },
+   "ap-northeast-3": {
+    "global": {
+     "tpm": 10000000
+    }
+   },
+   "ap-south-1": {
+    "global": {
+     "tpm": 10000000
+    }
+   },
+   "ap-southeast-1": {
+    "global": {
+     "tpm": 10000000
+    }
+   },
+   "ap-southeast-2": {
+    "global": {
+     "tpm": 10000000
+    }
+   },
+   "ca-central-1": {
+    "geo": {
+     "tpm": 10000000
+    },
+    "global": {
+     "tpm": 10000000
+    }
+   },
+   "eu-central-1": {
+    "global": {
+     "tpm": 10000000
+    }
+   },
+   "eu-north-1": {
+    "global": {
+     "tpm": 10000000
+    }
+   },
+   "eu-west-1": {
+    "global": {
+     "tpm": 10000000
+    }
+   },
+   "eu-west-2": {
+    "global": {
+     "tpm": 10000000
+    }
+   },
+   "eu-west-3": {
+    "global": {
+     "tpm": 10000000
+    }
+   },
+   "sa-east-1": {
+    "global": {
+     "tpm": 10000000
+    }
+   },
+   "us-east-1": {
+    "geo": {
+     "tpm": 10000000
+    },
+    "global": {
+     "tpm": 10000000
+    }
+   },
+   "us-east-2": {
+    "geo": {
+     "tpm": 10000000
+    },
+    "global": {
+     "tpm": 10000000
+    }
+   },
+   "us-west-1": {
+    "geo": {
+     "tpm": 10000000
+    },
+    "global": {
+     "tpm": 10000000
+    }
+   },
+   "us-west-2": {
+    "geo": {
+     "tpm": 10000000
+    },
+    "global": {
+     "tpm": 10000000
+    }
+   }
+  },
+  "moonshotai.kimi-k3.1": {
+   "ap-northeast-1": {
+    "global": {
+     "tpm": 1000000
+    }
+   },
+   "ap-northeast-2": {
+    "global": {
+     "tpm": 1000000
+    }
+   },
+   "ap-northeast-3": {
+    "global": {
+     "tpm": 1000000
+    }
+   },
+   "ap-south-1": {
+    "geo": {
+     "tpm": 1000000
+    },
+    "global": {
+     "tpm": 1000000
+    }
+   },
+   "ap-southeast-1": {
+    "global": {
+     "tpm": 1000000
+    }
+   },
+   "ap-southeast-2": {
+    "global": {
+     "tpm": 1000000
+    }
+   },
+   "ca-central-1": {
+    "geo": {
+     "tpm": 1000000
+    },
+    "global": {
+     "tpm": 1000000
+    }
+   },
+   "eu-central-1": {
+    "global": {
+     "tpm": 1000000
+    }
+   },
+   "eu-north-1": {
+    "global": {
+     "tpm": 1000000
+    }
+   },
+   "eu-west-1": {
+    "global": {
+     "tpm": 1000000
+    }
+   },
+   "eu-west-2": {
+    "global": {
+     "tpm": 1000000
+    }
+   },
+   "eu-west-3": {
+    "global": {
+     "tpm": 1000000
+    }
+   },
+   "sa-east-1": {
+    "global": {
+     "tpm": 1000000
+    }
+   },
+   "us-east-1": {
+    "geo": {
+     "tpm": 1000000
+    },
+    "global": {
+     "tpm": 1000000
+    }
+   },
+   "us-east-2": {
+    "geo": {
+     "tpm": 1000000
+    },
+    "global": {
+     "tpm": 1000000
+    }
+   },
+   "us-west-1": {
+    "geo": {
+     "tpm": 1000000
+    },
+    "global": {
+     "tpm": 1000000
+    }
+   },
+   "us-west-2": {
+    "geo": {
+     "tpm": 1000000
+    },
+    "global": {
+     "tpm": 1000000
+    }
+   }
+  },
+  "nvidia.nemotron-nano-3-30b": {
+   "ap-northeast-1": {
+    "in": {
+     "rpm": 10000,
+     "tpm": 100000000
+    }
+   },
+   "ap-south-1": {
+    "in": {
+     "rpm": 10000,
+     "tpm": 100000000
+    }
+   },
+   "ap-southeast-2": {
+    "in": {
+     "rpm": 10000,
+     "tpm": 100000000
+    }
+   },
+   "eu-west-1": {
+    "in": {
+     "rpm": 10000,
+     "tpm": 100000000
+    }
+   },
+   "eu-west-2": {
+    "in": {
+     "rpm": 10000,
+     "tpm": 100000000
+    }
+   },
+   "sa-east-1": {
+    "in": {
+     "rpm": 10000,
+     "tpm": 100000000
+    }
+   },
+   "us-east-1": {
+    "in": {
+     "rpm": 10000,
+     "tpm": 100000000
+    }
+   },
+   "us-east-2": {
+    "in": {
+     "rpm": 10000,
+     "tpm": 100000000
+    }
+   },
+   "us-west-2": {
+    "in": {
+     "rpm": 10000,
+     "tpm": 100000000
+    }
+   }
+  },
+  "nvidia.nemotron-super-3-120b": {
+   "ap-northeast-1": {
+    "in": {
+     "rpm": 10000,
+     "tpm": 100000000
+    }
+   },
+   "ap-south-1": {
+    "in": {
+     "rpm": 10000,
+     "tpm": 100000000
+    }
+   },
+   "ap-southeast-2": {
+    "in": {
+     "rpm": 10000,
+     "tpm": 100000000
+    }
+   },
+   "eu-central-1": {
+    "in": {
+     "rpm": 10000,
+     "tpm": 100000000
+    }
+   },
+   "eu-north-1": {
+    "in": {
+     "rpm": 10000,
+     "tpm": 100000000
+    }
+   },
+   "eu-west-1": {
+    "in": {
+     "rpm": 10000,
+     "tpm": 100000000
+    }
+   },
+   "eu-west-2": {
+    "in": {
+     "rpm": 10000,
+     "tpm": 100000000
+    }
+   },
+   "sa-east-1": {
+    "in": {
+     "rpm": 10000,
+     "tpm": 100000000
+    }
+   },
+   "us-east-1": {
+    "in": {
+     "rpm": 10000,
+     "tpm": 100000000
+    }
+   },
+   "us-east-2": {
+    "in": {
+     "rpm": 10000,
+     "tpm": 100000000
+    }
+   },
+   "us-west-2": {
+    "in": {
+     "rpm": 10000,
+     "tpm": 100000000
+    }
+   }
+  },
+  "openai.gpt-5.4": {
+   "ap-northeast-1": {
+    "global": {
+     "tpm": 80000000
+    }
+   },
+   "ap-northeast-2": {
+    "global": {
+     "tpm": 80000000
+    }
+   },
+   "ap-northeast-3": {
+    "global": {
+     "tpm": 80000000
+    }
+   },
+   "ap-south-1": {
+    "global": {
+     "tpm": 80000000
+    }
+   },
+   "ap-southeast-1": {
+    "global": {
+     "tpm": 80000000
+    }
+   },
+   "ap-southeast-2": {
+    "global": {
+     "tpm": 80000000
+    }
+   },
+   "ca-central-1": {
+    "geo": {
+     "tpm": 80000000
+    },
+    "global": {
+     "tpm": 80000000
+    }
+   },
+   "eu-central-1": {
+    "global": {
+     "tpm": 80000000
+    }
+   },
+   "eu-north-1": {
+    "global": {
+     "tpm": 80000000
+    }
+   },
+   "eu-west-1": {
+    "global": {
+     "tpm": 80000000
+    }
+   },
+   "eu-west-2": {
+    "global": {
+     "tpm": 80000000
+    }
+   },
+   "eu-west-3": {
+    "global": {
+     "tpm": 80000000
+    }
+   },
+   "sa-east-1": {
+    "global": {
+     "tpm": 80000000
+    }
+   },
+   "us-east-1": {
+    "geo": {
+     "tpm": 80000000
+    },
+    "global": {
+     "tpm": 80000000
+    }
+   },
+   "us-east-2": {
+    "geo": {
+     "tpm": 80000000
+    },
+    "global": {
+     "tpm": 80000000
+    }
+   },
+   "us-west-1": {
+    "geo": {
+     "tpm": 80000000
+    },
+    "global": {
+     "tpm": 80000000
+    }
+   },
+   "us-west-2": {
+    "geo": {
+     "tpm": 80000000
+    },
+    "global": {
+     "tpm": 80000000
+    }
+   }
+  },
+  "openai.gpt-5.5": {
+   "ap-northeast-1": {
+    "global": {
+     "tpm": 40000000
+    }
+   },
+   "ap-northeast-2": {
+    "global": {
+     "tpm": 40000000
+    }
+   },
+   "ap-northeast-3": {
+    "global": {
+     "tpm": 40000000
+    }
+   },
+   "ap-south-1": {
+    "global": {
+     "tpm": 40000000
+    }
+   },
+   "ap-southeast-1": {
+    "global": {
+     "tpm": 40000000
+    }
+   },
+   "ap-southeast-2": {
+    "global": {
+     "tpm": 40000000
+    }
+   },
+   "ca-central-1": {
+    "geo": {
+     "tpm": 40000000
+    },
+    "global": {
+     "tpm": 40000000
+    }
+   },
+   "eu-central-1": {
+    "global": {
+     "tpm": 40000000
+    }
+   },
+   "eu-north-1": {
+    "global": {
+     "tpm": 40000000
+    }
+   },
+   "eu-west-1": {
+    "global": {
+     "tpm": 40000000
+    }
+   },
+   "eu-west-2": {
+    "global": {
+     "tpm": 40000000
+    }
+   },
+   "eu-west-3": {
+    "global": {
+     "tpm": 40000000
+    }
+   },
+   "sa-east-1": {
+    "global": {
+     "tpm": 40000000
+    }
+   },
+   "us-east-1": {
+    "geo": {
+     "tpm": 40000000
+    },
+    "global": {
+     "tpm": 40000000
+    }
+   },
+   "us-east-2": {
+    "geo": {
+     "tpm": 40000000
+    },
+    "global": {
+     "tpm": 40000000
+    }
+   },
+   "us-west-1": {
+    "geo": {
+     "tpm": 40000000
+    },
+    "global": {
+     "tpm": 40000000
+    }
+   },
+   "us-west-2": {
+    "geo": {
+     "tpm": 40000000
+    },
+    "global": {
+     "tpm": 40000000
+    }
+   }
+  },
+  "openai.gpt-5.6-luna": {
+   "ap-northeast-1": {
+    "global": {
+     "tpm": 4000000
+    }
+   },
+   "ap-northeast-2": {
+    "global": {
+     "tpm": 4000000
+    }
+   },
+   "ap-northeast-3": {
+    "global": {
+     "tpm": 4000000
+    }
+   },
+   "ap-south-1": {
+    "geo": {
+     "tpm": 4000000
+    },
+    "global": {
+     "tpm": 4000000
+    }
+   },
+   "ap-southeast-1": {
+    "global": {
+     "tpm": 4000000
+    }
+   },
+   "ap-southeast-2": {
+    "global": {
+     "tpm": 4000000
+    }
+   },
+   "ca-central-1": {
+    "geo": {
+     "tpm": 4000000
+    },
+    "global": {
+     "tpm": 4000000
+    }
+   },
+   "eu-central-1": {
+    "global": {
+     "tpm": 4000000
+    }
+   },
+   "eu-north-1": {
+    "global": {
+     "tpm": 4000000
+    }
+   },
+   "eu-west-1": {
+    "global": {
+     "tpm": 4000000
+    }
+   },
+   "eu-west-2": {
+    "global": {
+     "tpm": 4000000
+    }
+   },
+   "eu-west-3": {
+    "global": {
+     "tpm": 4000000
+    }
+   },
+   "sa-east-1": {
+    "global": {
+     "tpm": 4000000
+    }
+   },
+   "us-east-1": {
+    "geo": {
+     "tpm": 4000000
+    },
+    "global": {
+     "tpm": 4000000
+    }
+   },
+   "us-east-2": {
+    "geo": {
+     "tpm": 4000000
+    },
+    "global": {
+     "tpm": 4000000
+    }
+   },
+   "us-west-1": {
+    "geo": {
+     "tpm": 4000000
+    },
+    "global": {
+     "tpm": 4000000
+    }
+   },
+   "us-west-2": {
+    "geo": {
+     "tpm": 4000000
+    },
+    "global": {
+     "tpm": 4000000
+    }
+   }
+  },
+  "openai.gpt-5.6-sol": {
+   "ap-northeast-1": {
+    "global": {
+     "tpm": 2000000
+    }
+   },
+   "ap-northeast-2": {
+    "global": {
+     "tpm": 2000000
+    }
+   },
+   "ap-northeast-3": {
+    "global": {
+     "tpm": 2000000
+    }
+   },
+   "ap-south-1": {
+    "global": {
+     "tpm": 2000000
+    }
+   },
+   "ap-southeast-1": {
+    "global": {
+     "tpm": 2000000
+    }
+   },
+   "ap-southeast-2": {
+    "global": {
+     "tpm": 2000000
+    }
+   },
+   "ca-central-1": {
+    "geo": {
+     "tpm": 2000000
+    },
+    "global": {
+     "tpm": 2000000
+    }
+   },
+   "eu-central-1": {
+    "global": {
+     "tpm": 2000000
+    }
+   },
+   "eu-north-1": {
+    "global": {
+     "tpm": 2000000
+    }
+   },
+   "eu-west-1": {
+    "global": {
+     "tpm": 2000000
+    }
+   },
+   "eu-west-2": {
+    "global": {
+     "tpm": 2000000
+    }
+   },
+   "eu-west-3": {
+    "global": {
+     "tpm": 2000000
+    }
+   },
+   "sa-east-1": {
+    "global": {
+     "tpm": 2000000
+    }
+   },
+   "us-east-1": {
+    "geo": {
+     "tpm": 2000000
+    },
+    "global": {
+     "tpm": 2000000
+    }
+   },
+   "us-east-2": {
+    "geo": {
+     "tpm": 2000000
+    },
+    "global": {
+     "tpm": 2000000
+    }
+   },
+   "us-west-1": {
+    "geo": {
+     "tpm": 2000000
+    },
+    "global": {
+     "tpm": 2000000
+    }
+   },
+   "us-west-2": {
+    "geo": {
+     "tpm": 2000000
+    },
+    "global": {
+     "tpm": 2000000
+    }
+   }
+  },
+  "openai.gpt-5.6-terra": {
+   "ap-northeast-1": {
+    "global": {
+     "tpm": 20000000
+    }
+   },
+   "ap-northeast-2": {
+    "global": {
+     "tpm": 20000000
+    }
+   },
+   "ap-northeast-3": {
+    "global": {
+     "tpm": 20000000
+    }
+   },
+   "ap-south-1": {
+    "geo": {
+     "tpm": 20000000
+    },
+    "global": {
+     "tpm": 20000000
+    }
+   },
+   "ap-southeast-1": {
+    "global": {
+     "tpm": 20000000
+    }
+   },
+   "ap-southeast-2": {
+    "global": {
+     "tpm": 20000000
+    }
+   },
+   "ca-central-1": {
+    "geo": {
+     "tpm": 20000000
+    },
+    "global": {
+     "tpm": 20000000
+    }
+   },
+   "eu-central-1": {
+    "global": {
+     "tpm": 20000000
+    }
+   },
+   "eu-north-1": {
+    "global": {
+     "tpm": 20000000
+    }
+   },
+   "eu-west-1": {
+    "global": {
+     "tpm": 20000000
+    }
+   },
+   "eu-west-2": {
+    "global": {
+     "tpm": 20000000
+    }
+   },
+   "eu-west-3": {
+    "global": {
+     "tpm": 20000000
+    }
+   },
+   "sa-east-1": {
+    "global": {
+     "tpm": 20000000
+    }
+   },
+   "us-east-1": {
+    "geo": {
+     "tpm": 20000000
+    },
+    "global": {
+     "tpm": 20000000
+    }
+   },
+   "us-east-2": {
+    "geo": {
+     "tpm": 20000000
+    },
+    "global": {
+     "tpm": 20000000
+    }
+   },
+   "us-west-1": {
+    "geo": {
+     "tpm": 20000000
+    },
+    "global": {
+     "tpm": 20000000
+    }
+   },
+   "us-west-2": {
+    "geo": {
+     "tpm": 20000000
+    },
+    "global": {
+     "tpm": 20000000
+    }
+   }
+  },
+  "openai.gpt-6-astra": {
+   "ap-northeast-1": {
+    "global": {
+     "tpm": 4000000
+    }
+   },
+   "ap-northeast-2": {
+    "global": {
+     "tpm": 4000000
+    }
+   },
+   "ap-northeast-3": {
+    "global": {
+     "tpm": 4000000
+    }
+   },
+   "ap-south-1": {
+    "global": {
+     "tpm": 4000000
+    }
+   },
+   "ap-southeast-1": {
+    "global": {
+     "tpm": 4000000
+    }
+   },
+   "ap-southeast-2": {
+    "global": {
+     "tpm": 4000000
+    }
+   },
+   "ca-central-1": {
+    "global": {
+     "tpm": 4000000
+    }
+   },
+   "eu-central-1": {
+    "global": {
+     "tpm": 4000000
+    }
+   },
+   "eu-north-1": {
+    "global": {
+     "tpm": 4000000
+    }
+   },
+   "eu-west-1": {
+    "global": {
+     "tpm": 4000000
+    }
+   },
+   "eu-west-2": {
+    "global": {
+     "tpm": 4000000
+    }
+   },
+   "eu-west-3": {
+    "global": {
+     "tpm": 4000000
+    }
+   },
+   "sa-east-1": {
+    "global": {
+     "tpm": 4000000
+    }
+   },
+   "us-east-1": {
+    "geo": {
+     "tpm": 4000000
+    },
+    "global": {
+     "tpm": 4000000
+    }
+   },
+   "us-east-2": {
+    "geo": {
+     "tpm": 4000000
+    },
+    "global": {
+     "tpm": 4000000
+    }
+   },
+   "us-west-1": {
+    "geo": {
+     "tpm": 4000000
+    },
+    "global": {
+     "tpm": 4000000
+    }
+   },
+   "us-west-2": {
+    "geo": {
+     "tpm": 4000000
+    },
+    "global": {
+     "tpm": 4000000
+    }
+   }
+  },
+  "openai.gpt-6-luna": {
+   "ap-northeast-1": {
+    "global": {
+     "tpm": 4000000
+    }
+   },
+   "ap-northeast-2": {
+    "global": {
+     "tpm": 4000000
+    }
+   },
+   "ap-northeast-3": {
+    "global": {
+     "tpm": 4000000
+    }
+   },
+   "ap-south-1": {
+    "global": {
+     "tpm": 4000000
+    }
+   },
+   "ap-southeast-1": {
+    "global": {
+     "tpm": 4000000
+    }
+   },
+   "ap-southeast-2": {
+    "global": {
+     "tpm": 4000000
+    }
+   },
+   "ca-central-1": {
+    "geo": {
+     "tpm": 4000000
+    },
+    "global": {
+     "tpm": 4000000
+    }
+   },
+   "eu-central-1": {
+    "global": {
+     "tpm": 4000000
+    }
+   },
+   "eu-north-1": {
+    "global": {
+     "tpm": 4000000
+    }
+   },
+   "eu-west-1": {
+    "global": {
+     "tpm": 4000000
+    }
+   },
+   "eu-west-2": {
+    "global": {
+     "tpm": 4000000
+    }
+   },
+   "eu-west-3": {
+    "global": {
+     "tpm": 4000000
+    }
+   },
+   "sa-east-1": {
+    "global": {
+     "tpm": 4000000
+    }
+   },
+   "us-east-1": {
+    "geo": {
+     "tpm": 4000000
+    },
+    "global": {
+     "tpm": 4000000
+    }
+   },
+   "us-east-2": {
+    "geo": {
+     "tpm": 4000000
+    },
+    "global": {
+     "tpm": 4000000
+    }
+   },
+   "us-west-1": {
+    "geo": {
+     "tpm": 4000000
+    },
+    "global": {
+     "tpm": 4000000
+    }
+   },
+   "us-west-2": {
+    "geo": {
+     "tpm": 4000000
+    },
+    "global": {
+     "tpm": 4000000
+    }
+   }
+  },
+  "openai.gpt-6-sol": {
+   "ap-northeast-1": {
+    "global": {
+     "tpm": 2000000
+    }
+   },
+   "ap-northeast-2": {
+    "global": {
+     "tpm": 2000000
+    }
+   },
+   "ap-northeast-3": {
+    "global": {
+     "tpm": 2000000
+    }
+   },
+   "ap-south-1": {
+    "global": {
+     "tpm": 2000000
+    }
+   },
+   "ap-southeast-1": {
+    "global": {
+     "tpm": 2000000
+    }
+   },
+   "ap-southeast-2": {
+    "global": {
+     "tpm": 2000000
+    }
+   },
+   "ca-central-1": {
+    "geo": {
+     "tpm": 2000000
+    },
+    "global": {
+     "tpm": 2000000
+    }
+   },
+   "eu-central-1": {
+    "global": {
+     "tpm": 2000000
+    }
+   },
+   "eu-north-1": {
+    "global": {
+     "tpm": 2000000
+    }
+   },
+   "eu-west-1": {
+    "global": {
+     "tpm": 2000000
+    }
+   },
+   "eu-west-2": {
+    "global": {
+     "tpm": 2000000
+    }
+   },
+   "eu-west-3": {
+    "global": {
+     "tpm": 2000000
+    }
+   },
+   "sa-east-1": {
+    "global": {
+     "tpm": 2000000
+    }
+   },
+   "us-east-1": {
+    "geo": {
+     "tpm": 2000000
+    },
+    "global": {
+     "tpm": 2000000
+    }
+   },
+   "us-east-2": {
+    "geo": {
+     "tpm": 2000000
+    },
+    "global": {
+     "tpm": 2000000
+    }
+   },
+   "us-west-1": {
+    "geo": {
+     "tpm": 2000000
+    },
+    "global": {
+     "tpm": 2000000
+    }
+   },
+   "us-west-2": {
+    "geo": {
+     "tpm": 2000000
+    },
+    "global": {
+     "tpm": 2000000
+    }
+   }
+  },
+  "openai.gpt-6.1-sol": {
+   "ap-northeast-1": {
+    "global": {
+     "tpm": 2000000
+    }
+   },
+   "ap-northeast-2": {
+    "global": {
+     "tpm": 2000000
+    }
+   },
+   "ap-northeast-3": {
+    "global": {
+     "tpm": 2000000
+    }
+   },
+   "ap-south-1": {
+    "global": {
+     "tpm": 2000000
+    }
+   },
+   "ap-southeast-1": {
+    "global": {
+     "tpm": 2000000
+    }
+   },
+   "ap-southeast-2": {
+    "global": {
+     "tpm": 2000000
+    }
+   },
+   "ca-central-1": {
+    "geo": {
+     "tpm": 2000000
+    },
+    "global": {
+     "tpm": 2000000
+    }
+   },
+   "eu-central-1": {
+    "global": {
+     "tpm": 2000000
+    }
+   },
+   "eu-north-1": {
+    "global": {
+     "tpm": 2000000
+    }
+   },
+   "eu-west-1": {
+    "global": {
+     "tpm": 2000000
+    }
+   },
+   "eu-west-2": {
+    "global": {
+     "tpm": 2000000
+    }
+   },
+   "eu-west-3": {
+    "global": {
+     "tpm": 2000000
+    }
+   },
+   "sa-east-1": {
+    "global": {
+     "tpm": 2000000
+    }
+   },
+   "us-east-1": {
+    "geo": {
+     "tpm": 2000000
+    },
+    "global": {
+     "tpm": 2000000
+    }
+   },
+   "us-east-2": {
+    "geo": {
+     "tpm": 2000000
+    },
+    "global": {
+     "tpm": 2000000
+    }
+   },
+   "us-west-1": {
+    "geo": {
+     "tpm": 2000000
+    },
+    "global": {
+     "tpm": 2000000
+    }
+   },
+   "us-west-2": {
+    "geo": {
+     "tpm": 2000000
+    },
+    "global": {
+     "tpm": 2000000
+    }
+   }
+  },
+  "openai.gpt-6.1-terra": {
+   "ap-northeast-1": {
+    "global": {
+     "tpm": 4000000
+    }
+   },
+   "ap-northeast-2": {
+    "global": {
+     "tpm": 4000000
+    }
+   },
+   "ap-northeast-3": {
+    "global": {
+     "tpm": 4000000
+    }
+   },
+   "ap-south-1": {
+    "global": {
+     "tpm": 4000000
+    }
+   },
+   "ap-southeast-1": {
+    "global": {
+     "tpm": 4000000
+    }
+   },
+   "ap-southeast-2": {
+    "global": {
+     "tpm": 4000000
+    }
+   },
+   "ca-central-1": {
+    "geo": {
+     "tpm": 2000000
+    },
+    "global": {
+     "tpm": 4000000
+    }
+   },
+   "eu-central-1": {
+    "global": {
+     "tpm": 4000000
+    }
+   },
+   "eu-north-1": {
+    "global": {
+     "tpm": 4000000
+    }
+   },
+   "eu-west-1": {
+    "global": {
+     "tpm": 4000000
+    }
+   },
+   "eu-west-2": {
+    "global": {
+     "tpm": 4000000
+    }
+   },
+   "eu-west-3": {
+    "global": {
+     "tpm": 4000000
+    }
+   },
+   "sa-east-1": {
+    "global": {
+     "tpm": 4000000
+    }
+   },
+   "us-east-1": {
+    "geo": {
+     "tpm": 2000000
+    },
+    "global": {
+     "tpm": 4000000
+    }
+   },
+   "us-east-2": {
+    "geo": {
+     "tpm": 2000000
+    },
+    "global": {
+     "tpm": 4000000
+    }
+   },
+   "us-west-1": {
+    "geo": {
+     "tpm": 2000000
+    },
+    "global": {
+     "tpm": 4000000
+    }
+   },
+   "us-west-2": {
+    "geo": {
+     "tpm": 2000000
+    },
+    "global": {
+     "tpm": 4000000
+    }
+   }
+  },
+  "openai.gpt-6.2-astra": {
+   "ap-northeast-1": {
+    "global": {
+     "tpm": 10000000
+    }
+   },
+   "ap-northeast-2": {
+    "global": {
+     "tpm": 10000000
+    }
+   },
+   "ap-northeast-3": {
+    "global": {
+     "tpm": 10000000
+    }
+   },
+   "ap-south-1": {
+    "global": {
+     "tpm": 10000000
+    }
+   },
+   "ap-southeast-1": {
+    "global": {
+     "tpm": 10000000
+    }
+   },
+   "ap-southeast-2": {
+    "global": {
+     "tpm": 10000000
+    }
+   },
+   "ca-central-1": {
+    "geo": {
+     "tpm": 10000000
+    },
+    "global": {
+     "tpm": 10000000
+    }
+   },
+   "eu-central-1": {
+    "global": {
+     "tpm": 10000000
+    }
+   },
+   "eu-north-1": {
+    "global": {
+     "tpm": 10000000
+    }
+   },
+   "eu-west-1": {
+    "global": {
+     "tpm": 10000000
+    }
+   },
+   "eu-west-2": {
+    "global": {
+     "tpm": 10000000
+    }
+   },
+   "eu-west-3": {
+    "global": {
+     "tpm": 10000000
+    }
+   },
+   "sa-east-1": {
+    "global": {
+     "tpm": 10000000
+    }
+   },
+   "us-east-1": {
+    "geo": {
+     "tpm": 10000000
+    },
+    "global": {
+     "tpm": 10000000
+    }
+   },
+   "us-east-2": {
+    "geo": {
+     "tpm": 10000000
+    },
+    "global": {
+     "tpm": 10000000
+    }
+   },
+   "us-west-1": {
+    "geo": {
+     "tpm": 10000000
+    },
+    "global": {
+     "tpm": 10000000
+    }
+   },
+   "us-west-2": {
+    "geo": {
+     "tpm": 10000000
+    },
+    "global": {
+     "tpm": 10000000
+    }
+   }
+  },
+  "openai.gpt-6.2-sol": {
+   "ap-northeast-1": {
+    "global": {
+     "tpm": 2000000
+    }
+   },
+   "ap-northeast-2": {
+    "global": {
+     "tpm": 2000000
+    }
+   },
+   "ap-northeast-3": {
+    "global": {
+     "tpm": 2000000
+    }
+   },
+   "ap-south-1": {
+    "global": {
+     "tpm": 2000000
+    }
+   },
+   "ap-southeast-1": {
+    "global": {
+     "tpm": 2000000
+    }
+   },
+   "ap-southeast-2": {
+    "global": {
+     "tpm": 2000000
+    }
+   },
+   "ca-central-1": {
+    "geo": {
+     "tpm": 2000000
+    },
+    "global": {
+     "tpm": 2000000
+    }
+   },
+   "eu-central-1": {
+    "global": {
+     "tpm": 2000000
+    }
+   },
+   "eu-north-1": {
+    "global": {
+     "tpm": 2000000
+    }
+   },
+   "eu-west-1": {
+    "global": {
+     "tpm": 2000000
+    }
+   },
+   "eu-west-2": {
+    "global": {
+     "tpm": 2000000
+    }
+   },
+   "eu-west-3": {
+    "global": {
+     "tpm": 2000000
+    }
+   },
+   "sa-east-1": {
+    "global": {
+     "tpm": 2000000
+    }
+   },
+   "us-east-1": {
+    "geo": {
+     "tpm": 2000000
+    },
+    "global": {
+     "tpm": 2000000
+    }
+   },
+   "us-east-2": {
+    "geo": {
+     "tpm": 2000000
+    },
+    "global": {
+     "tpm": 2000000
+    }
+   },
+   "us-west-1": {
+    "geo": {
+     "tpm": 2000000
+    },
+    "global": {
+     "tpm": 2000000
+    }
+   },
+   "us-west-2": {
+    "geo": {
+     "tpm": 2000000
+    },
+    "global": {
+     "tpm": 2000000
+    }
+   }
+  },
+  "openai.gpt-oss-120b-1:0": {
+   "ap-northeast-1": {
+    "in": {
+     "rpm": 10000,
+     "tpm": 100000000
+    }
+   },
+   "ap-south-1": {
+    "in": {
+     "rpm": 10000,
+     "tpm": 100000000
+    }
+   },
+   "ap-southeast-2": {
+    "in": {
+     "rpm": 10000,
+     "tpm": 100000000
+    }
+   },
+   "eu-central-1": {
+    "in": {
+     "rpm": 10000,
+     "tpm": 100000000
+    }
+   },
+   "eu-north-1": {
+    "in": {
+     "rpm": 10000,
+     "tpm": 100000000
+    }
+   },
+   "eu-west-1": {
+    "in": {
+     "rpm": 10000,
+     "tpm": 100000000
+    }
+   },
+   "eu-west-2": {
+    "in": {
+     "rpm": 10000,
+     "tpm": 100000000
+    }
+   },
+   "sa-east-1": {
+    "in": {
+     "rpm": 10000,
+     "tpm": 100000000
+    }
+   },
+   "us-east-1": {
+    "in": {
+     "rpm": 10000,
+     "tpm": 100000000
+    }
+   },
+   "us-east-2": {
+    "in": {
+     "rpm": 10000,
+     "tpm": 100000000
+    }
+   },
+   "us-west-2": {
+    "in": {
+     "rpm": 10000,
+     "tpm": 100000000
+    }
+   }
+  },
+  "openai.gpt-oss-20b-1:0": {
+   "ap-northeast-1": {
+    "in": {
+     "rpm": 10000,
+     "tpm": 100000000
+    }
+   },
+   "ap-south-1": {
+    "in": {
+     "rpm": 10000,
+     "tpm": 100000000
+    }
+   },
+   "ap-southeast-2": {
+    "in": {
+     "rpm": 10000,
+     "tpm": 100000000
+    }
+   },
+   "eu-central-1": {
+    "in": {
+     "rpm": 10000,
+     "tpm": 100000000
+    }
+   },
+   "eu-north-1": {
+    "in": {
+     "rpm": 10000,
+     "tpm": 100000000
+    }
+   },
+   "eu-west-1": {
+    "in": {
+     "rpm": 10000,
+     "tpm": 100000000
+    }
+   },
+   "eu-west-2": {
+    "in": {
+     "rpm": 10000,
+     "tpm": 100000000
+    }
+   },
+   "sa-east-1": {
+    "in": {
+     "rpm": 10000,
+     "tpm": 100000000
+    }
+   },
+   "us-east-1": {
+    "in": {
+     "rpm": 10000,
+     "tpm": 100000000
+    }
+   },
+   "us-east-2": {
+    "in": {
+     "rpm": 10000,
+     "tpm": 100000000
+    }
+   },
+   "us-west-2": {
+    "in": {
+     "rpm": 10000,
+     "tpm": 100000000
+    }
+   }
+  },
+  "openai.gpt-oss-safeguard-120b": {
+   "ap-northeast-1": {
+    "in": {
+     "rpm": 10000,
+     "tpm": 100000000
+    }
+   },
+   "ap-south-1": {
+    "in": {
+     "rpm": 10000,
+     "tpm": 100000000
+    }
+   },
+   "ap-southeast-2": {
+    "in": {
+     "rpm": 10000,
+     "tpm": 100000000
+    }
+   },
+   "eu-west-1": {
+    "in": {
+     "rpm": 10000,
+     "tpm": 100000000
+    }
+   },
+   "eu-west-2": {
+    "in": {
+     "rpm": 10000,
+     "tpm": 100000000
+    }
+   },
+   "sa-east-1": {
+    "in": {
+     "rpm": 10000,
+     "tpm": 100000000
+    }
+   },
+   "us-east-1": {
+    "in": {
+     "rpm": 10000,
+     "tpm": 100000000
+    }
+   },
+   "us-east-2": {
+    "in": {
+     "rpm": 10000,
+     "tpm": 100000000
+    }
+   },
+   "us-west-2": {
+    "in": {
+     "rpm": 10000,
+     "tpm": 100000000
+    }
+   }
+  },
+  "openai.gpt-oss-safeguard-20b": {
+   "ap-northeast-1": {
+    "in": {
+     "rpm": 10000,
+     "tpm": 100000000
+    }
+   },
+   "ap-south-1": {
+    "in": {
+     "rpm": 10000,
+     "tpm": 100000000
+    }
+   },
+   "ap-southeast-2": {
+    "in": {
+     "rpm": 10000,
+     "tpm": 100000000
+    }
+   },
+   "eu-west-1": {
+    "in": {
+     "rpm": 10000,
+     "tpm": 100000000
+    }
+   },
+   "eu-west-2": {
+    "in": {
+     "rpm": 10000,
+     "tpm": 100000000
+    }
+   },
+   "sa-east-1": {
+    "in": {
+     "rpm": 10000,
+     "tpm": 100000000
+    }
+   },
+   "us-east-1": {
+    "in": {
+     "rpm": 10000,
+     "tpm": 100000000
+    }
+   },
+   "us-east-2": {
+    "in": {
+     "rpm": 10000,
+     "tpm": 100000000
+    }
+   },
+   "us-west-2": {
+    "in": {
+     "rpm": 10000,
+     "tpm": 100000000
+    }
+   }
+  },
+  "qwen.qwen3-235b-a22b-2507-v1:0": {
+   "ap-northeast-1": {
+    "in": {
+     "rpm": 10000,
+     "tpm": 100000000
+    }
+   },
+   "ap-south-1": {
+    "in": {
+     "rpm": 10000,
+     "tpm": 100000000
+    }
+   },
+   "ap-southeast-2": {
+    "in": {
+     "rpm": 10000,
+     "tpm": 100000000
+    }
+   },
+   "eu-central-1": {
+    "in": {
+     "rpm": 10000,
+     "tpm": 100000000
+    }
+   },
+   "eu-north-1": {
+    "in": {
+     "rpm": 10000,
+     "tpm": 100000000
+    }
+   },
+   "eu-west-2": {
+    "in": {
+     "rpm": 10000,
+     "tpm": 100000000
+    }
+   },
+   "us-east-2": {
+    "in": {
+     "rpm": 10000,
+     "tpm": 100000000
+    }
+   },
+   "us-west-2": {
+    "in": {
+     "rpm": 10000,
+     "tpm": 100000000
+    }
+   }
+  },
+  "qwen.qwen3-coder-next": {
+   "ap-southeast-2": {
+    "in": {
+     "rpm": 10000,
+     "tpm": 100000000
+    }
+   },
+   "eu-west-2": {
+    "in": {
+     "rpm": 10000,
+     "tpm": 100000000
+    }
+   },
+   "us-east-1": {
+    "in": {
+     "rpm": 10000,
+     "tpm": 100000000
+    }
+   }
+  },
+  "qwen.qwen3-next-80b-a3b": {
+   "ap-northeast-1": {
+    "in": {
+     "rpm": 10000,
+     "tpm": 100000000
+    }
+   },
+   "ap-south-1": {
+    "in": {
+     "rpm": 10000,
+     "tpm": 100000000
+    }
+   },
+   "ap-southeast-2": {
+    "in": {
+     "rpm": 10000,
+     "tpm": 100000000
+    }
+   },
+   "eu-west-1": {
+    "in": {
+     "rpm": 10000,
+     "tpm": 100000000
+    }
+   },
+   "eu-west-2": {
+    "in": {
+     "rpm": 10000,
+     "tpm": 100000000
+    }
+   },
+   "sa-east-1": {
+    "in": {
+     "rpm": 10000,
+     "tpm": 100000000
+    }
+   },
+   "us-east-1": {
+    "in": {
+     "rpm": 10000,
+     "tpm": 100000000
+    }
+   },
+   "us-east-2": {
+    "in": {
+     "rpm": 10000,
+     "tpm": 100000000
+    }
+   },
+   "us-west-2": {
+    "in": {
+     "rpm": 10000,
+     "tpm": 100000000
+    }
+   }
+  },
+  "qwen.qwen3-vl-235b-a22b": {
+   "ap-northeast-1": {
+    "in": {
+     "rpm": 10000,
+     "tpm": 100000000
+    }
+   },
+   "ap-south-1": {
+    "in": {
+     "rpm": 10000,
+     "tpm": 100000000
+    }
+   },
+   "ap-southeast-2": {
+    "in": {
+     "rpm": 10000,
+     "tpm": 100000000
+    }
+   },
+   "eu-west-1": {
+    "in": {
+     "rpm": 10000,
+     "tpm": 100000000
+    }
+   },
+   "eu-west-2": {
+    "in": {
+     "rpm": 10000,
+     "tpm": 100000000
+    }
+   },
+   "sa-east-1": {
+    "in": {
+     "rpm": 10000,
+     "tpm": 100000000
+    }
+   },
+   "us-east-1": {
+    "in": {
+     "rpm": 10000,
+     "tpm": 100000000
+    }
+   },
+   "us-east-2": {
+    "in": {
+     "rpm": 10000,
+     "tpm": 100000000
+    }
+   },
+   "us-west-2": {
+    "in": {
+     "rpm": 10000,
+     "tpm": 100000000
+    }
+   }
+  },
+  "stability.stable-conservative-upscale-v1:0": {
+   "us-east-1": {
+    "geo": {
+     "rpm": 4
+    },
+    "in": {
+     "rpm": 2
+    }
+   },
+   "us-east-2": {
+    "geo": {
+     "rpm": 4
+    }
+   },
+   "us-west-2": {
+    "geo": {
+     "rpm": 4
+    }
+   }
+  },
+  "stability.stable-creative-upscale-v1:0": {
+   "us-east-1": {
+    "geo": {
+     "rpm": 4
+    },
+    "in": {
+     "rpm": 2
+    }
+   },
+   "us-east-2": {
+    "geo": {
+     "rpm": 4
+    }
+   },
+   "us-west-2": {
+    "geo": {
+     "rpm": 4
+    }
+   }
+  },
+  "stability.stable-fast-upscale-v1:0": {
+   "us-east-1": {
+    "geo": {
+     "rpm": 20
+    },
+    "in": {
+     "rpm": 10
+    }
+   },
+   "us-east-2": {
+    "geo": {
+     "rpm": 20
+    }
+   },
+   "us-west-2": {
+    "geo": {
+     "rpm": 20
+    }
+   }
+  },
+  "stability.stable-image-control-sketch-v1:0": {
+   "us-east-1": {
+    "geo": {
+     "rpm": 20
+    },
+    "in": {
+     "rpm": 10
+    }
+   },
+   "us-east-2": {
+    "geo": {
+     "rpm": 20
+    }
+   },
+   "us-west-2": {
+    "geo": {
+     "rpm": 20
+    }
+   }
+  },
+  "stability.stable-image-control-structure-v1:0": {
+   "us-east-1": {
+    "geo": {
+     "rpm": 20
+    },
+    "in": {
+     "rpm": 10
+    }
+   },
+   "us-east-2": {
+    "geo": {
+     "rpm": 20
+    }
+   },
+   "us-west-2": {
+    "geo": {
+     "rpm": 20
+    }
+   }
+  },
+  "stability.stable-image-erase-object-v1:0": {
+   "us-east-1": {
+    "geo": {
+     "rpm": 20
+    },
+    "in": {
+     "rpm": 10
+    }
+   },
+   "us-east-2": {
+    "geo": {
+     "rpm": 20
+    }
+   },
+   "us-west-2": {
+    "geo": {
+     "rpm": 20
+    }
+   }
+  },
+  "stability.stable-image-inpaint-v1:0": {
+   "us-east-1": {
+    "geo": {
+     "rpm": 20
+    },
+    "in": {
+     "rpm": 10
+    }
+   },
+   "us-east-2": {
+    "geo": {
+     "rpm": 20
+    }
+   },
+   "us-west-2": {
+    "geo": {
+     "rpm": 20
+    }
+   }
+  },
+  "stability.stable-image-remove-background-v1:0": {
+   "us-east-1": {
+    "geo": {
+     "rpm": 20
+    },
+    "in": {
+     "rpm": 10
+    }
+   },
+   "us-east-2": {
+    "geo": {
+     "rpm": 20
+    }
+   },
+   "us-west-2": {
+    "geo": {
+     "rpm": 20
+    }
+   }
+  },
+  "stability.stable-image-search-recolor-v1:0": {
+   "us-east-1": {
+    "geo": {
+     "rpm": 20
+    },
+    "in": {
+     "rpm": 10
+    }
+   },
+   "us-east-2": {
+    "geo": {
+     "rpm": 20
+    }
+   },
+   "us-west-2": {
+    "geo": {
+     "rpm": 20
+    }
+   }
+  },
+  "stability.stable-image-search-replace-v1:0": {
+   "us-east-1": {
+    "geo": {
+     "rpm": 20
+    },
+    "in": {
+     "rpm": 10
+    }
+   },
+   "us-east-2": {
+    "geo": {
+     "rpm": 20
+    }
+   },
+   "us-west-2": {
+    "geo": {
+     "rpm": 20
+    }
+   }
+  },
+  "stability.stable-image-style-guide-v1:0": {
+   "us-east-1": {
+    "geo": {
+     "rpm": 20
+    },
+    "in": {
+     "rpm": 10
+    }
+   },
+   "us-east-2": {
+    "geo": {
+     "rpm": 20
+    }
+   },
+   "us-west-2": {
+    "geo": {
+     "rpm": 20
+    }
+   }
+  },
+  "stability.stable-outpaint-v1:0": {
+   "us-east-1": {
+    "geo": {
+     "rpm": 4
+    },
+    "in": {
+     "rpm": 2
+    }
+   },
+   "us-east-2": {
+    "geo": {
+     "rpm": 4
+    }
+   },
+   "us-west-2": {
+    "geo": {
+     "rpm": 4
+    }
+   }
+  },
+  "stability.stable-style-transfer-v1:0": {
+   "us-east-1": {
+    "geo": {
+     "rpm": 20
+    },
+    "in": {
+     "rpm": 10
+    }
+   },
+   "us-east-2": {
+    "geo": {
+     "rpm": 20
+    }
+   },
+   "us-west-2": {
+    "geo": {
+     "rpm": 20
+    }
+   }
+  },
+  "twelvelabs.marengo-embed-3-0-v1:0": {
+   "ap-northeast-2": {
+    "in": {
+     "rpm": 500
+    }
+   },
+   "eu-west-1": {
+    "geo": {
+     "rpm": 1000
+    }
+   },
+   "us-east-1": {
+    "geo": {
+     "rpm": 1000
+    },
+    "in": {
+     "rpm": 500
+    }
+   }
+  },
+  "writer.palmyra-vision-7b": {
+   "us-east-1": {
+    "in": {
+     "rpm": 10000,
+     "tpm": 100000000
+    }
+   },
+   "us-east-2": {
+    "in": {
+     "rpm": 10000,
+     "tpm": 100000000
+    }
+   },
+   "us-west-2": {
+    "in": {
+     "rpm": 10000,
+     "tpm": 100000000
+    }
+   }
+  },
+  "xai.grok-4.6": {
+   "ap-northeast-1": {
+    "global": {
+     "tpm": 10000000
+    }
+   },
+   "ap-northeast-2": {
+    "global": {
+     "tpm": 10000000
+    }
+   },
+   "ap-northeast-3": {
+    "global": {
+     "tpm": 10000000
+    }
+   },
+   "ap-south-1": {
+    "global": {
+     "tpm": 10000000
+    }
+   },
+   "ap-southeast-1": {
+    "global": {
+     "tpm": 10000000
+    }
+   },
+   "ap-southeast-2": {
+    "global": {
+     "tpm": 10000000
+    }
+   },
+   "ca-central-1": {
+    "geo": {
+     "tpm": 10000000
+    },
+    "global": {
+     "tpm": 10000000
+    }
+   },
+   "eu-central-1": {
+    "global": {
+     "tpm": 10000000
+    }
+   },
+   "eu-north-1": {
+    "global": {
+     "tpm": 10000000
+    }
+   },
+   "eu-west-1": {
+    "global": {
+     "tpm": 10000000
+    }
+   },
+   "eu-west-2": {
+    "global": {
+     "tpm": 10000000
+    }
+   },
+   "eu-west-3": {
+    "global": {
+     "tpm": 10000000
+    }
+   },
+   "sa-east-1": {
+    "global": {
+     "tpm": 10000000
+    }
+   },
+   "us-east-1": {
+    "geo": {
+     "tpm": 10000000
+    },
+    "global": {
+     "tpm": 10000000
+    }
+   },
+   "us-east-2": {
+    "geo": {
+     "tpm": 10000000
+    },
+    "global": {
+     "tpm": 10000000
+    }
+   },
+   "us-west-1": {
+    "geo": {
+     "tpm": 10000000
+    },
+    "global": {
+     "tpm": 10000000
+    }
+   },
+   "us-west-2": {
+    "geo": {
+     "tpm": 10000000
+    },
+    "global": {
+     "tpm": 10000000
+    }
+   }
+  },
+  "xai.grok-4.7": {
+   "ap-northeast-1": {
+    "global": {
+     "tpm": 10000000
+    }
+   },
+   "ap-northeast-2": {
+    "global": {
+     "tpm": 10000000
+    }
+   },
+   "ap-northeast-3": {
+    "global": {
+     "tpm": 10000000
+    }
+   },
+   "ap-south-1": {
+    "global": {
+     "tpm": 10000000
+    }
+   },
+   "ap-southeast-1": {
+    "global": {
+     "tpm": 10000000
+    }
+   },
+   "ap-southeast-2": {
+    "global": {
+     "tpm": 10000000
+    }
+   },
+   "ca-central-1": {
+    "geo": {
+     "tpm": 10000000
+    },
+    "global": {
+     "tpm": 10000000
+    }
+   },
+   "eu-central-1": {
+    "global": {
+     "tpm": 10000000
+    }
+   },
+   "eu-north-1": {
+    "global": {
+     "tpm": 10000000
+    }
+   },
+   "eu-west-1": {
+    "global": {
+     "tpm": 10000000
+    }
+   },
+   "eu-west-2": {
+    "global": {
+     "tpm": 10000000
+    }
+   },
+   "eu-west-3": {
+    "global": {
+     "tpm": 10000000
+    }
+   },
+   "sa-east-1": {
+    "global": {
+     "tpm": 10000000
+    }
+   },
+   "us-east-1": {
+    "geo": {
+     "tpm": 10000000
+    },
+    "global": {
+     "tpm": 10000000
+    }
+   },
+   "us-east-2": {
+    "geo": {
+     "tpm": 10000000
+    },
+    "global": {
+     "tpm": 10000000
+    }
+   },
+   "us-west-1": {
+    "geo": {
+     "tpm": 10000000
+    },
+    "global": {
+     "tpm": 10000000
+    }
+   },
+   "us-west-2": {
+    "geo": {
+     "tpm": 10000000
+    },
+    "global": {
+     "tpm": 10000000
+    }
+   }
+  },
+  "zai.glm-4.7": {
+   "ap-northeast-1": {
+    "in": {
+     "rpm": 10000,
+     "tpm": 100000000
+    }
+   },
+   "ap-south-1": {
+    "in": {
+     "rpm": 10000,
+     "tpm": 100000000
+    }
+   },
+   "ap-southeast-2": {
+    "in": {
+     "rpm": 10000,
+     "tpm": 100000000
+    }
+   },
+   "eu-north-1": {
+    "in": {
+     "rpm": 10000,
+     "tpm": 100000000
+    }
+   },
+   "eu-west-2": {
+    "in": {
+     "rpm": 10000,
+     "tpm": 100000000
+    }
+   },
+   "sa-east-1": {
+    "in": {
+     "rpm": 10000,
+     "tpm": 100000000
+    }
+   },
+   "us-east-1": {
+    "in": {
+     "rpm": 10000,
+     "tpm": 100000000
+    }
+   },
+   "us-east-2": {
+    "in": {
+     "rpm": 10000,
+     "tpm": 100000000
+    }
+   },
+   "us-west-2": {
+    "in": {
+     "rpm": 10000,
+     "tpm": 100000000
+    }
+   }
+  },
+  "zai.glm-4.7-flash": {
+   "ap-northeast-1": {
+    "in": {
+     "rpm": 10000,
+     "tpm": 100000000
+    }
+   },
+   "ap-south-1": {
+    "in": {
+     "rpm": 10000,
+     "tpm": 100000000
+    }
+   },
+   "ap-southeast-2": {
+    "in": {
+     "rpm": 10000,
+     "tpm": 100000000
+    }
+   },
+   "eu-central-1": {
+    "in": {
+     "rpm": 10000,
+     "tpm": 100000000
+    }
+   },
+   "eu-north-1": {
+    "in": {
+     "rpm": 10000,
+     "tpm": 100000000
+    }
+   },
+   "eu-west-1": {
+    "in": {
+     "rpm": 10000,
+     "tpm": 100000000
+    }
+   },
+   "eu-west-2": {
+    "in": {
+     "rpm": 10000,
+     "tpm": 100000000
+    }
+   },
+   "sa-east-1": {
+    "in": {
+     "rpm": 10000,
+     "tpm": 100000000
+    }
+   },
+   "us-east-1": {
+    "in": {
+     "rpm": 10000,
+     "tpm": 100000000
+    }
+   },
+   "us-east-2": {
+    "in": {
+     "rpm": 10000,
+     "tpm": 100000000
+    }
+   },
+   "us-west-2": {
+    "in": {
+     "rpm": 10000,
+     "tpm": 100000000
+    }
+   }
+  },
+  "zai.glm-5": {
+   "ap-northeast-1": {
+    "in": {
+     "rpm": 10000,
+     "tpm": 100000000
+    }
+   },
+   "ap-south-1": {
+    "in": {
+     "rpm": 10000,
+     "tpm": 100000000
+    }
+   },
+   "ap-southeast-2": {
+    "in": {
+     "rpm": 10000,
+     "tpm": 100000000
+    }
+   },
+   "eu-north-1": {
+    "in": {
+     "rpm": 10000,
+     "tpm": 100000000
+    }
+   },
+   "eu-west-2": {
+    "in": {
+     "rpm": 10000,
+     "tpm": 100000000
+    }
+   },
+   "sa-east-1": {
+    "in": {
+     "rpm": 10000,
+     "tpm": 100000000
+    }
+   },
+   "us-east-1": {
+    "in": {
+     "rpm": 10000,
+     "tpm": 100000000
+    }
+   },
+   "us-east-2": {
+    "in": {
+     "rpm": 10000,
+     "tpm": 100000000
+    }
+   },
+   "us-west-2": {
+    "in": {
+     "rpm": 10000,
+     "tpm": 100000000
+    }
+   }
+  },
+  "zai.glm-5.3": {
+   "ap-northeast-1": {
+    "global": {
+     "tpm": 10000000
+    }
+   },
+   "ap-northeast-2": {
+    "global": {
+     "tpm": 10000000
+    }
+   },
+   "ap-northeast-3": {
+    "global": {
+     "tpm": 10000000
+    }
+   },
+   "ap-south-1": {
+    "global": {
+     "tpm": 10000000
+    }
+   },
+   "ap-southeast-1": {
+    "global": {
+     "tpm": 10000000
+    }
+   },
+   "ap-southeast-2": {
+    "global": {
+     "tpm": 10000000
+    }
+   },
+   "ca-central-1": {
+    "global": {
+     "tpm": 10000000
+    }
+   },
+   "eu-central-1": {
+    "global": {
+     "tpm": 10000000
+    }
+   },
+   "eu-north-1": {
+    "global": {
+     "tpm": 10000000
+    }
+   },
+   "eu-west-1": {
+    "global": {
+     "tpm": 10000000
+    }
+   },
+   "eu-west-2": {
+    "global": {
+     "tpm": 10000000
+    }
+   },
+   "eu-west-3": {
+    "global": {
+     "tpm": 10000000
+    }
+   },
+   "sa-east-1": {
+    "global": {
+     "tpm": 10000000
+    }
+   },
+   "us-east-1": {
+    "geo": {
+     "tpm": 10000000
+    },
+    "global": {
+     "tpm": 10000000
+    }
+   },
+   "us-east-2": {
+    "geo": {
+     "tpm": 10000000
+    },
+    "global": {
+     "tpm": 10000000
+    }
+   },
+   "us-west-1": {
+    "geo": {
+     "tpm": 10000000
+    },
+    "global": {
+     "tpm": 10000000
+    }
+   },
+   "us-west-2": {
+    "geo": {
+     "tpm": 10000000
+    },
+    "global": {
+     "tpm": 10000000
+    }
+   }
+  }
+ },
+ "source": "AWS default quotas (ListAWSDefaultServiceQuotas)"
+}
