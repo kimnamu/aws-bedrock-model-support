@@ -2,7 +2,11 @@
 
 Which Bedrock model ID or inference profile to call from your region, what each model accepts on the Converse API, and what is retiring.
 
-Open the explorer at https://kimnamu.github.io/aws-bedrock-model-support/ (for example, [Claude Opus 5.5 called from eu-central-1](https://kimnamu.github.io/aws-bedrock-model-support/#model=anthropic.claude-opus-5-5&region=eu-central-1)).
+### [Open the explorer →](https://kimnamu.github.io/aws-bedrock-model-support/)
+
+[![Bedrock Model Explorer](explorer.png)](https://kimnamu.github.io/aws-bedrock-model-support/)
+
+A model and region can go in the URL, for example [Claude Opus 5.5 called from eu-central-1](https://kimnamu.github.io/aws-bedrock-model-support/#model=anthropic.claude-opus-5-5&region=eu-central-1).
 
 The data comes from the public `ListFoundationModels` and `ListInferenceProfiles` APIs in 17 regions, plus a small baseline Converse call and one call per parameter for each active text model, every day in us-east-1.
 
