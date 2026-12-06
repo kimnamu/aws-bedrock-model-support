@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="robots" content="noindex"><title>Bedrock Model Explorer · Latency</title>
+<style>
+:root{--bg:#f4f4f1;--card:#fff;--ink:#16181b;--ink2:#6a6f76;--ink3:#9aa0a6;--line:#e6e6e1;--soft:#f7f7f4;--blue:#257de0;--blue-d:#1757ac}
+*{box-sizing:border-box}html,body{margin:0}body{font:14px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-serif;background:var(--bg);color:var(--ink)}
+header{background:#ecece8;border-bottom:1px solid var(--line);padding:26px 0 18px}.wrap{max-width:1180px;margin:0 auto;padding:0 28px}
+h1{font-size:24px;margin:0;letter-spacing:-.01em}h1 small{font-weight:500;color:var(--ink2);font-size:15px;margin-left:8px}
+.lead{color:var(--ink2);margin:6px 0 0;max-width:760px}.sim{display:inline-block;background:#fff3d6;color:#6b4b00;border:1px solid #f2d48a;border-radius:6px;padding:1px 8px;font-size:12px;vertical-align:2px;margin-left:8px}
+.bar{display:flex;flex-wrap:wrap;gap:14px 22px;align-items:flex-end;margin:18px 0 0}.ctl label{display:block;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--ink2);margin-bottom:5px}
+.seg{display:inline-flex;background:#fff;border:1px solid var(--line);border-radius:9px;padding:2px}.seg button{border:0;background:none;padding:5px 11px;border-radius:7px;cursor:pointer;font:inherit;color:var(--ink2)}
+.seg button[aria-pressed=true]{background:var(--ink);color:#fff}select{font:inherit;padding:6px 10px;border:1px solid var(--line);border-radius:9px;background:#fff;min-width:170px}
+.tiles{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:18px 0}.tile{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+.tile b{display:block;font-size:22px;letter-spacing:-.01em}.tile span{color:var(--ink2);font-size:12.5px}.tile em{font-style:normal;color:var(--blue-d);font-weight:600}
+nav.tabs{display:flex;gap:4px;border-bottom:1px solid var(--line);margin:8px 0 0}nav.tabs button{border:0;background:none;font:inherit;font-weight:600;color:var(--ink2);padding:10px 14px;border-bottom:2px solid transparent;cursor:pointer;margin-bottom:-1px}
+nav.tabs button[aria-selected=true]{color:var(--ink);border-color:var(--blue)}
+.panel{background:var(--card);border:1px solid var(--line);border-top:0;border-radius:0 0 12px 12px;padding:20px 22px 22px;margin-bottom:40px}
+.ph{display:flex;justify-content:space-between;align-items:baseline;margin:0 0 10px}.ph h3{margin:0;font-size:15px}.ph p{margin:0;color:var(--ink2);font-size:12.5px}
+.two{display:grid;grid-template-columns:1.05fr 1fr;gap:26px}
+svg text{font-size:11px;fill:var(--ink2)}svg .lbl{fill:var(--ink)}svg{display:block}
+.legend{display:flex;align-items:center;gap:8px;color:var(--ink2);font-size:12px;margin-top:10px}.legend i{display:inline-block;width:180px;height:10px;border-radius:3px;background:linear-gradient(90deg,#cce3fd,#9dc8f7,#6aabf1,#338ced,#2370cd,#1757ac,#0e3d7e)}
+.tip{position:fixed;pointer-events:none;background:#16181b;color:#fff;padding:7px 10px;border-radius:8px;font-size:12px;display:none;z-index:9;white-space:nowrap;box-shadow:0 4px 14px rgba(0,0,0,.18)}.tip b{font-weight:600}.tip .m{color:#b9c2cc}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(205px,1fr));gap:10px}.rc{background:var(--soft);border:1px solid #ecece7;border-radius:11px;padding:9px 11px 4px}.rc.me{border-color:var(--blue);background:#f2f7fe}
+.rc header{all:unset;display:flex;justify-content:space-between;font-size:13px}.rc header span{color:var(--ink2);font-size:12px}
+table{border-collapse:collapse;width:100%;font-size:13px}th,td{text-align:right;padding:7px 10px;border-bottom:1px solid #f0f0eb}th{font-size:11px;text-transform:uppercase;letter-spacing:.05em;color:var(--ink2);cursor:pointer;user-select:none}th:first-child,td:first-child{text-align:left}tr.me td{background:#f2f7fe}
+.ctlrow{display:flex;gap:10px;align-items:center;margin:12px 0 0}.ctlrow button{border:1px solid var(--line);background:#fff;border-radius:9px;padding:5px 12px;cursor:pointer;font:inherit;min-width:78px}
+input[type=range]{flex:1;accent-color:var(--blue)}.rank div{display:flex;justify-content:space-between;padding:5px 2px;border-bottom:1px solid #f0f0eb;font-size:13px}.rank div.me{color:var(--blue-d);font-weight:600}
+.note{color:var(--ink3);font-size:12px;margin-top:14px}
+</style></head><body>
+<header><div class="wrap">
+ <h1>Latency <small>time to first token, measured inside each region</small><span class="sim">예시 데이터 · 시뮬레이션</span></h1>
+ <p class="lead">각 리전 안의 Lambda가 매시간 짧은 ConverseStream 요청을 보내 첫 토큰까지 걸린 시간을 잽니다. 단발 호출, maxTokens 8, 한 계정의 기본 할당량 아래에서 잰 값이라 공식 SLA가 아닙니다.</p>
+ <div class="bar">
+  <div class="ctl"><label>Model</label><div class="seg" id="mseg"></div></div>
+  <div class="ctl"><label>My region</label><select id="me"></select></div>
+  <div class="ctl"><label>Statistic</label><div class="seg" id="stat"><button data-v="p50" aria-pressed="true">Median</button><button data-v="p90">p90</button></div></div>
+  <div class="ctl"><label>Window</label><div class="seg" id="win"><button data-v="7">7 days</button><button data-v="30" aria-pressed="true">30 days</button></div></div>
+ </div>
+</div></header>
+<main class="wrap">
+ <div class="tiles" id="tiles"></div>
+ <nav class="tabs" id="tabs"><button data-t="ov" aria-selected="true">개요</button><button data-t="heat">히트맵</button><button data-t="map">지도</button><button data-t="cmp">리전 비교</button><button data-t="tbl">표</button></nav>
+ <section class="panel" id="p-ov"><div class="two">
+  <div><div class="ph"><h3>리전 순위</h3><p>막대 = 선택한 통계, 가는 선 = 중앙값부터 p90까지</p></div><svg id="ovRank"></svg></div>
+  <div><div class="ph"><h3>하루 흐름</h3><p>회색 = 다른 리전, 파랑 = 내 리전 (UTC)</p></div><svg id="ovDay"></svg>
+   <div class="ph" style="margin-top:18px"><h3>내 리전 최근 7일</h3><p id="ovMeLbl"></p></div><svg id="ovWeek"></svg></div>
+ </div></section>
+ <section class="panel" id="p-heat" hidden><div class="ph"><h3>리전 × 시각</h3><p>칸에 마우스를 올리면 값, 행 이름을 누르면 내 리전으로</p></div><svg id="heat"></svg><div class="legend">빠름 <i></i> 느림 <span id="heatRange"></span></div></section>
+ <section class="panel" id="p-map" hidden><div class="two" style="grid-template-columns:1fr 250px">
+  <div><svg id="map"></svg><div class="ctlrow"><button id="play">▶ 재생</button><input type="range" id="hour" min="0" max="23"><span id="hourLbl" style="min-width:150px;text-align:right"></span></div><div class="legend">빠름 <i></i> 느림</div></div>
+  <div><div class="ph"><h3>이 시각 빠른 순</h3></div><div class="rank" id="mapRank"></div></div>
+ </div></section>
+ <section class="panel" id="p-cmp" hidden><div class="ph"><h3>리전마다 24시간 (같은 y축, 빠른 순)</h3><p>한 카드에 올리면 모든 카드가 같은 시각을 가리킵니다</p></div><div class="cards" id="cards"></div></section>
+ <section class="panel" id="p-tbl" hidden><div class="ph"><h3>숫자로 보기</h3><p>머리글을 누르면 정렬</p></div><table id="tbl"></table><p class="note">CSV와 JSON은 docs/data/latency.json으로 그대로 받을 수 있습니다.</p></section>
+</main>
+<div class="tip" id="tip"></div>
+<script>
+const R=[["us-east-1",-77,39],["us-east-2",-83,40],["us-west-1",-122,37.5],["us-west-2",-120,45.5],["ca-central-1",-73.6,45.5],["sa-east-1",-46.6,-23.5],["eu-central-1",8.7,50.1],["eu-west-1",-6.3,53.3],["eu-west-2",-0.1,51.5],["eu-west-3",2.3,48.9],["eu-north-1",18,59.3],["ap-northeast-1",139.7,35.7],["ap-northeast-2",127,37.5],["ap-northeast-3",135.5,34.7],["ap-south-1",72.9,19],["ap-southeast-1",103.8,1.3],["ap-southeast-2",151.2,-33.9]];
+const M=[["Claude Opus 5.5",900],["Claude Sonnet 5.5",620],["Claude Haiku 5.5",380],["GPT-6.2 Sol",760],["Nova 2 Pro",430],["Llama 5 70B",350]];
+const TZ={"us-east":-5,"us-west":-8,"ca":-5,"sa":-3,"eu-west-1":0,"eu-west-2":0,"eu":1,"ap-northeast":9,"ap-south-1":5.5,"ap-southeast-1":8,"ap-southeast-2":10};
+const tz=r=>{for(const k of Object.keys(TZ).sort((a,b)=>b.length-a.length))if(r.startsWith(k))return TZ[k];return 0};
+const rnd=s=>{const x=Math.sin(s)*1e4;return x-Math.floor(x)};
+const S={m:0,me:12,stat:'p50',win:30,tab:'ov',h:5,timer:null};
+// simulated numbers: model base x region factor x business-hours bump in the region's local time
+function v(mi,ri,h,stat=S.stat,win=S.win){const lh=(h+tz(R[ri][0])+24)%24,bump=Math.exp(-((lh-14)**2)/18)*.45,reg=.85+rnd(ri*7+1)*.4,j=.95+rnd(mi*31+ri*17+h+win)*.1;const p50=M[mi][1]*reg*(1+bump)*j;return Math.round(stat==='p90'?p50*(1.35+rnd(ri+h)*.2):p50)}
+const day=(ri,stat)=>[...Array(24)].map((_,h)=>v(S.m,ri,h,stat));const med=a=>{const s=[...a].sort((x,y)=>x-y);return s[s.length>>1]};
+const RAMP=["#cce3fd","#9dc8f7","#6aabf1","#338ced","#2370cd","#1757ac","#0e3d7e"];const col=(x,lo,hi)=>RAMP[Math.round(Math.max(0,Math.min(1,(x-lo)/(hi-lo||1)))*(RAMP.length-1))];
+const NS="http://www.w3.org/2000/svg";function el(t,a,p,txt){const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);if(txt!=null)e.textContent=txt;p&&p.appendChild(e);return e}
+const $=id=>document.getElementById(id),tip=$('tip');function tipOn(e,h){tip.innerHTML=h;tip.style.display='block';const x=Math.min(e.clientX+14,innerWidth-tip.offsetWidth-8);tip.style.left=x+'px';tip.style.top=(e.clientY+14)+'px'}function tipOff(){tip.style.display='none'}
+const ms=x=>x.toLocaleString()+' ms',loc=(ri,h)=>`현지 ${String(Math.floor((h+tz(R[ri][0])+24)%24)).padStart(2,'0')}시`;
+function prep(svg,w,h){svg.innerHTML='';svg.setAttribute('width',w);svg.setAttribute('height',h);svg.setAttribute('viewBox',`0 0 ${w} ${h}`);return svg}
+
+function tiles(){const meds=R.map((_,ri)=>med(day(ri)));const o=meds.map((x,i)=>i).sort((a,b)=>meds[a]-meds[b]);const best=o[0],rank=o.indexOf(S.me)+1;
+ let pk=0,pv=0;for(let h=0;h<24;h++){const m=med(R.map((_,ri)=>v(S.m,ri,h)));if(m>pv){pv=m;pk=h}}const md=day(S.me),qh=md.indexOf(Math.min(...md));
+ $('tiles').innerHTML=`<div class="tile"><b>${ms(meds[S.me])}</b><span>${R[S.me][0]} ${S.stat==='p90'?'p90':'중앙값'} · 17곳 중 <em>${rank}위</em></span></div>
+ <div class="tile"><b>${R[best][0]}</b><span>가장 빠른 리전 · ${ms(meds[best])}</span></div>
+ <div class="tile"><b>${String(qh).padStart(2,'0')}:00 UTC</b><span>내 리전이 가장 빠른 시각 · ${loc(S.me,qh)} · ${ms(md[qh])}</span></div>
+ <div class="tile"><b>${String(pk).padStart(2,'0')}:00 UTC</b><span>전 리전이 가장 붐비는 시각 · 중앙값 ${ms(pv)}</span></div>`}
+
+function overview(){const W=$('ovRank').parentNode.clientWidth;const s=prep($('ovRank'),W,17*24+20);const p50=R.map((_,ri)=>med(day(ri,'p50'))),p90=R.map((_,ri)=>med(day(ri,'p90'))),cur=S.stat==='p90'?p90:p50;
+ const o=R.map((_,i)=>i).sort((a,b)=>cur[a]-cur[b]),mx=Math.max(...p90)*1.05,L=112,X=x=>L+x/mx*(W-L-60);
+ [0,500,1000,1500,2000].filter(t=>t<mx).forEach(t=>{el('line',{x1:X(t),x2:X(t),y1:0,y2:17*24,stroke:'#f0f0eb'},s);el('text',{x:X(t),y:17*24+14,'text-anchor':'middle'},s,t)});
+ o.forEach((ri,i)=>{const y=i*24,me=ri===S.me;el('text',{x:L-10,y:y+15,'text-anchor':'end',class:me?'lbl':'', 'font-weight':me?600:400},s,R[ri][0]);
+  el('rect',{x:L,y:y+5,width:Math.max(2,X(cur[ri])-L),height:13,rx:4,fill:me?'#1757ac':'#6aabf1'},s);
+  el('line',{x1:X(p50[ri]),x2:X(p90[ri]),y1:y+11.5,y2:y+11.5,stroke:'#16181b','stroke-width':1.3,opacity:.45},s);
+  el('text',{x:X(Math.max(cur[ri],p90[ri]))+6,y:y+15},s,cur[ri]);
+  const hit=el('rect',{x:0,y,width:W,height:24,fill:'transparent',style:'cursor:pointer'},s);hit.onmousemove=e=>tipOn(e,`<b>${R[ri][0]}</b><br>중앙값 ${ms(p50[ri])} · p90 ${ms(p90[ri])}<br><span class="m">클릭하면 내 리전으로</span>`);hit.onmouseleave=tipOff;hit.onclick=()=>setMe(ri)});
+ // day curve
+ const W2=$('ovDay').parentNode.clientWidth,s2=prep($('ovDay'),W2,210),all=R.map((_,ri)=>day(ri)),top=Math.max(...all.flat())*1.08,X2=h=>36+h*(W2-46)/23,Y2=x=>190-x/top*175;
+ [0,Math.round(top/2/100)*100,Math.round(top/100)*100].forEach(t=>{el('line',{x1:36,x2:W2-10,y1:Y2(t),y2:Y2(t),stroke:'#f0f0eb'},s2);el('text',{x:30,y:Y2(t)+4,'text-anchor':'end'},s2,t)});
+ [0,6,12,18,23].forEach(h=>el('text',{x:X2(h),y:205,'text-anchor':'middle'},s2,h+'시'));
+ all.forEach((a,ri)=>{if(ri!==S.me)el('path',{d:a.map((x,h)=>(h?'L':'M')+X2(h)+','+Y2(x)).join(''),fill:'none',stroke:'#c9ccd0','stroke-width':1.2},s2)});
+ el('path',{d:all[S.me].map((x,h)=>(h?'L':'M')+X2(h)+','+Y2(x)).join(''),fill:'none',stroke:'#257de0','stroke-width':2.4},s2);
+ const cx=el('line',{y1:10,y2:190,stroke:'#9aa0a6','stroke-dasharray':'3 3',visibility:'hidden'},s2),dot=el('circle',{r:4.5,fill:'#257de0',stroke:'#fff','stroke-width':2,visibility:'hidden'},s2);
+ s2.onmousemove=e=>{const b=s2.getBoundingClientRect(),h=Math.max(0,Math.min(23,Math.round((e.clientX-b.left-36)/(W2-46)*23)));cx.setAttribute('x1',X2(h));cx.setAttribute('x2',X2(h));dot.setAttribute('cx',X2(h));dot.setAttribute('cy',Y2(all[S.me][h]));cx.setAttribute('visibility','visible');dot.setAttribute('visibility','visible');
+  const col_=R.map((_,ri)=>all[ri][h]);tipOn(e,`<b>${String(h).padStart(2,'0')}:00 UTC</b> · ${loc(S.me,h)}<br>${R[S.me][0]} ${ms(all[S.me][h])}<br><span class="m">17곳 범위 ${Math.min(...col_)}–${Math.max(...col_)} ms</span>`)};
+ s2.onmouseleave=()=>{cx.setAttribute('visibility','hidden');dot.setAttribute('visibility','hidden');tipOff()};
+ // week
+ const s3=prep($('ovWeek'),W2,120),pts=[...Array(168)].map((_,i)=>v(S.m,S.me,i%24)*(.9+rnd(i*3+S.me)*.2)),t3=Math.max(...pts)*1.1,X3=i=>36+i*(W2-46)/167,Y3=x=>100-x/t3*90;
+ $('ovMeLbl').textContent=`${R[S.me][0]} · 매시간 1회`;['월','화','수','목','금','토','일'].forEach((d,i)=>el('text',{x:X3(i*24+12),y:116,'text-anchor':'middle'},s3,d));
+ for(let i=0;i<7;i++)el('line',{x1:X3(i*24),x2:X3(i*24),y1:8,y2:100,stroke:'#f0f0eb'},s3);
+ el('path',{d:pts.map((x,i)=>(i?'L':'M')+X3(i)+','+Y3(x)).join('')+`L${X3(167)},100L36,100Z`,fill:'#257de0',opacity:.08},s3);el('path',{d:pts.map((x,i)=>(i?'L':'M')+X3(i)+','+Y3(x)).join(''),fill:'none',stroke:'#257de0','stroke-width':1.8},s3);
+ s3.onmousemove=e=>{const b=s3.getBoundingClientRect(),i=Math.max(0,Math.min(167,Math.round((e.clientX-b.left-36)/(W2-46)*167)));tipOn(e,`${['월','화','수','목','금','토','일'][i/24|0]} ${i%24}:00 UTC · ${ms(Math.round(pts[i]))}`)};s3.onmouseleave=tipOff}
+
+function heat(){const W=$('heat').parentNode.clientWidth-44,L=118,T=26,cw=(W-L-8)/24,ch=26,s=prep($('heat'),W,T+17*ch+4);const vals=R.flatMap((_,ri)=>day(ri)),lo=Math.min(...vals),hi=Math.max(...vals);$('heatRange').textContent=`(${lo}–${hi} ms)`;
+ for(let h=0;h<24;h+=3)el('text',{x:L+h*cw+cw/2,y:15,'text-anchor':'middle'},s,String(h).padStart(2,'0')+':00');el('text',{x:W-4,y:15,'text-anchor':'end'},s,'UTC');
+ R.forEach((r,ri)=>{const me=ri===S.me,a=day(ri);const t=el('text',{x:L-10,y:T+ri*ch+ch/2+4,'text-anchor':'end',class:me?'lbl':'','font-weight':me?600:400,style:'cursor:pointer'},s,r[0]);t.onclick=()=>setMe(ri);
+  a.forEach((x,h)=>{const c=el('rect',{x:L+h*cw+1,y:T+ri*ch+1,width:cw-2,height:ch-2,rx:4,fill:col(x,lo,hi)},s);c.onmousemove=e=>tipOn(e,`<b>${r[0]}</b> · ${String(h).padStart(2,'0')}:00 UTC · ${loc(ri,h)}<br>중앙값 ${ms(v(S.m,ri,h,'p50'))} · p90 ${ms(v(S.m,ri,h,'p90'))}<br><span class="m">표본 ${S.win}</span>`);c.onmouseleave=tipOff});
+  if(me)el('rect',{x:L-1,y:T+ri*ch,width:24*cw+2,height:ch,rx:5,fill:'none',stroke:'#16181b','stroke-width':1.5},s)})}
+
+const LAND=[[[-168,66],[-140,70],[-95,72],[-80,63],[-60,55],[-52,47],[-66,44],[-75,35],[-81,25],[-97,26],[-97,18],[-87,15],[-80,8],[-105,20],[-117,32],[-124,40],[-125,48],[-135,58],[-150,60],[-165,60]],[[-50,82],[-25,82],[-20,70],[-45,60],[-55,68]],[[-80,8],[-60,10],[-50,0],[-35,-7],[-40,-22],[-48,-28],[-58,-38],[-65,-55],[-73,-50],[-72,-30],[-71,-18],[-81,-5]],[[-10,36],[-9,43],[-2,48],[5,53],[8,57],[5,62],[10,70],[30,71],[40,66],[40,55],[30,46],[28,41],[20,40],[15,38],[10,44],[3,43]],[[-5,50],[1,51],[2,53],[-3,56],[-5,58],[-6,55]],[[-10,52],[-6,52],[-6,55],[-10,54]],[[-17,15],[-17,21],[-10,30],[-5,36],[10,37],[32,31],[34,28],[43,12],[51,12],[40,-5],[40,-15],[33,-26],[20,-35],[15,-28],[12,-10],[9,4],[-8,5]],[[28,41],[40,42],[48,30],[57,25],[67,24],[73,20],[77,8],[80,15],[88,22],[92,22],[98,16],[100,8],[104,1],[106,10],[109,13],[108,21],[118,25],[122,31],[122,40],[126,38],[129,35],[130,43],[142,47],[142,58],[160,60],[180,66],[180,70],[140,73],[110,77],[70,73],[60,69],[40,66],[40,55],[30,46]],[[130,31],[132,34],[136,34],[140,35],[141,39],[142,43],[145,44],[141,45],[140,40],[136,36],[130,34]],[[114,-22],[114,-34],[118,-35],[129,-32],[135,-35],[140,-38],[150,-38],[153,-28],[146,-19],[142,-11],[136,-12],[130,-12],[123,-17]],[[95,5],[105,-6],[115,-8],[120,-9],[110,-3],[100,2]],[[110,1],[118,7],[119,0],[116,-4],[110,-2]]];
+function map(){const W=$('map').parentNode.clientWidth,H=Math.round(W*.46),s=prep($('map'),W,H),px=l=>(l+170)/345*W,py=a=>(78-a)/136*H;
+ el('rect',{x:0,y:0,width:W,height:H,rx:12,fill:'#f2f5f8'},s);for(let a=-60;a<=60;a+=30)el('line',{x1:0,x2:W,y1:py(a),y2:py(a),stroke:'#e6ebf0'},s);
+ LAND.forEach(p=>el('path',{d:p.map(([l,a],i)=>(i?'L':'M')+px(l).toFixed(1)+','+py(a).toFixed(1)).join('')+'Z',fill:'#e1e5e9',stroke:'#d6dbe0','stroke-linejoin':'round'},s));
+ const all=R.flatMap((_,ri)=>day(ri)),lo=Math.min(...all),hi=Math.max(...all),cur=R.map((_,ri)=>v(S.m,ri,S.h));
+ // night shade: regions where local time is 20-06
+ R.map((r,ri)=>[r,ri]).sort((a,b)=>(a[1]===S.me)-(b[1]===S.me)).forEach(([r,ri])=>{const me=ri===S.me,g=el('g',{style:'cursor:pointer'},s);
+  el('circle',{cx:px(r[1]),cy:py(r[2]),r:me?13:10,fill:col(cur[ri],lo,hi),stroke:me?'#16181b':'#fff','stroke-width':me?2:2},g);
+  g.onmousemove=e=>tipOn(e,`<b>${r[0]}</b> · ${String(S.h).padStart(2,'0')}:00 UTC · ${loc(ri,S.h)}<br>${S.stat==='p90'?'p90':'중앙값'} ${ms(cur[ri])}`);g.onmouseleave=tipOff;g.onclick=()=>setMe(ri)});
+ $('hour').value=S.h;$('hourLbl').textContent=`${String(S.h).padStart(2,'0')}:00 UTC · ${loc(S.me,S.h).replace('현지',R[S.me][0])}`;
+ $('mapRank').innerHTML=R.map((r,i)=>[r[0],cur[i],i]).sort((a,b)=>a[1]-b[1]).map(([n,x,i],k)=>`<div class="${i===S.me?'me':''}"><span>${k+1}. ${n}</span><span>${x} ms</span></div>`).join('')}
+
+function cmp(){const g=$('cards');g.innerHTML='';const all=R.map((_,ri)=>day(ri)),top=Math.max(...all.flat())*1.08,o=R.map((_,i)=>i).sort((a,b)=>med(all[a])-med(all[b])),cs=[];
+ o.forEach(ri=>{const d=document.createElement('div');d.className='rc'+(ri===S.me?' me':'');d.innerHTML=`<header><b>${R[ri][0]}</b><span>${ms(med(all[ri]))}</span></header>`;g.appendChild(d);
+  const W=d.clientWidth-22,s=el('svg',{width:W,height:74},d),X=h=>3+h*(W-6)/23,Y=x=>70-x/top*64;
+  el('path',{d:all[ri].map((x,h)=>(h?'L':'M')+X(h)+','+Y(x)).join('')+`L${X(23)},70L3,70Z`,fill:'#257de0',opacity:.08},s);
+  el('path',{d:all[ri].map((x,h)=>(h?'L':'M')+X(h)+','+Y(x)).join(''),fill:'none',stroke:ri===S.me?'#1757ac':'#257de0','stroke-width':2},s);
+  const dot=el('circle',{r:4,fill:'#257de0',stroke:'#fff','stroke-width':2,visibility:'hidden'},s),lab=el('text',{y:12,'text-anchor':'middle',visibility:'hidden'},s);cs.push({dot,lab,X,Y,ri});
+  s.onmousemove=e=>{const b=s.getBoundingClientRect(),h=Math.max(0,Math.min(23,Math.round((e.clientX-b.left-3)/(W-6)*23)));cs.forEach(c=>{const x=all[c.ri][h];c.dot.setAttribute('cx',c.X(h));c.dot.setAttribute('cy',c.Y(x));c.dot.setAttribute('visibility','visible');c.lab.setAttribute('x',Math.min(Math.max(c.X(h),18),W-18));c.lab.textContent=x;c.lab.setAttribute('visibility','visible')});tipOn(e,`<b>${String(h).padStart(2,'0')}:00 UTC</b> · ${R[ri][0]} ${loc(ri,h)}`)};
+  s.onmouseleave=()=>{cs.forEach(c=>{c.dot.setAttribute('visibility','hidden');c.lab.setAttribute('visibility','hidden')});tipOff()};d.ondblclick=()=>setMe(ri)})}
+
+let sortK='p50',sortD=1;function tbl(){const rows=R.map((r,ri)=>{const a=day(ri,'p50'),b=day(ri,'p90');return{ri,name:r[0],p50:med(a),p90:med(b),fast:a.indexOf(Math.min(...a)),slow:a.indexOf(Math.max(...a)),n:S.win*24}});
+ rows.sort((x,y)=>(typeof x[sortK]==='string'?x[sortK].localeCompare(y[sortK]):x[sortK]-y[sortK])*sortD);const H=[['name','리전'],['p50','중앙값'],['p90','p90'],['fast','가장 빠른 시각'],['slow','가장 느린 시각'],['n','표본']];
+ $('tbl').innerHTML='<tr>'+H.map(([k,t])=>`<th data-k="${k}">${t}${k===sortK?(sortD>0?' ↑':' ↓'):''}</th>`).join('')+'</tr>'+rows.map(x=>`<tr class="${x.ri===S.me?'me':''}"><td>${x.name}</td><td>${ms(x.p50)}</td><td>${ms(x.p90)}</td><td>${String(x.fast).padStart(2,'0')}:00 UTC</td><td>${String(x.slow).padStart(2,'0')}:00 UTC</td><td>${x.n}</td></tr>`).join('');
+ $('tbl').querySelectorAll('th').forEach(th=>th.onclick=()=>{const k=th.dataset.k;sortD=k===sortK?-sortD:1;sortK=k;tbl()})}
+
+const DRAW={ov:overview,heat,map,cmp,tbl};function render(){tiles();DRAW[S.tab]()}function setMe(ri){S.me=ri;$('me').value=ri;render()}
+M.forEach((m,i)=>{const b=el('button',{},null);b.outerHTML;const x=document.createElement('button');x.textContent=m[0];x.setAttribute('aria-pressed',i===S.m);x.onclick=()=>{S.m=i;[...$('mseg').children].forEach((c,j)=>c.setAttribute('aria-pressed',j===i));render()};$('mseg').appendChild(x)});
+R.forEach((r,i)=>{const o=document.createElement('option');o.value=i;o.textContent=r[0];$('me').appendChild(o)});$('me').value=S.me;$('me').onchange=e=>setMe(+e.target.value);
+[['stat','stat',x=>x],['win','win',Number]].forEach(([id,k,f])=>$(id).querySelectorAll('button').forEach(b=>b.onclick=()=>{S[k]=f(b.dataset.v);$(id).querySelectorAll('button').forEach(c=>c.setAttribute('aria-pressed',c===b));render()}));
+$('tabs').querySelectorAll('button').forEach(b=>b.onclick=()=>{S.tab=b.dataset.t;$('tabs').querySelectorAll('button').forEach(c=>c.setAttribute('aria-selected',c===b));document.querySelectorAll('.panel').forEach(p=>p.hidden=p.id!=='p-'+S.tab);render()});
+$('hour').oninput=e=>{S.h=+e.target.value;map()};$('play').onclick=e=>{if(S.timer){clearInterval(S.timer);S.timer=null;e.target.textContent='▶ 재생';return}e.target.textContent='❚❚ 멈춤';S.timer=setInterval(()=>{S.h=(S.h+1)%24;if(S.tab==='map')map()},650)};
+render();addEventListener('resize',render);
+</script></body></html>
