@@ -24,6 +24,12 @@ curl -s https://kimnamu.github.io/aws-bedrock-model-support/data/catalog.json \
 
 The hourly table in the [root README](../README.md) is the raw `ListFoundationModels` listing, so a checkmark there can still need an inference profile. The explorer and `catalog.json` show the ID that works from each region.
 
+## Latency dashboard
+
+### [Open the latency dashboard →](https://kimnamu.github.io/aws-bedrock-model-support/preview/latency.html)
+
+TTFT, end-to-end latency, output tokens per second and error rate for 10 popular models, measured from a Lambda in each of 17 regions calling ConverseStream the way a client in that region would (in-region, else a geo inference profile, else a global one). Each model is probed every three hours with a 256-token reply, and the results are compared by region, hour of day and model. Measurements started on 2026-12-08, so the hour-of-day views fill in over the first few days. The raw samples are in [latency.json](https://kimnamu.github.io/aws-bedrock-model-support/data/latency.json). These are single requests from one account, not an SLA.
+
 A probe result says whether the API accepted or rejected a parameter. It does not show that the parameter changed the output.
 
 Independent community project, not an AWS page. Issues are welcome.
