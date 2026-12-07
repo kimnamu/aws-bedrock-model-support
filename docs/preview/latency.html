@@ -62,7 +62,7 @@ input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:18px;heigh
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style></head><body>
 <header class="top"><div class="wrap">
- <div class="hrow rise"><h1>Bedrock Latency</h1><span class="badge sim" title="Numbers are simulated. Models, model IDs, CRIS routing and default quotas are real.">Simulated</span><span class="badge" title="Probe: Lambda in each region · ConverseStream · short prompt, maxTokens 8 (TTFT), 256 (OTPS, E2E) · one account, single requests · not an SLA">ⓘ Method</span><span class="live"><i></i><span id="lastRun"></span></span><button class="icon" id="thm" title="Theme">☾</button></div>
+ <div class="hrow rise"><h1>Bedrock Latency</h1><span class="badge" title="A Lambda in each region calls ConverseStream on the Auto path (in-region, else geo profile, else global profile) · prompt &quot;Count from 1 to 300&quot;, maxTokens 256 · TTFT = first content delta · OTPS = output tokens ÷ time after the first delta · each model every 3 h, the hour shifts daily · one account, single requests, no retries · not an SLA">ⓘ Method</span><span class="live"><i></i><span id="lastRun"></span></span><button class="icon" id="thm" title="Theme">☾</button></div>
  <div class="groups">
   <div class="gname rise" style="--d:80ms">MEASURE</div>
   <div class="bar rise" style="--d:100ms">
@@ -70,7 +70,7 @@ input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:18px;heigh
    <div class="ctl"><label>Compare</label><div class="cmpchips" id="cmpchips"></div></div>
    <div class="ctl"><label>Metric</label><div class="seg" id="met"><span class="pill"></span><button data-v="ttft" title="Time to first token">TTFT</button><button data-v="e2e" title="End-to-end latency, 256 output tokens">E2E</button><button data-v="otps" title="Output tokens per second">OTPS</button><button data-v="err" title="Failed / attempted probes">Error rate</button></div></div>
    <div class="ctl"><label>Call path</label><div class="seg" id="path"><span class="pill"></span><button data-v="auto" title="In-Region → Geo CRIS → Global CRIS">Auto</button><button data-v="in">In-Region</button><button data-v="geo">Geo CRIS</button><button data-v="global">Global CRIS</button></div></div>
-   <div class="ctl"><label>Input</label><div class="seg" id="inp"><span class="pill"></span><button data-v="short">20 tok</button><button data-v="long">4K tok</button></div></div>
+   <div class="ctl"><label>Input</label><div class="seg" id="inp"><span class="pill"></span><button data-v="short">20 tok</button><button data-v="long" disabled title="Not measured yet">4K tok</button></div></div>
   </div>
   <div class="gname rise" style="--d:140ms">VIEW</div>
   <div class="bar rise" style="--d:160ms">
@@ -104,7 +104,7 @@ input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:18px;heigh
  <section class="panel" id="p-which" hidden><div class="fchips" id="prov"></div><div class="two" style="grid-template-columns:1fr 1fr">
   <div><div class="ph"><h3 id="whichTitle"></h3><p>click to select</p></div><div style="max-height:560px;overflow:auto"><div class="ec" id="cWhich"></div></div></div>
   <div><div class="ph"><h3>Diurnal · compare</h3><p id="whichSub"></p></div><div class="ec" id="cWhichDay" style="height:300px"></div></div></div></section>
- <section class="panel" id="p-health" hidden><div class="ph"><h3 id="hhT"></h3><p>throttling at 1 probe/h = shared regional capacity, not your quota</p></div><div class="ec" id="cHHeat" style="height:520px"></div>
+ <section class="panel" id="p-health" hidden><div class="ph"><h3 id="hhT"></h3><p>one probe per model every 3 h, no retries · throttling here = shared regional capacity, not your quota</p></div><div class="ec" id="cHHeat" style="height:520px"></div>
   <div class="two" style="margin-top:16px"><div><div class="ph"><h3>Error class mix</h3></div><div class="ec" id="cClass" style="height:520px"></div></div>
   <div><div class="ph"><h3>Availability</h3><p>success / attempts</p></div><div class="ec" id="cAvail" style="height:520px"></div></div></div></section>
  <section class="panel" id="p-quota" hidden><div class="ph"><h3 id="qT"></h3><p id="qSub"></p></div><div id="qBody"></div></section>
@@ -129,24 +129,20 @@ const HIB=()=>!!MET[S.metric].hib,better=(a,b)=>HIB()?b-a:a-b;
 function paths(mid,ri){const m=BYID[mid],r=R[ri][0],out={};if((m.regions[r]||[]).includes('ON_DEMAND'))out.in={id:mid};for(const p of m.profiles||[]){const pp=CAT.profiles[p];if(pp&&pp.from.includes(r)){const k=pp.scope==='global'?'global':'geo';if(!out[k])out[k]={id:p,to:pp.to,scope:pp.scope}}}return out}
 const PATHS=['in','geo','global'],PL={in:'In-Region',geo:'Geo CRIS',global:'Global CRIS'},PC={in:'#257de0',geo:'#f47230',global:'#00a888'};
 function pick(mid,ri,path=S.path){const ps=paths(mid,ri);if(path!=='auto')return ps[path]?path:null;return PATHS.find(k=>ps[k])||null}
-/* ---------- simulated probes (replace with docs/data/latency.json) ---------- */
-const rnd=s=>{const x=Math.sin(s)*1e4;return x-Math.floor(x)},hash=s=>{let h=7;for(const c of s)h=(h*31+c.charCodeAt(0))%100003;return h};
-const FAM=[[/opus/i,900,55],[/fable/i,1050,48],[/sonnet/i,620,80],[/haiku/i,380,140],[/gpt-oss|safeguard/i,450,180],[/gpt/i,760,90],[/nova.*micro/i,280,210],[/nova.*lite/i,340,170],[/nova/i,430,110],[/mistral|ministral|magistral|devstral|pixtral|voxtral/i,420,120],[/qwen/i,480,110],[/kimi/i,700,70],[/deepseek/i,800,60],[/glm/i,650,80],[/grok/i,700,75],[/nemotron/i,340,160],[/minimax/i,600,85],[/gemma/i,300,150],[/palmyra/i,400,100]];
-const fam=mid=>{const m=BYID[mid],k=mid+' '+m.name;return FAM.find(([re])=>re.test(k))||[0,550,100]};
-function raw(mid,ri,h,o={}){const path=o.path||S.path,inp=o.inp||S.inp,win=o.win||S.win,p=pick(mid,ri,path);if(!p)return null;h=((h%24)+24)%24;
- const lh=(h+TZOF(ri)+24)%24,bump=Math.exp(-((lh-14)**2)/18)*.45,reg=.85+rnd(ri*7+1)*.4,hs=hash(mid)%97,f=fam(mid),b=f[1]*(.85+rnd(hs)*.3),noise=win===1?.2:win===7?.13:.1,nz=k=>1-noise/2+rnd(hs*31+ri*17+h+win+k)*noise;
- let t=b*reg*(1+bump)+(p==='geo'?55+rnd(ri+hs)*60+bump*60:p==='global'?85+rnd(ri*3+hs)*120+bump*110:0);if(inp==='long')t+=b*.55+260;t*=nz(0);
- const ot=f[2]*(.85+rnd(hs+7)*.3)*(1.1-rnd(ri*5+2)*.2)*(1-bump*.35)*(p==='global'?.95:1)*(inp==='long'?.9:1)*nz(5);
- const e=Math.max(.02,(.12+bump*1.4+(p==='in'?.25:p==='geo'?.05:-.05)+(rnd(hs+ri*11+h*3)>.93?2.5*rnd(h+ri):0))*(.7+rnd(hs+ri+h*7+win)*.6));
- const k=1.32+rnd(ri+h+hs)*.25+(p==='global'?.12:0);return{p,t,ot,e,k}}
-function v(mid,ri,h,o={}){const r=raw(mid,ri,h,o);if(!r)return null;const met=o.metric||S.metric,st=met==='err'?'p50':(o.stat||S.stat);
- if(met==='err')return +r.e.toFixed(2);if(met==='otps'){const f=.68+rnd(ri*3+h)*.1;return st==='p50'?Math.round(r.ot):st==='tail'?Math.round(r.ot*f):+(1/f).toFixed(2)}
- const base=met==='e2e'?r.t+256/r.ot*1000:r.t,k=met==='e2e'?1+(r.k-1)*.6:r.k;return st==='p50'?Math.round(base):st==='tail'?Math.round(base*k):+k.toFixed(2)}
-const CLS=[['ThrottlingException','#257de0'],['ServiceUnavailableException','#f47230'],['ModelNotReadyException','#00b894'],['InternalServerException','#f2a600'],['Timeout','#ee7fac']];
-function classes(mid,ri,path=S.path){const p=pick(mid,ri,path);if(!p)return null;const th={in:.62,geo:.45,global:.3}[p],rest=1-th,w=[.34,.12,.24,.3].map((x,i)=>x*(.7+rnd(ri*13+i*7+hash(mid))*.6)),sw=w.reduce((a,b)=>a+b);return[th,...w.map(x=>x/sw*rest)]}
+/* ---------- measured probes: docs/data/latency.json (src/latency.py) ---------- */
+let LAT={models:{},t:0};const MEMO=new Map(),COL={ttft:1,e2e:2,otps:3},isErr=s=>s.length>4;
+function rows(mid,ri,o={}){const path=o.path||S.path,inp=o.inp||S.inp,win=o.win||S.win,rec=(LAT.models[mid]||{})[R[ri][0]];if(!rec||inp!=='short'||(path!=='auto'&&rec.path!==path))return null;
+ const k=mid+'|'+ri+'|'+win+'|'+path;if(!MEMO.has(k)){const cut=LAT.t-win*86400,by=[...Array(24)].map(()=>[]);rec.s.forEach(s=>{if(s[0]>cut)by[new Date(s[0]*1e3).getUTCHours()].push(s)});MEMO.set(k,by)}return MEMO.get(k)}
+const qt=(a,p)=>{const s=[...a].sort((x,y)=>x-y);return s[Math.min(s.length-1,Math.floor(p*s.length))]};
+function v(mid,ri,h,o={}){const by=rows(mid,ri,o);if(!by)return null;const a=by[((h%24)+24)%24];if(!a.length)return null;const met=o.metric||S.metric,st=met==='err'?'p50':(o.stat||S.stat);
+ if(met==='err')return +(a.filter(isErr).length/a.length*100).toFixed(2);const xs=a.filter(s=>!isErr(s)&&s[COL[met]]!=null).map(s=>s[COL[met]]);if(!xs.length)return null;
+ const hib=MET[met].hib,p50=qt(xs,.5),tl=qt(xs,hib?.1:.9);return st==='p50'?Math.round(p50):st==='tail'?Math.round(tl):+(hib?p50/tl:tl/p50).toFixed(2)}
+const CLS=[['ThrottlingException','#257de0'],['ServiceUnavailableException','#f47230'],['ModelNotReadyException','#00b894'],['InternalServerException','#f2a600'],['Timeout','#ee7fac'],['Other','#9aa0a6']];
+function classes(mid,ri,path=S.path){const by=rows(mid,ri,{path});if(!by)return null;const e=by.flat().filter(isErr).map(s=>s[4]),c=CLS.map(()=>0);
+ e.forEach(x=>{const i=CLS.findIndex(([n])=>n===x||(n==='Timeout'&&/Timeout/.test(x)));c[i<0?CLS.length-1:i]++});return e.length?c.map(x=>x/e.length):c}
 const day=(mid,ri,o)=>[...Array(24)].map((_,h)=>v(mid,ri,h,o));const med=a=>{const s=a.filter(x=>x!=null).sort((x,y)=>x-y);return s.length?s[s.length>>1]:null};
 const mean=a=>{const s=a.filter(x=>x!=null);return s.length?s.reduce((x,y)=>x+y)/s.length:null};
-const avail=(mid,ri)=>{const m=mean(day(mid,ri,{metric:'err'}));return m==null?null:100-m};
+const avail=(mid,ri)=>{const by=rows(mid,ri);if(!by)return null;const a=by.flat();return a.length?100*a.filter(s=>!isErr(s)).length/a.length:null};
 /* ---------- formatting, time basis ---------- */
 const $=id=>document.getElementById(id),pad=h=>String(((h%24)+24)%24).padStart(2,'0'),fmt=x=>Math.round(x).toLocaleString('en-US');
 const SL=()=>S.metric==='err'?'':({p50:'P50',tail:HIB()?'P10':'P90',jit:'Jitter'})[S.stat];const LBL=()=>`${MET[S.metric].n} ${SL()}`.trim();
@@ -207,7 +203,7 @@ function tiles(){const meds=R.map((_,ri)=>med(day(S.mid,ri))),ok=R.map((_,i)=>i)
  $('t1k').textContent='My region · '+LBL();cnt($('t1'),mine);$('t1s').innerHTML=mine==null?`${RN(S.me)} · no path`:`${RN(S.me)} · <em>#${ok.indexOf(S.me)+1}</em>/${ok.length}`;$('t1d').innerHTML=ok.map(ri=>`<i class="${ri===S.me?'on':''}" title="${RN(ri)}"></i>`).join('');
  if(best!=null){swap($('t2'),R[best][0]);const d=mine!=null&&best!==S.me&&S.stat!=='jit'&&S.metric!=='err'?` · ${HIB()?'+':'−'}${fmt(Math.abs(mine-meds[best]))} ${MET[S.metric].u}`:'';$('t2s').textContent=`${R[best][1]} · ${fv(meds[best])}${d}`;bars('t2d',day(S.mid,best),null,true)}
  if(mine!=null){const loc=rot(day(S.mid,S.me),S.me),xs=loc.filter(x=>x!=null),bv=HIB()?Math.max(...xs):Math.min(...xs),qh=loc.indexOf(bv);swap($('t3'),pad(qh)+':00 '+BL());$('t3s').textContent=`${RN(S.me)} · ${fv(bv)}`;bars('t3d',loc,qh)}else{swap($('t3'),'–');$('t3s').textContent='';bars('t3d',Array(24).fill(null))}
- const av=avail(S.mid,S.me),cl=classes(S.mid,S.me);if(av!=null){count($('t4'),av,y=>y.toFixed(2)+'%');const top=cl.indexOf(Math.max(...cl));$('t4s').textContent=`${R[S.me][0]} · ${CLS[top][0].replace('Exception','')} ${Math.round(cl[top]*100)}%`;
+ const av=avail(S.mid,S.me),cl=classes(S.mid,S.me);if(av!=null){count($('t4'),av,y=>y.toFixed(2)+'%');const top=cl.indexOf(Math.max(...cl));$('t4s').textContent=cl[top]?`${R[S.me][0]} · ${CLS[top][0].replace('Exception','')} ${Math.round(cl[top]*100)}%`:`${R[S.me][0]} · no errors`;
   $('t4d').innerHTML=cl.map((x,i)=>`<i style="width:${x*100}%;background:${CLS[i][1]}" title="${CLS[i][0]} ${Math.round(x*100)}%"></i>`).join('')}else{count($('t4'),null);$('t4s').textContent='';$('t4d').innerHTML=''}}
 /* ---------- regions: rank + map ---------- */
 let WORLD=null;const worldReady=fetch('https://cdn.jsdelivr.net/npm/world-atlas@2.0.2/countries-110m.json',{integrity:'sha384-yOCJ+8ShBm8UDqtAVtAvxTDDf4gXo5edxl/YG0FmVC5OTmqVLl7utuVGBDEeZWHf'}).then(r=>r.json()).then(t=>{const g=topojson.feature(t,t.objects.countries);g.features=g.features.filter(f=>f.properties.name!=='Antarctica');echarts.registerMap('world',g);WORLD=true});
@@ -226,7 +222,7 @@ function where(){const meds=R.map((_,ri)=>med(day(S.mid,ri))),ok=R.map((_,i)=>i)
 function map(){if(!WORLD){worldReady.then(()=>S.tab==='where'&&map());return}const mc=chart('map',$('cMap')),h=S.h,all=R.flatMap((_,ri)=>day(S.mid,ri)).filter(x=>x!=null),sn=sun(h),dark=S.theme==='dark';
  const pts=R.map((r,ri)=>({ri,x:v(S.mid,ri,h)})).filter(p=>p.x!=null);
  mc.setOption({...base(),animationDurationUpdate:650,geo:{map:'world',roam:true,scaleLimit:{min:1,max:6},zoom:1.15,center:[20,22],silent:true,itemStyle:{areaColor:css('--land'),borderColor:dark?'#3a414a':'#cfd7df',borderWidth:.6},emphasis:{disabled:true},select:{disabled:true}},
-  visualMap:{show:false,seriesIndex:1,dimension:2,min:Math.min(...all),max:Math.max(...all),inRange:{color:RAMP()}},tooltip:{...TIP,trigger:'item'},
+  visualMap:{show:false,seriesIndex:1,dimension:2,min:Math.min(...all),max:Math.max(Math.min(...all)+1,...all),inRange:{color:RAMP()}},tooltip:{...TIP,trigger:'item'},
   series:[{id:'night',type:'custom',coordinateSystem:'geo',silent:true,data:[0],z:1,renderItem:(p,api)=>({type:'polygon',shape:{points:night(S.h).map(c=>api.coord(c))},style:{fill:dark?'rgba(0,0,0,.35)':'rgba(14,42,77,.13)'}}),tooltip:{show:false}},
    {id:'pts',type:'effectScatter',coordinateSystem:'geo',z:3,data:pts.map(p=>({name:R[p.ri][0],value:[R[p.ri][3],R[p.ri][4],p.x],symbolSize:p.ri===S.me?20:13,itemStyle:{borderColor:p.ri===S.me?mk():'#fff',borderWidth:p.ri===S.me?2.5:2,shadowBlur:8,shadowColor:'rgba(0,0,0,.2)'},label:{show:p.ri===S.me,position:R[p.ri][3]>100?'left':'right'}})),
     rippleEffect:{brushType:'stroke',scale:2.6,period:3.2,number:2},label:{formatter:p=>RN(R.findIndex(r=>r[0]===p.name)),color:mk(),fontSize:11,fontWeight:'bold',textBorderColor:css('--card'),textBorderWidth:3},emphasis:{scale:1.5,label:{show:true}},
@@ -242,8 +238,8 @@ function heat(key,dom,met,onCell){const names=R.map((_,ri)=>RN(ri)),data=[],H=[.
  const ramp=met==='err'?ORNG:MET[met].hib?[...BLUE].reverse():BLUE,txt=met==='err'?['High','Low']:MET[met].hib?['Fast','Slow']:['Slow','Fast'],lbl=met==='err'?'Error rate':LBL(),c=chart(key,dom);
  c.setOption({...base(),grid:{left:170,right:30,top:8,bottom:66},xAxis:{type:'category',data:H.map(pad),position:'top',...ax(),axisLine:{show:false},axisLabel:{color:m2(),interval:2,formatter:h=>h+':00'},name:BL(),nameLocation:'end',nameTextStyle:{color:css('--ink3'),fontSize:10}},
   yAxis:{type:'category',data:names,inverse:true,...ax(),axisLine:{show:false},axisLabel:regionLabel(RN(S.me))},
-  visualMap:{min:Math.min(...vs),max:Math.max(...vs),calculable:true,orient:'horizontal',left:'center',bottom:4,itemWidth:14,itemHeight:280,inRange:{color:ramp},text:txt,textGap:12,textStyle:{color:m2()},formatter:x=>fv(+x,met),seriesIndex:0},
-  tooltip:{...TIP,formatter:p=>{const[h,ri,x]=p.value;const u=((h-Math.round(offFor(ri)))%24+24)%24;return `<b>${RN(ri)}</b> · ${pad(h)}:00 ${BL()}${S.basis==='utc'?'':` (${pad(u)}:00 UTC)`}<br>${lbl} <b>${fv(x,met)}</b><br><span style="color:${sub}">n=${S.win}</span>`}},
+  visualMap:{min:Math.min(...vs),max:Math.max(Math.min(...vs)+1,...vs),calculable:true,orient:'horizontal',left:'center',bottom:4,itemWidth:14,itemHeight:280,inRange:{color:ramp},text:txt,textGap:12,textStyle:{color:m2()},formatter:x=>fv(+x,met),seriesIndex:0},
+  tooltip:{...TIP,formatter:p=>{const[h,ri,x]=p.value;const u=((h-Math.round(offFor(ri)))%24+24)%24;return `<b>${RN(ri)}</b> · ${pad(h)}:00 ${BL()}${S.basis==='utc'?'':` (${pad(u)}:00 UTC)`}<br>${lbl} <b>${fv(x,met)}</b><br><span style="color:${sub}">n=${((rows(S.mid,ri,{metric:met})||[])[u]||[]).length}</span>`}},
   series:[{id:'hm',type:'heatmap',data:data.filter(d=>d[2]!=null),itemStyle:{borderColor:css('--card'),borderWidth:2.5,borderRadius:5},emphasis:{itemStyle:{shadowBlur:16,shadowColor:'rgba(14,61,126,.5)',borderColor:'#fff',borderWidth:2}},progressive:0,animationDelay:i=>i*3},
    {id:'meRow',type:'heatmap',data:H.map(h=>[h,S.me,1]),silent:true,itemStyle:{color:'transparent',borderColor:mk(),borderWidth:1.5,borderRadius:5},z:3,tooltip:{show:false}}]},{replaceMerge:['series']});
  c.off('click');if(onCell)c.on('click',p=>{if(p.seriesId!=='hm')return;const ri=p.value[1];onCell(ri,((p.value[0]-Math.round(offFor(ri)))%24+24)%24)});return c}
@@ -256,10 +252,10 @@ function when(){$('heatT').textContent=`${LBL()} · region × hour (${BL()})`;he
    emphasis:{focus:'series',lineStyle:{width:3,color:isMe?'#257de0':'#f47230'}},blur:{lineStyle:{opacity:.12},areaStyle:{opacity:.2}},endLabel:isMe?{show:true,formatter:R[ri][0],color:'#257de0',fontWeight:'bold',fontSize:11}:{show:false},animationDelay:isMe?300:ri*25,
    markLine:isMe&&S.hSet?{silent:true,symbol:'none',lineStyle:{color:'#f47230',type:[2,3],width:1.5},label:{formatter:'pinned',color:'#f47230'},data:[{xAxis:pad(Math.round(S.h+offFor(S.me)))}]}:{data:[]}}})},{replaceMerge:['series']});
  dc.getZr().off('click');dc.getZr().on('click',e=>{const p=dc.convertFromPixel({gridIndex:0},[e.offsetX,e.offsetY]);if(p&&p[0]>=0&&p[0]<24)setHour(((Math.round(p[0])-Math.round(offFor(S.me)))%24+24)%24)});
- const wk=chart('week',$('cWeek')),DN=['Mon','Tue','Wed','Thu','Fri','Sat','Sun'],dec=S.metric==='err'||S.stat==='jit'?2:0,wv=[...Array(168)].map((_,i)=>{const x=v(S.mid,S.me,i%24);return x==null?null:+(x*(.9+rnd(i*3+S.me+hash(S.mid))*.2)).toFixed(dec)});$('ovMeLbl').textContent=`${RN(S.me)} · hourly · drag to zoom`;
- wk.setOption({...base(),grid:{left:50,right:14,top:16,bottom:46},xAxis:{type:'category',data:wv.map((_,i)=>DN[i/24|0]+' '+pad(i%24)+':00 UTC'),boundaryGap:false,...ax(),splitLine:{show:false},axisLabel:{color:m2(),interval:i=>i%24===12,formatter:s=>s.split(' ')[0]}},yAxis:valAxis(),
+ const wk=chart('week',$('cWeek')),dec=S.metric==='err'?2:0,t1=Math.floor(LAT.t/3600)*3600,ws=[...Array(168)].map((_,i)=>t1-(167-i)*3600),ok7=rows(S.mid,S.me,{win:7}),rs=ok7?LAT.models[S.mid][R[S.me][0]].s:[],wv=ws.map(t=>{const a=rs.filter(s=>s[0]>=t&&s[0]<t+3600);if(!a.length)return null;if(S.metric==='err')return +(a.filter(isErr).length/a.length*100).toFixed(2);const xs=a.filter(s=>!isErr(s)&&s[COL[S.metric]]!=null).map(s=>s[COL[S.metric]]);return xs.length?Math.round(qt(xs,.5)):null});$('ovMeLbl').textContent=`${RN(S.me)} · hourly · drag to zoom`;
+ wk.setOption({...base(),grid:{left:50,right:14,top:16,bottom:46},xAxis:{type:'category',data:ws.map(t=>new Date(t*1e3).toLocaleDateString('en-US',{weekday:'short',timeZone:'UTC'})+' '+pad(new Date(t*1e3).getUTCHours())+':00 UTC'),boundaryGap:false,...ax(),splitLine:{show:false},axisLabel:{color:m2(),interval:i=>new Date(ws[i]*1e3).getUTCHours()===12,formatter:s=>s.split(' ')[0]}},yAxis:valAxis(),
   tooltip:{...TIP,trigger:'axis',valueFormatter:x=>fv(x)},dataZoom:[{type:'inside',throttle:30},{type:'slider',height:16,bottom:6,borderColor:'transparent',backgroundColor:css('--soft'),fillerColor:'rgba(37,125,224,.15)',dataBackground:{lineStyle:{color:'#9dc8f7'},areaStyle:{color:'rgba(37,125,224,.12)'}},handleStyle:{color:'#fff',borderColor:'#257de0'},moveHandleSize:0,textStyle:{color:m2()}}],
-  series:[{id:'w',name:RN(S.me),type:'line',data:wv,smooth:.4,symbol:'none',lineStyle:{width:2,color:'#257de0'},areaStyle:{color:grad('rgba(37,125,224,.3)','rgba(37,125,224,0)')},markPoint:{symbol:'pin',symbolSize:34,label:{fontSize:9,formatter:p=>dec?(+p.value).toFixed(dec):fmt(p.value)},data:[{type:'max',itemStyle:{color:'#1757ac'}},{type:'min',itemStyle:{color:'#6aabf1'}}],animationDelay:900},
+  series:[{id:'w',name:RN(S.me),type:'line',data:wv,smooth:.4,connectNulls:true,symbol:'circle',symbolSize:4,lineStyle:{width:2,color:'#257de0'},areaStyle:{color:grad('rgba(37,125,224,.3)','rgba(37,125,224,0)')},markPoint:{symbol:'pin',symbolSize:34,label:{fontSize:9,formatter:p=>dec?(+p.value).toFixed(dec):fmt(p.value)},data:[{type:'max',itemStyle:{color:'#1757ac'}},{type:'min',itemStyle:{color:'#6aabf1'}}],animationDelay:900},
    markLine:{silent:true,symbol:'none',lineStyle:{color:m2(),type:[3,4]},label:{formatter:p=>'avg '+fv(+p.value),color:m2(),position:'insideEndTop'},data:[{type:'average'}]}}]},{replaceMerge:['series']})}
 /* ---------- call path + prompt cache ---------- */
 function how(){const rows=R.map((_,ri)=>{const o={ri};PATHS.forEach(k=>o[k]=med(day(S.mid,ri,{path:k})));const xs=PATHS.map(k=>o[k]).filter(x=>x!=null);o.best=xs.length?(HIB()?Math.max(...xs):Math.min(...xs)):null;return o}).filter(o=>o.best!=null).sort((a,b)=>better(a.best,b.best));
@@ -275,8 +271,8 @@ function how(){const rows=R.map((_,ri)=>{const o={ri};PATHS.forEach(k=>o[k]=med(
   const to=p.to?`→ ${p.to.length} regions: ${p.to.slice(0,5).join(', ')}${p.to.length>5?' …':''}`:'→ this region only';
   return `<div class="idr ${best&&best[0]===k?'best':''}" style="animation:rise .5s var(--ease) both;animation-delay:${i*90}ms"><div class="t"><b><i style="--c:${PC[k]}"></i>${PL[k]}${best&&best[0]===k?' · best':''}</b><span class="v">${fv(x)}</span></div><code>${p.id}</code><div class="t"><span class="meta">${to}</span><button class="copy" data-c="${p.id}">Copy</button></div></div>`}).join('');
  $('ids').querySelectorAll('.copy').forEach(b=>b.onclick=()=>{navigator.clipboard&&navigator.clipboard.writeText(b.dataset.c);b.textContent='Copied';b.classList.add('ok');setTimeout(()=>{b.textContent='Copy';b.classList.remove('ok')},1400)});
- const cc=chart('cache',$('cCache')),can=!!BYID[S.mid].prompt_caching,cv=PATHS.filter(k=>ps[k]).map(k=>{const cold=med(day(S.mid,S.me,{path:k,inp:'long',metric:'ttft',stat:'p50'}));return{k,cold,read:Math.round(cold*(.35+rnd(hash(S.mid)+S.me+k.length)*.15))}});
- $('cacheSub').textContent=can?`${RN(S.me)} · cold = cache write`:'prompt caching not supported';
+ const cc=chart('cache',$('cCache')),can=false,cv=[];  // ponytail: 4K-token cache probes are not run yet
+ $('cacheSub').textContent='not measured yet';
  cc.setOption({...base(),legend:{top:0,right:0,textStyle:{color:m2()},itemWidth:10,itemHeight:10,data:['Cold','Cache read']},grid:{left:90,right:60,top:26,bottom:20},xAxis:{type:'value',...ax(),axisLabel:{color:m2(),fontSize:11,formatter:x=>fmt(x)}},yAxis:{type:'category',data:(can?cv:[]).map(o=>PL[o.k]),inverse:true,...ax(),axisLine:{show:false}},
   tooltip:{...TIP,trigger:'axis',axisPointer:{type:'shadow'},formatter:p=>{const o=cv[p[0].dataIndex];return `<b>${PL[o.k]}</b><br>Cold <b>${fmt(o.cold)} ms</b><br>Cache read <b>${fmt(o.read)} ms</b> · −${Math.round((1-o.read/o.cold)*100)}%`}},
   series:[{id:'cold',name:'Cold',type:'bar',data:can?cv.map(o=>o.cold):[],barWidth:9,itemStyle:{color:'#9dc8f7',borderRadius:[0,4,4,0]},label:{show:true,position:'right',color:m2(),fontSize:11,formatter:p=>fmt(p.value)+' ms'}},
@@ -330,7 +326,7 @@ function tbl(){const box=$('tb'),o=k=>({metric:k,stat:'p50'}),rows=R.map((r,ri)=
   c[7].querySelector('path').setAttribute('d',ok.length>1?smooth(ok.map(([h,y])=>[+(h*90/23).toFixed(1),+(16-(y-lo)/(hi-lo||1)*14).toFixed(1)])):'');c[8].innerHTML=x.path?`<span style="color:${PC[x.path]}">●</span> ${PL[x.path]}`:'–'});
  flip(box,()=>rows.forEach(x=>box.appendChild(box.querySelector(`[data-k="${x.ri}"]`))))}
 /* ---------- drawer ---------- */
-function openCell(ri,hUTC){const b0=v(S.mid,ri,hUTC,{stat:'p50'});if(b0==null)return;const met=S.metric,n=S.win===1?24:S.win,dec=met==='err'?2:0,xs=[...Array(n)].map((_,i)=>+(b0*Math.exp((rnd(ri*97+hUTC*13+i*7+hash(S.mid))-.5)*.5+(rnd(i*31+ri)>.9?(HIB()?-.35:.35):0))).toFixed(dec)),so=[...xs].sort((a,b)=>a-b),q=p=>so[Math.min(n-1,Math.floor(p*n))];
+function openCell(ri,hUTC){const met=S.metric,dec=met==='err'?2:0,a=((rows(S.mid,ri)||[])[hUTC]||[]).filter(s=>met==='err'||(!isErr(s)&&s[COL[met]]!=null)),xs=a.map(s=>met==='err'?(isErr(s)?100:0):s[COL[met]]),ds=a.map(s=>new Date(s[0]*1e3).toISOString().slice(5,10)),n=xs.length;if(!n)return;const so=[...xs].sort((a,b)=>a-b),q=p=>so[Math.min(n-1,Math.floor(p*n))];
  const f=x=>fv(x,met,'p50'),lo=so[0],hi=so[n-1],B=14,bins=Array(B).fill(0),w=(hi-lo)/B||1;xs.forEach(x=>bins[Math.min(B-1,Math.floor((x-lo)/w))]++);
  $('dbody').innerHTML=`<h4>${RN(ri)}</h4><div class="sub">${BYID[S.mid].name} · ${PL[pick(S.mid,ri)]} · ${pad(hUTC)}:00 UTC (local ${hl(hUTC,ri)}) · n=${n}</div><div class="big"><span id="dBig" data-v="0">0</span><small>${MET[met].n} P50</small></div>
  <div class="stat3"><div><b>${f(q(.1))}</b><span>P10</span></div><div><b>${f(q(.9))}</b><span>P90</span></div><div><b>${f(hi)}</b><span>Max</span></div></div>
@@ -340,8 +336,8 @@ function openCell(ri,hUTC){const b0=v(S.mid,ri,hUTC,{stat:'p50'});if(b0==null)re
  setTimeout(()=>{['hist','days'].forEach(k=>{CH[k]&&CH[k].dispose();delete CH[k]});
   chart('hist',$('cHist')).setOption({...base(),grid:{left:30,right:8,top:10,bottom:24},xAxis:{type:'category',data:bins.map((_,i)=>(lo+w*(i+.5)).toFixed(dec)),...ax(),axisLabel:{color:m2(),interval:3}},yAxis:{type:'value',minInterval:1,...ax()},tooltip:{...TIP,formatter:p=>`~${p.name} · <b>${p.value}</b>`},
    series:[{type:'bar',data:bins,barWidth:'82%',itemStyle:{color:grad('#6aabf1','#2370cd'),borderRadius:[4,4,1,1]},emphasis:{itemStyle:{color:'#f47230'}},animationDelay:i=>i*45,markLine:{silent:true,symbol:'none',lineStyle:{color:'#f47230',type:[3,3]},label:{formatter:'P50',color:'#f47230'},data:[{xAxis:Math.min(B-1,Math.floor((q(.5)-lo)/w))}]}}]});
-  chart('days',$('cDays')).setOption({...base(),grid:{left:44,right:10,top:10,bottom:22},xAxis:{type:'category',data:xs.map((_,i)=>'D-'+(n-1-i)),boundaryGap:false,...ax(),splitLine:{show:false},axisLabel:{color:m2(),interval:Math.ceil(n/5)}},yAxis:{type:'value',scale:true,...ax()},tooltip:{...TIP,trigger:'axis',valueFormatter:f},
-   series:[{type:'line',data:xs,smooth:.3,symbol:'circle',symbolSize:5,showSymbol:false,lineStyle:{width:2,color:'#257de0'},itemStyle:{color:'#257de0'},areaStyle:{color:grad('rgba(37,125,224,.28)','rgba(37,125,224,0)')}}]})},380);
+  chart('days',$('cDays')).setOption({...base(),grid:{left:44,right:10,top:10,bottom:22},xAxis:{type:'category',data:ds,boundaryGap:false,...ax(),splitLine:{show:false},axisLabel:{color:m2(),interval:Math.ceil(n/5)}},yAxis:{type:'value',scale:true,...ax()},tooltip:{...TIP,trigger:'axis',valueFormatter:f},
+   series:[{type:'line',data:xs,smooth:.3,symbol:'circle',symbolSize:5,showSymbol:n<15,lineStyle:{width:2,color:'#257de0'},itemStyle:{color:'#257de0'},areaStyle:{color:grad('rgba(37,125,224,.28)','rgba(37,125,224,0)')}}]})},380);
  $('dMe').onclick=()=>{setMe(ri);closeDrawer()};$('dHour').onclick=()=>{setHour(hUTC);closeDrawer()}}
 function closeDrawer(){$('drawer').classList.remove('on');$('scrim').classList.remove('on')}$('dx').onclick=closeDrawer;$('scrim').onclick=closeDrawer;
 /* ---------- glue ---------- */
@@ -352,11 +348,10 @@ function setModel(id){S.mid=id;S.cmp=S.cmp.filter(x=>x!==id);chipsRender();updat
 function chipSync(){const c=$('selChip');c.textContent=`pinned ${pad(S.h)}:00 UTC ✕`;c.classList.toggle('off',!S.hSet)}
 function setHour(h){S.h=h;S.hSet=true;chipSync();DRAW[S.tab]()}
 $('selChip').onclick=()=>{S.hSet=false;chipSync();DRAW[S.tab]()};
-$('lastRun').textContent=`last probe ${pad(new Date().getUTCHours())}:20 UTC`;
-Promise.all([fetch('../data/catalog.json').then(r=>{if(!r.ok)throw new Error('catalog '+r.status);return r.json()}),fetch('../data/quotas.json').then(r=>r.ok?r.json():{}).catch(()=>({}))]).then(([c,q])=>{CAT=c;QUO=q;
+Promise.all([fetch('../data/catalog.json').then(r=>{if(!r.ok)throw new Error('catalog '+r.status);return r.json()}),fetch('../data/quotas.json').then(r=>r.ok?r.json():{}).catch(()=>({})),fetch('../data/latency.json').then(r=>{if(!r.ok)throw new Error('latency '+r.status);return r.json()})]).then(([c,q,l])=>{CAT=c;QUO=q;LAT=l;LAT.t=Date.parse(l.measured_at)/1e3;$('lastRun').textContent=`last probe ${l.measured_at.slice(5,10)} ${l.measured_at.slice(11,16)} UTC`;
  MODELS=Object.entries(c.models).filter(([,m])=>m.status==='ACTIVE'&&m.converse&&m.output.includes('TEXT')&&m.input.includes('TEXT')).map(([id,m])=>({...m,id})).sort((a,b)=>a.provider.localeCompare(b.provider)||(b.released||'').localeCompare(a.released||''));MODELS.forEach(m=>BYID[m.id]=m);
- MODELS=MODELS.filter(m=>R.some((_,ri)=>pick(m.id,ri,'auto')));
- S.mid=BYID['anthropic.claude-opus-5-5']?'anthropic.claude-opus-5-5':MODELS[0].id;S.cmp=['anthropic.claude-sonnet-5-5','openai.gpt-6.2-astra'].filter(x=>BYID[x]);
+ MODELS=MODELS.filter(m=>LAT.models[m.id]&&R.some((_,ri)=>pick(m.id,ri,'auto')));
+ S.mid=BYID['anthropic.claude-opus-5-5']?'anthropic.claude-opus-5-5':MODELS[0].id;S.cmp=['anthropic.claude-sonnet-5-5','openai.gpt-6.2-sol'].filter(x=>LAT.models[x]);
  document.documentElement.dataset.theme=S.theme;$('thm').textContent=S.theme==='dark'?'☀':'☾';chipsRender();update();requestAnimationFrame(()=>{segs.forEach(f=>f());tabSync()});document.fonts&&document.fonts.ready.then(()=>{segs.forEach(f=>f());tabSync()})})
  .catch(e=>{$('main').innerHTML=`<div class="empty">Failed to load data (${e.message})</div>`;console.error(e)});
 let rt;addEventListener('resize',()=>{clearTimeout(rt);rt=setTimeout(()=>{segs.forEach(f=>f());tabSync();Object.values(CH).forEach(c=>c.resize())},120)});
