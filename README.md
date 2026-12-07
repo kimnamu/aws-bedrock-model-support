@@ -2,20 +2,6 @@
 
 Track AWS Bedrock model availability across regions.
 
-## Dashboard: Bedrock Model Explorer
-
-### [Open the explorer →](https://kimnamu.github.io/aws-bedrock-model-support/)
-
-[![Bedrock Model Explorer](.github/explorer.png)](https://kimnamu.github.io/aws-bedrock-model-support/)
-
-The table below is the raw hourly `ListFoundationModels` listing, so a checkmark can still mean the model needs an inference profile. The explorer shows what you actually need to call a model:
-
-- the model ID or inference profile that works from each of 17 regions
-- which Converse parameters each active text model accepts (system, temperature, top_p, stop_sequences, tool choice, cache point, prefill), probed daily in us-east-1
-- region additions and removals since 2026-01-26, and models that are retiring
-
-A model and region can go in the URL, for example [Claude Opus 5.5 called from eu-central-1](https://kimnamu.github.io/aws-bedrock-model-support/#model=anthropic.claude-opus-5-5&region=eu-central-1). The same data is available as JSON ([catalog.json](https://kimnamu.github.io/aws-bedrock-model-support/data/catalog.json), [probes.json](https://kimnamu.github.io/aws-bedrock-model-support/data/probes.json), [history.json](https://kimnamu.github.io/aws-bedrock-model-support/data/history.json)); see [.github/README.md](.github/README.md) for details.
-
 ## Model Availability
 
 <!-- BEDROCK_AVAILABILITY_START -->
@@ -28,7 +14,7 @@ A model and region can go in the URL, for example [Claude Opus 5.5 called from e
 
 | UTC | PST (US West) | KST (Korea) |
 |:---:|:---:|:---:|
-| 2026-12-07 20:10 | 2026-12-07 12:10 | 2026-12-08 05:10 |
+| 2026-12-07 21:10 | 2026-12-07 13:10 | 2026-12-08 06:10 |
 
 ## Table of Contents
 
