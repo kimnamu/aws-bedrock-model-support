@@ -1,0 +1,158 @@
+"""Offline checks for src/catalog.py, src/lifecycle.py and src/regions_md.py. Run: python3 -m unittest discover -s tests -q"""
+import os, sys, unittest, urllib.error
+
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "src"))
+import catalog, lifecycle, regions_md  # noqa: E402
+
+ARN = "arn:aws:bedrock:{}::foundation-model/{}"
+
+
+def fm(mid, provider="Amazon", types=("ON_DEMAND",)):
+    return {"modelId": mid, "modelName": mid.split(".")[1], "providerName": provider, "inferenceTypesSupported": list(types),
+            "modelLifecycle": {"status": "ACTIVE"}}
+
+
+def ip(pid, name, mid, dests):
+    return {"inferenceProfileId": pid, "inferenceProfileName": name,
+            "models": [{"modelArn": ARN.format(d, mid)} for d in dests]}
+
+
+class Catalog(unittest.TestCase):
+    def setUp(self):
+        self.regions = catalog.REGIONS
+        catalog.REGIONS = ["us-east-1", "us-west-2", "eu-west-1"]
+
+    def tearDown(self):
+        catalog.REGIONS = self.regions
+
+    def run_build(self, answers, old=None, life=None):
+        def fetch(r):
+            a = answers[r]
+            if isinstance(a, Exception):
+                raise a
+            return a
+        return catalog.build(fetch, old, life)
+
+    def test_per_source_destinations(self):
+        d = self.run_build({
+            "us-east-1": ([fm("amazon.nova-lite-v1:0")], [ip("us.amazon.nova-lite-v1:0", "US Nova Lite", "amazon.nova-lite-v1:0", ["us-east-1", "us-east-2"])]),
+            "us-west-2": ([fm("amazon.nova-lite-v1:0")], [ip("us.amazon.nova-lite-v1:0", "US Nova Lite", "amazon.nova-lite-v1:0", ["us-east-1", "us-east-2", "us-west-2"])]),
+            "eu-west-1": urllib.error.HTTPError("u", 403, "x", {}, None),
+        })
+        p = d["profiles"]["us.amazon.nova-lite-v1:0"]
+        self.assertEqual(p["to_by_from"], {"us-east-1": ["us-east-1", "us-east-2"], "us-west-2": ["us-east-1", "us-east-2", "us-west-2"]})
+        self.assertEqual(p["to"], ["us-east-1", "us-east-2", "us-west-2"])
+        self.assertEqual(d["skipped_regions"], {"eu-west-1": 403})
+
+    def test_global_profile_has_no_per_source_list(self):
+        g = {"inferenceProfileId": "global.amazon.nova-lite-v1:0", "inferenceProfileName": "Global Nova Lite",
+             "models": [{"modelArn": "arn:aws:bedrock:::foundation-model/amazon.nova-lite-v1:0"}, {"modelArn": ARN.format("us-east-1", "amazon.nova-lite-v1:0")}]}
+        d = self.run_build({r: ([fm("amazon.nova-lite-v1:0")], [g]) for r in catalog.REGIONS})
+        self.assertNotIn("to_by_from", d["profiles"]["global.amazon.nova-lite-v1:0"])
+
+    def test_profile_only_model_gets_stub(self):
+        prof = [ip("us.amazon.ergo-1.0", "US Amazon Ergo 1.0", "amazon.ergo-1.0", ["us-east-1", "us-west-2"]),
+                ip("us.meta.llama3-2-1b-instruct-v1:0", "US Meta Llama 3.2 1B Instruct", "meta.llama3-2-1b-instruct-v1:0", ["us-east-1"])]
+        life = {"models": {"meta.llama3-2-1b-instruct-v1:0": [{"regions": ["us-east-1"], "legacy": "2026-01-01", "eol": "2026-07-01", "extended": None}]}}
+        d = self.run_build({r: ([fm("amazon.nova-lite-v1:0"), fm("meta.llama3-1-8b-instruct-v1:0", "Meta")], prof) for r in catalog.REGIONS}, life=life)
+        s = d["models"]["amazon.ergo-1.0"]
+        self.assertTrue(s["profile_only"])
+        self.assertEqual((s["name"], s["provider"], s["regions"], s["profiles"]), ("Ergo 1.0", "Amazon", {}, ["us.amazon.ergo-1.0"]))
+        self.assertEqual(s["input"], [])
+        old = d["models"]["meta.llama3-2-1b-instruct-v1:0"]
+        self.assertEqual((old["status"], old["eol"], old["provider"]), ("LEGACY", "2026-07-01", "Meta"))
+
+    def test_timeout_retries_once_then_carries_forward(self):
+        calls = []
+        good = ([fm("amazon.nova-lite-v1:0")], [ip("us.amazon.nova-lite-v1:0", "US Nova Lite", "amazon.nova-lite-v1:0", ["us-east-1", "us-west-2"])])
+        first = self.run_build({r: good for r in catalog.REGIONS})
+
+        def fetch(r):
+            calls.append(r)
+            if r == "us-west-2":
+                raise TimeoutError("timed out")
+            return good
+        d = catalog.build(fetch, first, None)
+        self.assertIn("us-west-2", d["regions"])
+        self.assertEqual(d["stale"], {"us-west-2": first["generated_at"]})
+        self.assertIn("us-west-2", d["models"]["amazon.nova-lite-v1:0"]["regions"])
+        self.assertEqual(d["profiles"]["us.amazon.nova-lite-v1:0"]["to_by_from"]["us-west-2"], ["us-east-1", "us-west-2"])
+        again = catalog.build(fetch, d, None)  # stays stale since the first miss, not since the stale run
+        self.assertEqual(again["stale"], {"us-west-2": first["generated_at"]})
+
+    def test_fetch_retries_transient_once_not_403(self):
+        calls, real = [], catalog.get
+
+        def get(r, path):
+            calls.append(path)
+            if len(calls) == 1:
+                raise TimeoutError("timed out")
+            if r == "eu-west-1":
+                raise urllib.error.HTTPError("u", 403, "x", {}, None)
+            return {"modelSummaries": []} if path == "foundation-models" else {"inferenceProfileSummaries": []}
+        catalog.get = get
+        try:
+            self.assertEqual(catalog.fetch("us-east-1"), ([], []))
+            self.assertEqual(calls[0], calls[1])
+            calls.clear(); calls.append("x")
+            with self.assertRaises(urllib.error.HTTPError):
+                catalog.fetch("eu-west-1")
+            self.assertEqual(len(calls), 2)  # the 403 is not retried
+        finally:
+            catalog.get = real
+
+    def test_timeout_without_old_data_is_skipped(self):
+        d = self.run_build({"us-east-1": ([], []), "us-west-2": TimeoutError("timed out"), "eu-west-1": ([], [])})
+        self.assertEqual(d["skipped_regions"], {"us-west-2": "timed out"})
+        self.assertEqual(d["stale"], {})
+
+
+DOC = """
+**Models with a scheduled EOL date**
+- **Anthropic**
+  - **Model name:** Claude 3 Haiku
+  - **Model ID:** anthropic.claude-3-haiku-20240307-v1:0
+  - **Regions:** ap-northeast-2, ap-south-1 / **Legacy date:** October 10, 2026 / **EOL date:** November 13, 2026 / **Public extended access start date:** October 10, 2026
+  - **Regions:** ca-central-1 / **Legacy date:** October 15, 2026 / **EOL date:** November 27, 2026 / **Public extended access start date:** October 15, 2026
+- **AI21 Labs**
+  - **Model name:** Jamba 1.5 Mini
+  - **Model ID:** ai21.jamba-1-5-mini-v1:0
+  - **Regions:** us-east-1
+  - **Legacy date:** May 26, 2026
+  - **EOL date:** November 26, 2026
+  - **Public extended access start date:** August 26, 2026
+
+**Customized Models and Lifecycle Behavior**
+"""
+
+
+class Lifecycle(unittest.TestCase):
+    def test_parse_both_layouts(self):
+        m = lifecycle.parse(DOC)
+        self.assertEqual(m["anthropic.claude-3-haiku-20240307-v1:0"], [
+            {"regions": ["ap-northeast-2", "ap-south-1"], "legacy": "2026-10-10", "eol": "2026-11-13", "extended": "2026-10-10"},
+            {"regions": ["ca-central-1"], "legacy": "2026-10-15", "eol": "2026-11-27", "extended": "2026-10-15"}])
+        self.assertEqual(m["ai21.jamba-1-5-mini-v1:0"], [{"regions": ["us-east-1"], "legacy": "2026-05-26", "eol": "2026-11-26", "extended": "2026-08-26"}])
+
+
+class RegionsMd(unittest.TestCase):
+    def test_table_has_active_rows_only(self):
+        cat = {"generated_at": "2026-12-08T00:00:00Z", "regions": ["us-east-1", "ap-northeast-2"], "profiles": {
+            "apac.x.b": {"from": ["ap-northeast-2"], "scope": "apac", "to": [], "models": ["x.b"]}},
+            "models": {
+                "x.a": {"name": "A", "provider": "X", "status": "ACTIVE", "released": "2026-01-01", "regions": {"us-east-1": ["ON_DEMAND"]}},
+                "x.b": {"name": "B", "provider": "X", "status": "ACTIVE", "released": "2026-02-01", "regions": {}, "profiles": ["apac.x.b"]},
+                "x.c": {"name": "C", "provider": "X", "status": "LEGACY", "released": "2025-01-01", "regions": {"us-east-1": ["ON_DEMAND"]}},
+                "x.d": {"name": "D", "provider": "X", "status": "ACTIVE", "released": "2025-01-01", "regions": {"us-east-1": ["PROVISIONED"]}}}}
+        md = regions_md.render(cat)
+        seoul = md.split("## ap-northeast-2")[1]
+        self.assertIn("| B | X | `apac.x.b` | APAC profile |", seoul)
+        self.assertNotIn("| A |", seoul)
+        us = md.split("## us-east-1")[1].split("## ")[0]
+        self.assertIn("| A | X | `x.a` | in-region |", us)
+        self.assertNotIn("| C |", md)
+        self.assertNotIn("| D |", md)
+
+
+if __name__ == "__main__":
+    unittest.main()
