@@ -51,7 +51,7 @@ const kindNote = x => x.kind === 'bare' ? 'Runs in this region only.'
 const docsFor = (m, r) => (L[m.id] || []).find(d => d.regions.includes(r));
 function docsNote(m, r) {
   const d = docsFor(m, r);
-  if (!d || m.status === 'LEGACY' && m.eol === d.eol) return '';
+  if (!d || m.status === 'LEGACY' && (m.eol || '').slice(0, 10) === d.eol) return '';  // API already says the same
   const left = daysTo(d.eol);
   return `AWS docs list this model as Legacy in ${esc(r)}${d.legacy ? ' since ' + d.legacy : ''}${d.eol ? `, end of life ${d.eol} (${left < 0 ? 'passed' : left + ' days'})` : ''}.${m.status !== 'LEGACY' ? ' The API still reports it as active.' : ''}`;
 }

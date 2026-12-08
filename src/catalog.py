@@ -84,6 +84,9 @@ def model_facts(m):
 
 
 TRANSIENT = (urllib.error.URLError, TimeoutError, OSError)
+STALE_HOURS = 6  # keep a silent region's last good data this long, then report it as skipped
+retryable = lambda code: code >= 500 or code == 429
+parse_t = lambda s: datetime.datetime.strptime(s, "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=datetime.timezone.utc)
 
 
 def fetch(r):
@@ -92,7 +95,7 @@ def fetch(r):
         try:
             return get(r, "foundation-models").get("modelSummaries", []), profiles(r)
         except urllib.error.HTTPError as e:
-            if e.code < 500 or attempt == 2:
+            if not retryable(e.code) or attempt == 2:
                 raise
         except TRANSIENT:
             if attempt == 2:
@@ -108,19 +111,20 @@ def stub(mid, e, providers, life):
          "regions": {}, "profile_only": True}
     docs = (life or {}).get("models", {}).get(mid)
     if docs:  # AWS lists it as Legacy/EOL: say so instead of presenting it as a current model
-        s.update(status="LEGACY", legacy=min(d["legacy"] for d in docs if d["legacy"]),
-                 eol=max(d["eol"] for d in docs if d["eol"]), extended=min((d["extended"] for d in docs if d["extended"]), default=None))
+        s.update(status="LEGACY", legacy=min((d["legacy"] for d in docs if d["legacy"]), default=None),
+                 eol=max((d["eol"] for d in docs if d["eol"]), default=None), extended=min((d["extended"] for d in docs if d["extended"]), default=None))
     return s
 
 
-def build(fetch=fetch, old=None, life=None):
-    models, prof, ok, skipped, stale = {}, {}, [], {}, {}
-    old = old or {}
+def build(fetch=fetch, old=None, life=None, now=None):
+    models, prof, ok, skipped, stale, late = {}, {}, [], {}, {}, []
+    old, now = old or {}, now or datetime.datetime.now(datetime.timezone.utc)
+    stamp = now.strftime("%Y-%m-%dT%H:%M:%SZ")
     for r in REGIONS:
         try:
             fms, ips = fetch(r)
         except urllib.error.HTTPError as e:
-            if e.code < 500:
+            if not retryable(e.code):
                 skipped[r] = e.code
                 continue
             err = e.code
@@ -140,12 +144,16 @@ def build(fetch=fetch, old=None, life=None):
                         dests.add(arn_region(x["modelArn"]))
                     e["models"].add(x["modelArn"].rsplit("/", 1)[-1])
             continue
-        if r not in old.get("regions", []):  # never answered before: nothing to keep
+        since = (old.get("stale") or {}).get(r) or stamp  # first run this region failed to answer
+        if r not in old.get("regions", []) or now - parse_t(since) > datetime.timedelta(hours=STALE_HOURS):
             skipped[r] = err
             continue
-        # transient failure on a region we covered last time: keep its last good data rather than drop it for an hour
+        late.append(r)
+        stale[r] = since
+    # transient failure on a region we covered last time: keep its last good data rather than drop it for an hour.
+    # Done after the fresh regions so fresh model facts win.
+    for r in late:
         ok.append(r)
-        stale[r] = (old.get("stale") or {}).get(r) or old["generated_at"]
         for mid, om in old["models"].items():
             if r in om["regions"]:
                 entry = models.setdefault(mid, {**{k: v for k, v in om.items() if k not in ("regions", "profiles")}, "regions": {}})
@@ -155,11 +163,13 @@ def build(fetch=fetch, old=None, life=None):
                 e = prof.setdefault(pid, {"name": op["name"], "from": [], "to": set(), "models": set(), "by": {}})
                 e["from"].append(r)
                 e["models"].update(op["models"])
-                e["by"][r] = set((op.get("to_by_from") or {}).get(r, [] if op["scope"] == "global" else op["to"]))
+                e["by"][r] = set((op.get("to_by_from") or {}).get(r) or op["to"])
+    ok.sort(key=REGIONS.index)
     providers = {mid.split(".")[0]: m["provider"] for mid, m in models.items() if not m.get("profile_only")}
     for pid, e in prof.items():
         by = e.pop("by")
         e["scope"] = pid.split(".", 1)[0]
+        e["from"].sort(key=REGIONS.index)
         e["to"], e["models"] = sorted(set().union(*by.values())), sorted(e["models"])
         if e["scope"] != "global":  # what a caller in each source region actually routes to; differs by source for ~40% of geo profiles
             e["to_by_from"] = {r: sorted(d) for r, d in by.items()}
@@ -168,7 +178,7 @@ def build(fetch=fetch, old=None, life=None):
                 models[mid] = stub(mid, e, providers, life)
             models[mid].setdefault("profiles", []).append(pid)
     return {
-        "generated_at": datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+        "generated_at": stamp,
         "regions": ok, "skipped_regions": skipped, "stale": stale, "models": models, "profiles": prof,
     }
 

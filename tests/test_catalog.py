@@ -74,11 +74,36 @@ class Catalog(unittest.TestCase):
             return good
         d = catalog.build(fetch, first, None)
         self.assertIn("us-west-2", d["regions"])
-        self.assertEqual(d["stale"], {"us-west-2": first["generated_at"]})
+        self.assertEqual(d["stale"], {"us-west-2": d["generated_at"]})
         self.assertIn("us-west-2", d["models"]["amazon.nova-lite-v1:0"]["regions"])
         self.assertEqual(d["profiles"]["us.amazon.nova-lite-v1:0"]["to_by_from"]["us-west-2"], ["us-east-1", "us-west-2"])
-        again = catalog.build(fetch, d, None)  # stays stale since the first miss, not since the stale run
-        self.assertEqual(again["stale"], {"us-west-2": first["generated_at"]})
+        d["stale"]["us-west-2"] = "2026-12-08T00:00:00Z"
+        again = catalog.build(fetch, d, None, now=catalog.parse_t("2026-12-08T05:00:00Z"))  # stays stale since the first miss
+        self.assertEqual(again["stale"], {"us-west-2": "2026-12-08T00:00:00Z"})
+        late = catalog.build(fetch, d, None, now=catalog.parse_t("2026-12-08T07:00:00Z"))  # past the limit: stop pretending
+        self.assertEqual(late["stale"], {})
+        self.assertEqual(late["skipped_regions"], {"us-west-2": "timed out"})
+        self.assertNotIn("us-west-2", late["models"]["amazon.nova-lite-v1:0"]["regions"])
+
+    def test_fresh_facts_win_over_stale(self):
+        ok = lambda st: ([{**fm("amazon.nova-lite-v1:0"), "modelLifecycle": {"status": st}}], [])
+        first = self.run_build({r: ok("ACTIVE") for r in catalog.REGIONS})
+        d = self.run_build({"us-east-1": TimeoutError("timed out"), "us-west-2": ok("LEGACY"), "eu-west-1": ok("LEGACY")}, old=first)
+        self.assertEqual(d["models"]["amazon.nova-lite-v1:0"]["status"], "LEGACY")
+        self.assertEqual(d["regions"], catalog.REGIONS)
+
+    def test_global_profile_keeps_stale_destination(self):
+        g = {"inferenceProfileId": "global.x.m", "inferenceProfileName": "Global M",
+             "models": [{"modelArn": "arn:aws:bedrock:::foundation-model/x.m"}]}
+        first = self.run_build({r: ([fm("x.m")], [{**g, "models": g["models"] + [{"modelArn": ARN.format(r, "x.m")}]}]) for r in catalog.REGIONS})
+        d = self.run_build({"us-east-1": TimeoutError("t"), "us-west-2": ([fm("x.m")], [{**g, "models": g["models"] + [{"modelArn": ARN.format("us-west-2", "x.m")}]}]),
+                            "eu-west-1": ([], [])}, old=first)
+        self.assertIn("us-east-1", d["profiles"]["global.x.m"]["to"])
+
+    def test_stub_with_undated_docs_entry(self):
+        life = {"models": {"x.gone": [{"regions": ["us-east-1"], "legacy": None, "eol": None, "extended": None}]}}
+        d = self.run_build({r: ([fm("amazon.a")], [ip("us.x.gone", "US Gone", "x.gone", ["us-east-1"])]) for r in catalog.REGIONS}, life=life)
+        self.assertEqual((d["models"]["x.gone"]["status"], d["models"]["x.gone"]["eol"]), ("LEGACY", None))
 
     def test_fetch_retries_transient_once_not_403(self):
         calls, real = [], catalog.get
@@ -89,6 +114,8 @@ class Catalog(unittest.TestCase):
                 raise TimeoutError("timed out")
             if r == "eu-west-1":
                 raise urllib.error.HTTPError("u", 403, "x", {}, None)
+            if r == "us-west-2" and len(calls) == 3:
+                raise urllib.error.HTTPError("u", 429, "slow down", {}, None)
             return {"modelSummaries": []} if path == "foundation-models" else {"inferenceProfileSummaries": []}
         catalog.get = get
         try:
@@ -98,6 +125,8 @@ class Catalog(unittest.TestCase):
             with self.assertRaises(urllib.error.HTTPError):
                 catalog.fetch("eu-west-1")
             self.assertEqual(len(calls), 2)  # the 403 is not retried
+            calls.clear(); calls.append("x"); calls.append("y")
+            self.assertEqual(catalog.fetch("us-west-2"), ([], []))  # the 429 is
         finally:
             catalog.get = real
 
@@ -122,6 +151,14 @@ DOC = """
   - **EOL date:** November 26, 2026
   - **Public extended access start date:** August 26, 2026
 
+- **DeepSeek**
+  - **Model name:** DeepSeek V3
+  - **Model ID:** deepseek.v3-v1:0 (bedrock-runtime), deepseek.v3.1 (bedrock-mantle)
+  - **Regions:** us-west-2
+  - **Legacy date:** September 1, 2026
+  - **EOL date:** March 1, 2027
+  - **Public extended access start date:** December 1, 2026
+
 **Customized Models and Lifecycle Behavior**
 """
 
@@ -132,6 +169,8 @@ class Lifecycle(unittest.TestCase):
         self.assertEqual(m["anthropic.claude-3-haiku-20240307-v1:0"], [
             {"regions": ["ap-northeast-2", "ap-south-1"], "legacy": "2026-10-10", "eol": "2026-11-13", "extended": "2026-10-10"},
             {"regions": ["ca-central-1"], "legacy": "2026-10-15", "eol": "2026-11-27", "extended": "2026-10-15"}])
+        self.assertEqual(m["deepseek.v3-v1:0"], m["deepseek.v3.1"])
+        self.assertEqual(m["deepseek.v3-v1:0"][0]["eol"], "2027-03-01")
         self.assertEqual(m["ai21.jamba-1-5-mini-v1:0"], [{"regions": ["us-east-1"], "legacy": "2026-05-26", "eol": "2026-11-26", "extended": "2026-08-26"}])
 
 

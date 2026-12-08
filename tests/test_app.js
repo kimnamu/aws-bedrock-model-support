@@ -22,4 +22,5 @@ assert.deepStrictEqual(ids[0].to, ['ap-northeast-1', 'ap-northeast-2']);
 assert.match(T.kindNote(ids[0]), /stays inside ap-northeast-1, ap-northeast-2\./);
 assert.match(T.docsNote(ms['x.mid'], 'ap-northeast-2'), /Legacy in ap-northeast-2 since 2026-10-27.*API still reports it as active/);
 assert.strictEqual(T.docsNote(ms['x.mid'], 'us-east-1'), '');
+assert.strictEqual(T.docsNote({...ms['x.mid'], status: 'LEGACY', eol: '2027-04-27T08:00:00Z'}, 'ap-northeast-2'), '');
 console.log('app.js: ok');

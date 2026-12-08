@@ -15,7 +15,7 @@ git pull -q --rebase --autostash   # a human editing the clone must not break th
 # AWS docs lifecycle table, once a day; the docs site being down must not stop the catalog
 [ "${1:-}" = probe ] && { python3 src/lifecycle.py || echo "lifecycle skipped" >&2; }
 python3 src/catalog.py
-python3 src/regions_md.py
+python3 src/regions_md.py || echo "regions_md skipped" >&2
 python3 src/history.py
 [ "${1:-}" = probe ] && python3 src/probe.py
 # default quotas need IAM credentials (Service Quotas ignores the Bedrock API key); a failure must not stop the catalog push

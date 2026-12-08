@@ -32,11 +32,12 @@ def parse(md):
             if not m:
                 continue
             key, val = m.group(1).strip(), m.group(2).strip()
-            if key == "Model ID":
-                mid, cur = val.strip("`"), None
+            if key == "Model ID":  # sometimes two IDs: "deepseek.v3-v1:0 (bedrock-runtime), deepseek.v3.1 (bedrock-mantle)"
+                mid, cur = [re.sub(r"\s*\(.*?\)", "", x).strip(" `") for x in val.split(",")], None
             elif key == "Regions" and mid:
                 cur = {"regions": [r.strip() for r in val.split(",") if r.strip()], "legacy": None, "eol": None, "extended": None}
-                out.setdefault(mid, []).append(cur)
+                for x in mid:
+                    out.setdefault(x, []).append(cur)
             elif key in FIELD and cur is not None:
                 cur[FIELD[key]] = iso(val)
     return out
