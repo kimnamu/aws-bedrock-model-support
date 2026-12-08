@@ -7,7 +7,7 @@ const LIVE = 'https://raw.githubusercontent.com/kimnamu/aws-bedrock-model-suppor
 const $ = s => document.querySelector(s);
 const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;'}[c]));
 const DAY = 864e5, NOW = Date.now();
-let C, H, P = null, N = {}, S = {region: 'us-east-1', tab: 'models', chips: new Set()};
+let C, H, P = null, N = {}, L = {}, S = {region: 'us-east-1', tab: 'models', chips: new Set()};
 
 const CHIPS = [
   ['mine', 'In my region', m => avail(m, S.region) !== 'no'],
@@ -32,7 +32,7 @@ function callIds(m, r) {
   if ((m.regions[r] || []).includes('ON_DEMAND')) out.push({id: m.id, kind: 'bare', to: [r]});
   for (const pid of m.profiles || []) {
     const p = C.profiles[pid];
-    if (p && p.from.includes(r)) out.push({id: pid, kind: p.scope === 'global' ? 'global' : 'geo', scope: p.scope, to: p.to});
+    if (p && p.from.includes(r)) out.push({id: pid, kind: p.scope === 'global' ? 'global' : 'geo', scope: p.scope, to: (p.to_by_from || {})[r] || p.to});
   }
   const rank = {bare: 0, geo: 1, global: 2};
   return out.sort((a, b) => rank[a.kind] - rank[b.kind]);
@@ -44,12 +44,24 @@ function avail(m, r) {
 const callableFrom = m => C.regions.filter(r => callIds(m, r).length);
 const pill = a => a === 'od' ? '<span class="pill od">On-demand</span>' : a === 'ip' ? '<span class="pill ip">Profile only</span>' : '<span class="pill">Not offered</span>';
 const kindNote = x => x.kind === 'bare' ? 'Runs in this region only.'
-  : x.kind === 'global' ? `Global profile: routes across ${x.to.length} regions worldwide. Most capacity, data may leave your geography.`
+  : x.kind === 'global' ? 'Global profile: can route to any commercial AWS Region. Most capacity, data may leave your geography.'
   : `${x.scope.toUpperCase()} profile: stays inside ${x.to.join(', ')}.`;
+
+/* AWS docs lifecycle table (data/lifecycle.json): often marks a model Legacy in a region before the API does */
+const docsFor = (m, r) => (L[m.id] || []).find(d => d.regions.includes(r));
+function docsNote(m, r) {
+  const d = docsFor(m, r);
+  if (!d || m.status === 'LEGACY' && m.eol === d.eol) return '';
+  const left = daysTo(d.eol);
+  return `AWS docs list this model as Legacy in ${esc(r)}${d.legacy ? ' since ' + d.legacy : ''}${d.eol ? `, end of life ${d.eol} (${left < 0 ? 'passed' : left + ' days'})` : ''}.${m.status !== 'LEGACY' ? ' The API still reports it as active.' : ''}`;
+}
 
 /* ---------- facts derived from the API (no guessing) ---------- */
 function gotchas(m) {
   const g = [];
+  if (m.profile_only) g.push(['info', 'Only inference profiles list this model; ListFoundationModels does not, so its capabilities are not published here.']);
+  const dn = docsNote(m, S.region);
+  if (dn) g.push(['warn', dn]);
   if (!C.regions.some(r => (m.regions[r] || []).includes('ON_DEMAND')))
     g.push(['warn', `The bare ID <code>${esc(m.id)}</code> has no on-demand throughput in any tracked region. Call an inference profile ID instead.`]);
   if (m.no_sampling) g.push(['warn', 'Bedrock marks sampling parameters as hidden for this model (temperature / top_p). Leave them unset unless the measured notes say otherwise.']);
@@ -91,9 +103,15 @@ function quick() {
   const q = $('#q-model').value.trim().toLowerCase(), box = $('#q-answer');
   if (!q) { box.innerHTML = ''; return; }
   const m = Object.values(C.models).find(x => x.name?.toLowerCase() === q || x.id.toLowerCase() === q)
-    || Object.values(C.models).filter(x => x.status !== 'LEGACY').find(x => (x.name + ' ' + x.id).toLowerCase().includes(q));
+    || rankHits(Object.values(C.models).filter(x => (x.name + ' ' + x.id).toLowerCase().includes(q)), S.region)[0];
   if (!m) { box.innerHTML = '<p class="sub">No model matches that.</p>'; return; }
-  box.innerHTML = `<p><b>${esc(m.name)}</b> <span class="sub">${esc(m.provider)}</span> · <a href="#model=${encodeURIComponent(m.id)}">full details</a></p>` + idList(m, S.region, true);
+  box.innerHTML = `<p><b>${esc(m.name)}</b> <span class="sub">${esc(m.provider)}</span> · <a href="#model=${encodeURIComponent(m.id)}">full details</a></p>` + (docsNote(m, S.region) ? `<ul class="notes"><li>${docsNote(m, S.region)}</li></ul>` : '') + idList(m, S.region, true);
+}
+
+// active before legacy, callable here before not, then newest release
+function rankHits(ms, r) {
+  const score = m => (m.status === 'LEGACY' || docsFor(m, r) ? 2 : 0) + (callIds(m, r).length ? 0 : 1);
+  return ms.sort((a, b) => score(a) - score(b) || (b.released || '').localeCompare(a.released || ''));
 }
 
 function idList(m, r, withNotes) {
@@ -159,13 +177,13 @@ function paramsTab() {
   const rows = Object.entries(P.models).map(([id, r]) => [C.models[id], r]).filter(([m]) => m && (!prov || m.provider === prov))
     .sort(([a], [b]) => a.provider.localeCompare(b.provider) || (b.released || '').localeCompare(a.released || ''));
   const ans = rows.filter(([, r]) => !r.baseline);
-  $('#p-sub').textContent = `One Converse request per cell, maxTokens 16, ${P.region}, measured ${P.measured_at.replace('T', ' ')}. ${ans.length} of ${rows.length} models answered; the rest need model access or a Marketplace agreement on the probing account. Accepted means no error, not that the setting had an effect.`;
+  $('#p-sub').textContent = `One Converse request per cell, maxTokens 16, ${P.region}, measured ${P.measured_at.replace('T', ' ')}. ${ans.length} of ${rows.length} models answered; the rest need model access or a Marketplace agreement on the probing account. Not rejected means the API returned no error, not that the setting had an effect.`;
   let html = `<thead><tr><th>Model</th>${P.probes.map(p => `<th class="reg">${PLABEL[p] || p}</th>`).join('')}</tr></thead><tbody>`, last = '';
   for (const [m, r] of rows) {
     if (m.provider !== last) { html += `<tr class="prov"><td colspan="${P.probes.length + 1}">${esc(m.provider)}</td></tr>`; last = m.provider; }
     html += `<tr><td class="name" data-model="${esc(m.id)}" title="called as ${esc(r.via)}">${esc(m.name)}</td>` + (r.baseline
       ? `<td class="na" colspan="${P.probes.length}" title="${esc(r.baseline)}">not measured: ${esc(r.baseline.slice(0, 70))}</td>`
-      : P.probes.map(p => { const [ok, err] = r.results[p] || [null, '']; return `<td><span class="cell ${ok ? 'od' : 'bad'}" title="${esc(m.name)} · ${esc(PLABEL[p] || p)}: ${ok ? 'accepted' : esc(err)}">${ok ? '✓' : '✕'}</span></td>`; }).join('')) + '</tr>';
+      : P.probes.map(p => { const [ok, err] = r.results[p] || [null, '']; return `<td><span class="cell ${ok ? 'od' : 'bad'}" title="${esc(m.name)} · ${esc(PLABEL[p] || p)}: ${ok ? 'not rejected' : esc(err)}">${ok ? '✓' : '✕'}</span></td>`; }).join('')) + '</tr>';
   }
   $('#params').innerHTML = html + '</tbody>';
 }
@@ -175,7 +193,7 @@ function probeBlock(m) {
   if (!r || r.baseline) return '';
   const bad = P.probes.filter(p => !r.results[p][0]);
   return `<h3>Measured ${P.measured_at.slice(0, 10)} · ${esc(r.via)} in ${P.region}</h3><ul class="notes">` +
-    P.probes.map(p => { const [ok, err] = r.results[p]; return `<li class="${ok ? 'info' : ''}"><b>${ok ? 'Accepted' : 'Rejected'}:</b> ${PLABEL[p]}${ok ? '' : ` — <span class="sub">${esc(err)}</span>`}</li>`; }).join('') + '</ul>';
+    P.probes.map(p => { const [ok, err] = r.results[p]; return `<li class="${ok ? 'info' : ''}"><b>${ok ? 'Not rejected' : 'Rejected'}:</b> ${PLABEL[p]}${ok ? '' : ` — <span class="sub">${esc(err)}</span>`}</li>`; }).join('') + '</ul>';
 }
 
 function mapTab() {
@@ -226,13 +244,15 @@ function feedTab() {
 }
 
 function lifeTab() {
-  const ms = Object.values(C.models).filter(m => m.status === 'LEGACY' || m.eol)
-    .sort((a, b) => (a.eol || '9').localeCompare(b.eol || '9'));
-  $('#life').innerHTML = `<thead><tr><th>Model</th><th>Provider</th><th class="num">Legacy since</th><th class="num">Extended access from</th><th class="num">End of life</th><th class="num">Days left</th></tr></thead><tbody>`
-    + ms.map(m => { const d = daysTo(m.eol);
+  const eol = m => m.eol || docsFor(m, S.region)?.eol;
+  const ms = Object.values(C.models).filter(m => m.status === 'LEGACY' || m.eol || docsFor(m, S.region))
+    .sort((a, b) => (eol(a) || '9').localeCompare(eol(b) || '9'));
+  $('#life').innerHTML = `<thead><tr><th>Model</th><th>Provider</th><th class="num">Legacy since</th><th class="num">Extended access from</th><th class="num">End of life</th><th class="num">Days left</th><th>AWS docs, ${esc(S.region)}</th></tr></thead><tbody>`
+    + ms.map(m => { const d = daysTo(eol(m)), dd = docsFor(m, S.region);
       return `<tr data-model="${esc(m.id)}"><td><b>${esc(m.name)}</b><span class="mono">${esc(m.id)}</span></td><td>${esc(m.provider)}</td>
       <td class="num">${fmtDate(m.legacy)}</td><td class="num">${fmtDate(m.extended)}</td><td class="num">${fmtDate(m.eol)}</td>
-      <td class="num"><span class="days ${d != null && d <= 30 ? 'soon' : ''}">${d == null ? '—' : d < 0 ? 'ended' : (d <= 30 ? '⚠ ' : '') + d}</span></td></tr>`; }).join('') + '</tbody>';
+      <td class="num"><span class="days ${d != null && d <= 30 ? 'soon' : ''}">${d == null ? '—' : d < 0 ? 'ended' : (d <= 30 ? '⚠ ' : '') + d}</span></td>
+      <td>${dd ? `Legacy ${dd.legacy || '?'}, EOL ${dd.eol || '?'}${m.status !== 'LEGACY' ? ' <span class="pill legacy">API says active</span>' : ''}` : '—'}</td></tr>`; }).join('') + '</tbody>';
 }
 
 function detail(id) {
@@ -254,7 +274,7 @@ function detail(id) {
     ${ids.length ? `<h3>Python (boto3)</h3><div class="snip"><button class="copy" data-copy-pre="1">Copy</button><pre id="d-snip">${esc(snippet(m, ids[0].id, S.region))}</pre></div>` : ''}
     ${probeBlock(m)}
     ${notesBlock(m, false)}
-    <h3>Capabilities (from the Bedrock API)</h3><div class="kv">${kv.map(([a, b]) => `<div><span>${a}</span><b>${esc(b)}</b></div>`).join('')}</div>
+    ${m.profile_only ? '' : `<h3>Capabilities (from the Bedrock API)</h3><div class="kv">${kv.map(([a, b]) => `<div><span>${a}</span><b>${esc(b)}</b></div>`).join('')}</div>`}
     <h3>Regions</h3><div class="reg-grid">${C.regions.map(r => { const a = avail(m, r);
       return `<div class="${r === S.region ? 'mine' : ''}"><span>${r}</span><span title="${first[r] ? 'first listed ' + fmtDate(first[r]) : ''}">${a === 'od' ? '● on-demand' : a === 'ip' ? '◐ profile' : '—'}</span></div>`; }).join('')}</div>
     ${m.status === 'LEGACY' ? `<h3>Lifecycle</h3><p>Legacy since ${fmtDate(m.legacy)} · extended access ${fmtDate(m.extended)} · end of life <b>${fmtDate(m.eol)}</b> (${daysTo(m.eol)} days)</p>` : ''}
@@ -284,9 +304,9 @@ function readHash() {
 
 async function main() {
   const get = u => fetch(u).then(r => r.ok ? r.json() : null).catch(() => null);
-  const [cat, hist, notes, probes, live] = await Promise.all([get('data/catalog.json'), get('data/history.json'), get('data/notes.json'), get('data/probes.json'), get(LIVE)]);
+  const [cat, hist, notes, probes, life, live] = await Promise.all([get('data/catalog.json'), get('data/history.json'), get('data/notes.json'), get('data/probes.json'), get('data/lifecycle.json'), get(LIVE)]);
   if (!cat) { document.querySelector('main').innerHTML = '<p>Could not load data/catalog.json.</p>'; return; }
-  C = cat; H = hist || {events: []}; N = notes || {}; P = probes;
+  C = cat; H = hist || {events: []}; N = notes || {}; P = probes; L = (life || {}).models || {};
   for (const [id, m] of Object.entries(C.models)) {
     m.id = id;
     const v = id.match(/:(\d+k|\d+m|mm)$/i);  // context-length / provisioned variants share the display name
@@ -299,7 +319,9 @@ async function main() {
       C.models[id] = {id, name: id + ' (details pending)', provider: prov, input: [], output: [], images: [], documents: [], videos: [], customization: [], reasoning_levels: [],
         status: 'ACTIVE', released: null, pending: true, regions: Object.fromEntries((v.regions || []).filter(r => C.regions.includes(r)).map(r => [r, ['INFERENCE_PROFILE']])), profiles: []};
     }
-  $('#freshness').textContent = `Catalog rebuilt ${C.generated_at.replace('T', ' ').replace('Z', ' UTC')} from ${C.regions.length} regions` +
+  const nSkip = Object.keys(C.skipped_regions || {}).length, stale = Object.keys(C.stale || {});
+  $('#freshness').textContent = `Catalog rebuilt ${C.generated_at.replace('T', ' ').replace('Z', ' UTC')} from ${C.regions.length} of ${C.regions.length + nSkip} tracked regions` +
+    (stale.length ? ` · ${stale.join(', ')} did not answer, showing the last good data` : '') +
     (live ? ` · region list checked ${live.generated_at}` : '') + (pending ? ` · ${pending} model(s) seen since the last rebuild, details pending` : '') +
     (Object.keys(C.skipped_regions || {}).length ? ` · not covered: ${Object.keys(C.skipped_regions).join(', ')}` : '');
 
