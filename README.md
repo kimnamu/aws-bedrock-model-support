@@ -14,7 +14,7 @@ Track AWS Bedrock model availability across regions.
 
 | UTC | PST (US West) | KST (Korea) |
 |:---:|:---:|:---:|
-| 2026-12-08 10:10 | 2026-12-08 02:10 | 2026-12-08 19:10 |
+| 2026-12-08 11:11 | 2026-12-08 03:11 | 2026-12-08 20:11 |
 
 ## Table of Contents
 
