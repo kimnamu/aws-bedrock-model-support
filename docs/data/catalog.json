@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T00:36:56Z",
+ "generated_at": "2026-12-09T23:37:07Z",
  "models": {
   "amazon.nova-2-5-sonic": {
    "batch": false,
@@ -12640,7 +12640,6 @@
   },
   "us.amazon.nova-premier-v1:0": {
    "from": [
-    "us-east-1",
     "us-east-2",
     "us-west-2"
    ],
@@ -12676,7 +12675,6 @@
   },
   "us.anthropic.claude-3-haiku-20240307-v1:0": {
    "from": [
-    "us-east-1",
     "us-east-2",
     "us-west-2"
    ],
@@ -12693,7 +12691,6 @@
   },
   "us.anthropic.claude-3-sonnet-20240229-v1:0": {
    "from": [
-    "us-east-1",
     "us-west-2"
    ],
    "models": [
@@ -13125,7 +13122,6 @@
   },
   "us.meta.llama3-2-11b-instruct-v1:0": {
    "from": [
-    "us-east-1",
     "us-east-2",
     "us-west-2"
    ],
@@ -13142,7 +13138,6 @@
   },
   "us.meta.llama3-2-1b-instruct-v1:0": {
    "from": [
-    "us-east-1",
     "us-east-2",
     "us-west-2"
    ],
@@ -13159,7 +13154,6 @@
   },
   "us.meta.llama3-2-3b-instruct-v1:0": {
    "from": [
-    "us-east-1",
     "us-east-2",
     "us-west-2"
    ],
@@ -13176,7 +13170,6 @@
   },
   "us.meta.llama3-2-90b-instruct-v1:0": {
    "from": [
-    "us-east-1",
     "us-east-2",
     "us-west-2"
    ],
