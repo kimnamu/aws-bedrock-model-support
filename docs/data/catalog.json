@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T08:36:58Z",
+ "generated_at": "2026-12-10T11:37:37Z",
  "models": {
   "amazon.nova-2-5-sonic": {
    "batch": false,
@@ -112,9 +112,6 @@
      "INFERENCE_PROFILE"
     ],
     "ca-central-1": [
-     "INFERENCE_PROFILE"
-    ],
-    "eu-central-1": [
      "INFERENCE_PROFILE"
     ],
     "eu-north-1": [
@@ -367,9 +364,6 @@
     "ca-central-1": [
      "INFERENCE_PROFILE"
     ],
-    "eu-central-1": [
-     "INFERENCE_PROFILE"
-    ],
     "eu-north-1": [
      "INFERENCE_PROFILE",
      "ON_DEMAND"
@@ -540,9 +534,6 @@
      "INFERENCE_PROFILE",
      "ON_DEMAND"
     ],
-    "eu-central-1": [
-     "INFERENCE_PROFILE"
-    ],
     "eu-north-1": [
      "INFERENCE_PROFILE"
     ],
@@ -712,9 +703,6 @@
     "ap-southeast-2": [
      "INFERENCE_PROFILE",
      "ON_DEMAND"
-    ],
-    "eu-central-1": [
-     "INFERENCE_PROFILE"
     ],
     "eu-north-1": [
      "INFERENCE_PROFILE"
@@ -921,9 +909,6 @@
     "ca-central-1": [
      "ON_DEMAND"
     ],
-    "eu-central-1": [
-     "ON_DEMAND"
-    ],
     "us-west-2": [
      "ON_DEMAND"
     ]
@@ -1015,9 +1000,6 @@
     "ca-central-1": [
      "ON_DEMAND"
     ],
-    "eu-central-1": [
-     "ON_DEMAND"
-    ],
     "eu-west-1": [
      "ON_DEMAND"
     ],
@@ -1084,9 +1066,6 @@
     "ca-central-1": [
      "PROVISIONED"
     ],
-    "eu-central-1": [
-     "PROVISIONED"
-    ],
     "eu-west-1": [
      "PROVISIONED"
     ],
@@ -1144,9 +1123,6 @@
     "ap-northeast-1": [
      "ON_DEMAND"
     ],
-    "eu-central-1": [
-     "ON_DEMAND"
-    ],
     "us-east-1": [
      "ON_DEMAND"
     ],
@@ -1190,7 +1166,6 @@
    "reasoning_levels": [],
    "regions": {
     "ap-northeast-1": [],
-    "eu-central-1": [],
     "us-east-1": [
      "PROVISIONED"
     ],
@@ -1249,9 +1224,6 @@
      "ON_DEMAND"
     ],
     "ca-central-1": [
-     "ON_DEMAND"
-    ],
-    "eu-central-1": [
      "ON_DEMAND"
     ],
     "eu-north-1": [
@@ -1385,9 +1357,6 @@
     "ca-central-1": [
      "INFERENCE_PROFILE"
     ],
-    "eu-central-1": [
-     "INFERENCE_PROFILE"
-    ],
     "eu-north-1": [
      "INFERENCE_PROFILE"
     ],
@@ -1488,9 +1457,6 @@
      "INFERENCE_PROFILE"
     ],
     "ca-central-1": [
-     "INFERENCE_PROFILE"
-    ],
-    "eu-central-1": [
      "INFERENCE_PROFILE"
     ],
     "eu-north-1": [
@@ -1595,9 +1561,6 @@
     "ca-central-1": [
      "INFERENCE_PROFILE"
     ],
-    "eu-central-1": [
-     "INFERENCE_PROFILE"
-    ],
     "eu-north-1": [
      "INFERENCE_PROFILE"
     ],
@@ -1696,9 +1659,6 @@
      "INFERENCE_PROFILE"
     ],
     "ca-central-1": [
-     "INFERENCE_PROFILE"
-    ],
-    "eu-central-1": [
      "INFERENCE_PROFILE"
     ],
     "eu-north-1": [
@@ -1805,9 +1765,6 @@
      "INFERENCE_PROFILE"
     ],
     "ca-central-1": [
-     "INFERENCE_PROFILE"
-    ],
-    "eu-central-1": [
      "INFERENCE_PROFILE"
     ],
     "eu-north-1": [
@@ -1963,9 +1920,6 @@
     "ca-central-1": [
      "INFERENCE_PROFILE"
     ],
-    "eu-central-1": [
-     "INFERENCE_PROFILE"
-    ],
     "eu-north-1": [
      "INFERENCE_PROFILE"
     ],
@@ -2062,9 +2016,6 @@
      "INFERENCE_PROFILE"
     ],
     "ca-central-1": [
-     "INFERENCE_PROFILE"
-    ],
-    "eu-central-1": [
      "INFERENCE_PROFILE"
     ],
     "eu-north-1": [
@@ -2167,9 +2118,6 @@
     "ca-central-1": [
      "INFERENCE_PROFILE"
     ],
-    "eu-central-1": [
-     "INFERENCE_PROFILE"
-    ],
     "eu-north-1": [
      "INFERENCE_PROFILE"
     ],
@@ -2267,9 +2215,6 @@
      "INFERENCE_PROFILE"
     ],
     "ca-central-1": [
-     "INFERENCE_PROFILE"
-    ],
-    "eu-central-1": [
      "INFERENCE_PROFILE"
     ],
     "eu-north-1": [
@@ -2370,9 +2315,6 @@
      "INFERENCE_PROFILE"
     ],
     "ca-central-1": [
-     "INFERENCE_PROFILE"
-    ],
-    "eu-central-1": [
      "INFERENCE_PROFILE"
     ],
     "eu-north-1": [
@@ -2480,9 +2422,6 @@
     "ca-central-1": [
      "INFERENCE_PROFILE"
     ],
-    "eu-central-1": [
-     "INFERENCE_PROFILE"
-    ],
     "eu-north-1": [
      "INFERENCE_PROFILE"
     ],
@@ -2583,9 +2522,6 @@
     "ca-central-1": [
      "INFERENCE_PROFILE"
     ],
-    "eu-central-1": [
-     "INFERENCE_PROFILE"
-    ],
     "eu-north-1": [
      "INFERENCE_PROFILE"
     ],
@@ -2683,9 +2619,6 @@
      "INFERENCE_PROFILE"
     ],
     "ca-central-1": [
-     "INFERENCE_PROFILE"
-    ],
-    "eu-central-1": [
      "INFERENCE_PROFILE"
     ],
     "eu-north-1": [
@@ -2788,9 +2721,6 @@
      "INFERENCE_PROFILE"
     ],
     "ca-central-1": [
-     "INFERENCE_PROFILE"
-    ],
-    "eu-central-1": [
      "INFERENCE_PROFILE"
     ],
     "eu-north-1": [
@@ -2900,9 +2830,6 @@
     "ca-central-1": [
      "INFERENCE_PROFILE"
     ],
-    "eu-central-1": [
-     "INFERENCE_PROFILE"
-    ],
     "eu-north-1": [
      "INFERENCE_PROFILE"
     ],
@@ -2979,9 +2906,6 @@
      "ON_DEMAND"
     ],
     "ca-central-1": [
-     "ON_DEMAND"
-    ],
-    "eu-central-1": [
      "ON_DEMAND"
     ],
     "eu-west-1": [
@@ -3102,9 +3026,6 @@
      "ON_DEMAND"
     ],
     "ca-central-1": [
-     "ON_DEMAND"
-    ],
-    "eu-central-1": [
      "ON_DEMAND"
     ],
     "eu-west-1": [
@@ -3240,9 +3161,6 @@
     "ca-central-1": [
      "INFERENCE_PROFILE"
     ],
-    "eu-central-1": [
-     "INFERENCE_PROFILE"
-    ],
     "eu-north-1": [
      "INFERENCE_PROFILE"
     ],
@@ -3312,9 +3230,6 @@
      "ON_DEMAND"
     ],
     "ca-central-1": [
-     "ON_DEMAND"
-    ],
-    "eu-central-1": [
      "ON_DEMAND"
     ],
     "us-east-1": [
@@ -4470,9 +4385,6 @@
     "ap-southeast-2": [
      "ON_DEMAND"
     ],
-    "eu-central-1": [
-     "ON_DEMAND"
-    ],
     "eu-north-1": [
      "ON_DEMAND"
     ],
@@ -4539,9 +4451,6 @@
     "ap-southeast-2": [
      "ON_DEMAND"
     ],
-    "eu-central-1": [
-     "ON_DEMAND"
-    ],
     "eu-north-1": [
      "ON_DEMAND"
     ],
@@ -4606,9 +4515,6 @@
      "ON_DEMAND"
     ],
     "ap-southeast-2": [
-     "ON_DEMAND"
-    ],
-    "eu-central-1": [
      "ON_DEMAND"
     ],
     "eu-north-1": [
@@ -5279,9 +5185,6 @@
    "reasoning_field": null,
    "reasoning_levels": [],
    "regions": {
-    "eu-central-1": [
-     "INFERENCE_PROFILE"
-    ],
     "eu-north-1": [
      "INFERENCE_PROFILE"
     ],
@@ -5629,9 +5532,6 @@
     "ca-central-1": [
      "INFERENCE_PROFILE"
     ],
-    "eu-central-1": [
-     "INFERENCE_PROFILE"
-    ],
     "eu-north-1": [
      "INFERENCE_PROFILE"
     ],
@@ -5730,9 +5630,6 @@
      "INFERENCE_PROFILE"
     ],
     "ca-central-1": [
-     "INFERENCE_PROFILE"
-    ],
-    "eu-central-1": [
      "INFERENCE_PROFILE"
     ],
     "eu-north-1": [
@@ -6002,9 +5899,6 @@
     "ap-southeast-2": [
      "ON_DEMAND"
     ],
-    "eu-central-1": [
-     "ON_DEMAND"
-    ],
     "eu-north-1": [
      "ON_DEMAND"
     ],
@@ -6097,9 +5991,6 @@
      "INFERENCE_PROFILE"
     ],
     "ca-central-1": [
-     "INFERENCE_PROFILE"
-    ],
-    "eu-central-1": [
      "INFERENCE_PROFILE"
     ],
     "eu-north-1": [
@@ -6200,9 +6091,6 @@
      "INFERENCE_PROFILE"
     ],
     "ca-central-1": [
-     "INFERENCE_PROFILE"
-    ],
-    "eu-central-1": [
      "INFERENCE_PROFILE"
     ],
     "eu-north-1": [
@@ -6307,9 +6195,6 @@
     "ca-central-1": [
      "INFERENCE_PROFILE"
     ],
-    "eu-central-1": [
-     "INFERENCE_PROFILE"
-    ],
     "eu-north-1": [
      "INFERENCE_PROFILE"
     ],
@@ -6409,9 +6294,6 @@
      "INFERENCE_PROFILE"
     ],
     "ca-central-1": [
-     "INFERENCE_PROFILE"
-    ],
-    "eu-central-1": [
      "INFERENCE_PROFILE"
     ],
     "eu-north-1": [
@@ -6516,9 +6398,6 @@
     "ca-central-1": [
      "INFERENCE_PROFILE"
     ],
-    "eu-central-1": [
-     "INFERENCE_PROFILE"
-    ],
     "eu-north-1": [
      "INFERENCE_PROFILE"
     ],
@@ -6617,9 +6496,6 @@
      "INFERENCE_PROFILE"
     ],
     "ca-central-1": [
-     "INFERENCE_PROFILE"
-    ],
-    "eu-central-1": [
      "INFERENCE_PROFILE"
     ],
     "eu-north-1": [
@@ -6723,9 +6599,6 @@
     "ca-central-1": [
      "INFERENCE_PROFILE"
     ],
-    "eu-central-1": [
-     "INFERENCE_PROFILE"
-    ],
     "eu-north-1": [
      "INFERENCE_PROFILE"
     ],
@@ -6827,9 +6700,6 @@
     "ca-central-1": [
      "INFERENCE_PROFILE"
     ],
-    "eu-central-1": [
-     "INFERENCE_PROFILE"
-    ],
     "eu-north-1": [
      "INFERENCE_PROFILE"
     ],
@@ -6928,9 +6798,6 @@
      "INFERENCE_PROFILE"
     ],
     "ca-central-1": [
-     "INFERENCE_PROFILE"
-    ],
-    "eu-central-1": [
      "INFERENCE_PROFILE"
     ],
     "eu-north-1": [
@@ -7034,9 +6901,6 @@
     "ca-central-1": [
      "INFERENCE_PROFILE"
     ],
-    "eu-central-1": [
-     "INFERENCE_PROFILE"
-    ],
     "eu-north-1": [
      "INFERENCE_PROFILE"
     ],
@@ -7135,9 +6999,6 @@
      "INFERENCE_PROFILE"
     ],
     "ca-central-1": [
-     "INFERENCE_PROFILE"
-    ],
-    "eu-central-1": [
      "INFERENCE_PROFILE"
     ],
     "eu-north-1": [
@@ -7240,9 +7101,6 @@
     "ca-central-1": [
      "INFERENCE_PROFILE"
     ],
-    "eu-central-1": [
-     "INFERENCE_PROFILE"
-    ],
     "eu-north-1": [
      "INFERENCE_PROFILE"
     ],
@@ -7315,9 +7173,6 @@
     "ap-southeast-2": [
      "ON_DEMAND"
     ],
-    "eu-central-1": [
-     "ON_DEMAND"
-    ],
     "eu-north-1": [
      "ON_DEMAND"
     ],
@@ -7382,9 +7237,6 @@
      "ON_DEMAND"
     ],
     "ap-southeast-2": [
-     "ON_DEMAND"
-    ],
-    "eu-central-1": [
      "ON_DEMAND"
     ],
     "eu-north-1": [
@@ -7579,9 +7431,6 @@
     "ap-southeast-2": [
      "ON_DEMAND"
     ],
-    "eu-central-1": [
-     "ON_DEMAND"
-    ],
     "eu-north-1": [
      "ON_DEMAND"
     ],
@@ -7637,9 +7486,6 @@
      "ON_DEMAND"
     ],
     "ap-southeast-2": [
-     "ON_DEMAND"
-    ],
-    "eu-central-1": [
      "ON_DEMAND"
     ],
     "eu-north-1": [
@@ -7706,9 +7552,6 @@
      "ON_DEMAND"
     ],
     "ap-southeast-2": [
-     "ON_DEMAND"
-    ],
-    "eu-central-1": [
      "ON_DEMAND"
     ],
     "eu-north-1": [
@@ -8892,9 +8735,6 @@
     "ca-central-1": [
      "INFERENCE_PROFILE"
     ],
-    "eu-central-1": [
-     "INFERENCE_PROFILE"
-    ],
     "eu-north-1": [
      "INFERENCE_PROFILE"
     ],
@@ -8983,9 +8823,6 @@
      "INFERENCE_PROFILE"
     ],
     "ca-central-1": [
-     "INFERENCE_PROFILE"
-    ],
-    "eu-central-1": [
      "INFERENCE_PROFILE"
     ],
     "eu-north-1": [
@@ -9240,9 +9077,6 @@
     "ca-central-1": [
      "INFERENCE_PROFILE"
     ],
-    "eu-central-1": [
-     "INFERENCE_PROFILE"
-    ],
     "eu-north-1": [
      "INFERENCE_PROFILE"
     ],
@@ -9340,9 +9174,6 @@
      "INFERENCE_PROFILE"
     ],
     "ca-central-1": [
-     "INFERENCE_PROFILE"
-    ],
-    "eu-central-1": [
      "INFERENCE_PROFILE"
     ],
     "eu-north-1": [
@@ -9478,9 +9309,6 @@
      "ON_DEMAND"
     ],
     "ap-southeast-2": [
-     "ON_DEMAND"
-    ],
-    "eu-central-1": [
      "ON_DEMAND"
     ],
     "eu-north-1": [
@@ -9635,9 +9463,6 @@
     "ca-central-1": [
      "INFERENCE_PROFILE"
     ],
-    "eu-central-1": [
-     "INFERENCE_PROFILE"
-    ],
     "eu-north-1": [
      "INFERENCE_PROFILE"
     ],
@@ -9735,94 +9560,6 @@
     "ap-northeast-1",
     "ap-northeast-2",
     "ap-northeast-3",
-    "ap-south-1",
-    "ap-southeast-1",
-    "ap-southeast-2"
-   ]
-  },
-  "apac.anthropic.claude-3-5-sonnet-20240620-v1:0": {
-   "from": [
-    "ap-south-1"
-   ],
-   "models": [
-    "anthropic.claude-3-5-sonnet-20240620-v1:0"
-   ],
-   "name": "APAC Anthropic Claude 3.5 Sonnet",
-   "scope": "apac",
-   "to": [
-    "ap-northeast-1",
-    "ap-northeast-2",
-    "ap-south-1",
-    "ap-southeast-1",
-    "ap-southeast-2"
-   ]
-  },
-  "apac.anthropic.claude-3-5-sonnet-20241022-v2:0": {
-   "from": [
-    "ap-south-1"
-   ],
-   "models": [
-    "anthropic.claude-3-5-sonnet-20241022-v2:0"
-   ],
-   "name": "APAC Anthropic Claude 3.5 Sonnet v2",
-   "scope": "apac",
-   "to": [
-    "ap-northeast-1",
-    "ap-northeast-2",
-    "ap-northeast-3",
-    "ap-south-1",
-    "ap-southeast-1",
-    "ap-southeast-2"
-   ]
-  },
-  "apac.anthropic.claude-3-7-sonnet-20250219-v1:0": {
-   "from": [
-    "ap-south-1"
-   ],
-   "models": [
-    "anthropic.claude-3-7-sonnet-20250219-v1:0"
-   ],
-   "name": "APAC Anthropic Claude 3.7 Sonnet",
-   "scope": "apac",
-   "to": [
-    "ap-northeast-1",
-    "ap-northeast-2",
-    "ap-northeast-3",
-    "ap-south-1",
-    "ap-south-2",
-    "ap-southeast-1",
-    "ap-southeast-2"
-   ]
-  },
-  "apac.anthropic.claude-3-haiku-20240307-v1:0": {
-   "from": [
-    "ap-south-1"
-   ],
-   "models": [
-    "anthropic.claude-3-haiku-20240307-v1:0"
-   ],
-   "name": "APAC Anthropic Claude 3 Haiku",
-   "scope": "apac",
-   "to": [
-    "ap-northeast-1",
-    "ap-northeast-2",
-    "ap-south-1",
-    "ap-southeast-1",
-    "ap-southeast-2"
-   ]
-  },
-  "apac.anthropic.claude-3-sonnet-20240229-v1:0": {
-   "from": [
-    "ap-south-1"
-   ],
-   "models": [
-    "anthropic.claude-3-sonnet-20240229-v1:0"
-   ],
-   "name": "APAC Anthropic Claude 3 Sonnet",
-   "scope": "apac",
-   "to": [
-    "ap-northeast-1",
-    "ap-northeast-2",
     "ap-south-1",
     "ap-southeast-1",
     "ap-southeast-2"
@@ -10067,7 +9804,6 @@
   },
   "eu.amazon.nova-2-lite-v1:0": {
    "from": [
-    "eu-central-1",
     "eu-west-1",
     "eu-west-3",
     "eu-north-1"
@@ -10088,7 +9824,6 @@
   },
   "eu.amazon.nova-lite-v1:0": {
    "from": [
-    "eu-central-1",
     "eu-west-1",
     "eu-west-3",
     "eu-north-1"
@@ -10107,7 +9842,6 @@
   },
   "eu.amazon.nova-micro-v1:0": {
    "from": [
-    "eu-central-1",
     "eu-west-1",
     "eu-west-3",
     "eu-north-1"
@@ -10126,7 +9860,6 @@
   },
   "eu.amazon.nova-pro-v1:0": {
    "from": [
-    "eu-central-1",
     "eu-west-1",
     "eu-west-3",
     "eu-north-1"
@@ -10145,7 +9878,6 @@
   },
   "eu.anthropic.claude-haiku-4-5-20251001-v1:0": {
    "from": [
-    "eu-central-1",
     "eu-west-1",
     "eu-west-2",
     "eu-west-3",
@@ -10168,7 +9900,6 @@
   },
   "eu.anthropic.claude-haiku-5-5": {
    "from": [
-    "eu-central-1",
     "eu-west-1",
     "eu-west-2",
     "eu-west-3",
@@ -10191,7 +9922,6 @@
   },
   "eu.anthropic.claude-opus-4-5-20251101-v1:0": {
    "from": [
-    "eu-central-1",
     "eu-west-1",
     "eu-west-2",
     "eu-west-3",
@@ -10214,7 +9944,6 @@
   },
   "eu.anthropic.claude-opus-4-6-v1": {
    "from": [
-    "eu-central-1",
     "eu-west-1",
     "eu-west-2",
     "eu-west-3",
@@ -10237,7 +9966,6 @@
   },
   "eu.anthropic.claude-opus-4-7": {
    "from": [
-    "eu-central-1",
     "eu-west-1",
     "eu-west-2",
     "eu-west-3",
@@ -10260,7 +9988,6 @@
   },
   "eu.anthropic.claude-opus-4-8": {
    "from": [
-    "eu-central-1",
     "eu-west-1",
     "eu-west-2",
     "eu-west-3",
@@ -10283,7 +10010,6 @@
   },
   "eu.anthropic.claude-opus-5": {
    "from": [
-    "eu-central-1",
     "eu-west-1",
     "eu-west-2",
     "eu-west-3",
@@ -10306,7 +10032,6 @@
   },
   "eu.anthropic.claude-opus-5-5": {
    "from": [
-    "eu-central-1",
     "eu-west-1",
     "eu-west-2",
     "eu-west-3",
@@ -10329,7 +10054,6 @@
   },
   "eu.anthropic.claude-sonnet-4-5-20250929-v1:0": {
    "from": [
-    "eu-central-1",
     "eu-west-1",
     "eu-west-2",
     "eu-west-3",
@@ -10352,7 +10076,6 @@
   },
   "eu.anthropic.claude-sonnet-4-6": {
    "from": [
-    "eu-central-1",
     "eu-west-1",
     "eu-west-2",
     "eu-west-3",
@@ -10375,7 +10098,6 @@
   },
   "eu.anthropic.claude-sonnet-5": {
    "from": [
-    "eu-central-1",
     "eu-west-1",
     "eu-west-2",
     "eu-west-3",
@@ -10398,7 +10120,6 @@
   },
   "eu.anthropic.claude-sonnet-5-5": {
    "from": [
-    "eu-central-1",
     "eu-west-1",
     "eu-west-2",
     "eu-west-3",
@@ -10421,7 +10142,6 @@
   },
   "eu.cohere.embed-v4:0": {
    "from": [
-    "eu-central-1",
     "eu-west-1",
     "eu-west-2",
     "eu-west-3",
@@ -10444,7 +10164,6 @@
   },
   "eu.mistral.pixtral-large-2502-v1:0": {
    "from": [
-    "eu-central-1",
     "eu-west-1",
     "eu-west-3",
     "eu-north-1"
@@ -10499,7 +10218,6 @@
   },
   "eu.twelvelabs.pegasus-1-2-v1:0": {
    "from": [
-    "eu-central-1",
     "eu-west-1",
     "eu-west-2",
     "eu-west-3",
@@ -10528,7 +10246,6 @@
     "us-west-2",
     "ca-central-1",
     "sa-east-1",
-    "eu-central-1",
     "eu-west-1",
     "eu-west-2",
     "eu-west-3",
@@ -10553,7 +10270,6 @@
     "ap-southeast-1",
     "ap-southeast-2",
     "ca-central-1",
-    "eu-central-1",
     "eu-north-1",
     "eu-west-1",
     "eu-west-2",
@@ -10572,7 +10288,6 @@
     "us-west-1",
     "us-west-2",
     "ca-central-1",
-    "eu-central-1",
     "eu-west-1",
     "eu-west-2",
     "eu-west-3",
@@ -10595,7 +10310,6 @@
     "ap-southeast-1",
     "ap-southeast-2",
     "ca-central-1",
-    "eu-central-1",
     "eu-north-1",
     "eu-west-1",
     "eu-west-2",
@@ -10614,7 +10328,6 @@
     "us-west-2",
     "ca-central-1",
     "sa-east-1",
-    "eu-central-1",
     "eu-west-1",
     "eu-west-2",
     "eu-west-3",
@@ -10639,7 +10352,6 @@
     "ap-southeast-1",
     "ap-southeast-2",
     "ca-central-1",
-    "eu-central-1",
     "eu-north-1",
     "eu-west-1",
     "eu-west-2",
@@ -10659,7 +10371,6 @@
     "us-west-2",
     "ca-central-1",
     "sa-east-1",
-    "eu-central-1",
     "eu-west-1",
     "eu-west-2",
     "eu-west-3",
@@ -10684,7 +10395,6 @@
     "ap-southeast-1",
     "ap-southeast-2",
     "ca-central-1",
-    "eu-central-1",
     "eu-north-1",
     "eu-west-1",
     "eu-west-2",
@@ -10704,7 +10414,6 @@
     "us-west-2",
     "ca-central-1",
     "sa-east-1",
-    "eu-central-1",
     "eu-west-1",
     "eu-west-2",
     "eu-west-3",
@@ -10729,7 +10438,6 @@
     "ap-southeast-1",
     "ap-southeast-2",
     "ca-central-1",
-    "eu-central-1",
     "eu-north-1",
     "eu-west-1",
     "eu-west-2",
@@ -10749,7 +10457,6 @@
     "us-west-2",
     "ca-central-1",
     "sa-east-1",
-    "eu-central-1",
     "eu-west-1",
     "eu-west-2",
     "eu-west-3",
@@ -10774,7 +10481,6 @@
     "ap-southeast-1",
     "ap-southeast-2",
     "ca-central-1",
-    "eu-central-1",
     "eu-north-1",
     "eu-west-1",
     "eu-west-2",
@@ -10794,7 +10500,6 @@
     "us-west-2",
     "ca-central-1",
     "sa-east-1",
-    "eu-central-1",
     "eu-west-1",
     "eu-west-2",
     "eu-west-3",
@@ -10819,7 +10524,6 @@
     "ap-southeast-1",
     "ap-southeast-2",
     "ca-central-1",
-    "eu-central-1",
     "eu-north-1",
     "eu-west-1",
     "eu-west-2",
@@ -10839,7 +10543,6 @@
     "us-west-2",
     "ca-central-1",
     "sa-east-1",
-    "eu-central-1",
     "eu-west-1",
     "eu-west-2",
     "eu-west-3",
@@ -10864,7 +10567,6 @@
     "ap-southeast-1",
     "ap-southeast-2",
     "ca-central-1",
-    "eu-central-1",
     "eu-north-1",
     "eu-west-1",
     "eu-west-2",
@@ -10884,7 +10586,6 @@
     "us-west-2",
     "ca-central-1",
     "sa-east-1",
-    "eu-central-1",
     "eu-west-1",
     "eu-west-2",
     "eu-west-3",
@@ -10909,7 +10610,6 @@
     "ap-southeast-1",
     "ap-southeast-2",
     "ca-central-1",
-    "eu-central-1",
     "eu-north-1",
     "eu-west-1",
     "eu-west-2",
@@ -10929,7 +10629,6 @@
     "us-west-2",
     "ca-central-1",
     "sa-east-1",
-    "eu-central-1",
     "eu-west-1",
     "eu-west-2",
     "eu-west-3",
@@ -10954,7 +10653,6 @@
     "ap-southeast-1",
     "ap-southeast-2",
     "ca-central-1",
-    "eu-central-1",
     "eu-north-1",
     "eu-west-1",
     "eu-west-2",
@@ -10974,7 +10672,6 @@
     "us-west-2",
     "ca-central-1",
     "sa-east-1",
-    "eu-central-1",
     "eu-west-1",
     "eu-west-2",
     "eu-west-3",
@@ -10999,7 +10696,6 @@
     "ap-southeast-1",
     "ap-southeast-2",
     "ca-central-1",
-    "eu-central-1",
     "eu-north-1",
     "eu-west-1",
     "eu-west-2",
@@ -11019,7 +10715,6 @@
     "us-west-2",
     "ca-central-1",
     "sa-east-1",
-    "eu-central-1",
     "eu-west-1",
     "eu-west-2",
     "eu-west-3",
@@ -11044,7 +10739,6 @@
     "ap-southeast-1",
     "ap-southeast-2",
     "ca-central-1",
-    "eu-central-1",
     "eu-north-1",
     "eu-west-1",
     "eu-west-2",
@@ -11064,7 +10758,6 @@
     "us-west-2",
     "ca-central-1",
     "sa-east-1",
-    "eu-central-1",
     "eu-west-1",
     "eu-west-2",
     "eu-west-3",
@@ -11089,7 +10782,6 @@
     "ap-southeast-1",
     "ap-southeast-2",
     "ca-central-1",
-    "eu-central-1",
     "eu-north-1",
     "eu-west-1",
     "eu-west-2",
@@ -11109,7 +10801,6 @@
     "us-west-2",
     "ca-central-1",
     "sa-east-1",
-    "eu-central-1",
     "eu-west-1",
     "eu-west-2",
     "eu-west-3",
@@ -11134,7 +10825,6 @@
     "ap-southeast-1",
     "ap-southeast-2",
     "ca-central-1",
-    "eu-central-1",
     "eu-north-1",
     "eu-west-1",
     "eu-west-2",
@@ -11154,7 +10844,6 @@
     "us-west-2",
     "ca-central-1",
     "sa-east-1",
-    "eu-central-1",
     "eu-west-1",
     "eu-west-2",
     "eu-west-3",
@@ -11179,7 +10868,6 @@
     "ap-southeast-1",
     "ap-southeast-2",
     "ca-central-1",
-    "eu-central-1",
     "eu-north-1",
     "eu-west-1",
     "eu-west-2",
@@ -11199,7 +10887,6 @@
     "us-west-2",
     "ca-central-1",
     "sa-east-1",
-    "eu-central-1",
     "eu-west-1",
     "eu-west-2",
     "eu-west-3",
@@ -11224,7 +10911,6 @@
     "ap-southeast-1",
     "ap-southeast-2",
     "ca-central-1",
-    "eu-central-1",
     "eu-north-1",
     "eu-west-1",
     "eu-west-2",
@@ -11244,7 +10930,6 @@
     "us-west-2",
     "ca-central-1",
     "sa-east-1",
-    "eu-central-1",
     "eu-west-1",
     "eu-west-2",
     "eu-west-3",
@@ -11269,7 +10954,6 @@
     "ap-southeast-1",
     "ap-southeast-2",
     "ca-central-1",
-    "eu-central-1",
     "eu-north-1",
     "eu-west-1",
     "eu-west-2",
@@ -11289,7 +10973,6 @@
     "us-west-2",
     "ca-central-1",
     "sa-east-1",
-    "eu-central-1",
     "eu-west-1",
     "eu-west-2",
     "eu-west-3",
@@ -11314,7 +10997,6 @@
     "ap-southeast-1",
     "ap-southeast-2",
     "ca-central-1",
-    "eu-central-1",
     "eu-north-1",
     "eu-west-1",
     "eu-west-2",
@@ -11334,7 +11016,6 @@
     "us-west-2",
     "ca-central-1",
     "sa-east-1",
-    "eu-central-1",
     "eu-west-1",
     "eu-west-2",
     "eu-west-3",
@@ -11359,7 +11040,6 @@
     "ap-southeast-1",
     "ap-southeast-2",
     "ca-central-1",
-    "eu-central-1",
     "eu-north-1",
     "eu-west-1",
     "eu-west-2",
@@ -11379,7 +11059,6 @@
     "us-west-2",
     "ca-central-1",
     "sa-east-1",
-    "eu-central-1",
     "eu-west-1",
     "eu-west-2",
     "eu-west-3",
@@ -11404,7 +11083,6 @@
     "ap-southeast-1",
     "ap-southeast-2",
     "ca-central-1",
-    "eu-central-1",
     "eu-north-1",
     "eu-west-1",
     "eu-west-2",
@@ -11424,7 +11102,6 @@
     "us-west-2",
     "ca-central-1",
     "sa-east-1",
-    "eu-central-1",
     "eu-west-1",
     "eu-west-2",
     "eu-west-3",
@@ -11449,7 +11126,6 @@
     "ap-southeast-1",
     "ap-southeast-2",
     "ca-central-1",
-    "eu-central-1",
     "eu-north-1",
     "eu-west-1",
     "eu-west-2",
@@ -11469,7 +11145,6 @@
     "us-west-2",
     "ca-central-1",
     "sa-east-1",
-    "eu-central-1",
     "eu-west-1",
     "eu-west-2",
     "eu-west-3",
@@ -11494,7 +11169,6 @@
     "ap-southeast-1",
     "ap-southeast-2",
     "ca-central-1",
-    "eu-central-1",
     "eu-north-1",
     "eu-west-1",
     "eu-west-2",
@@ -11514,7 +11188,6 @@
     "us-west-2",
     "ca-central-1",
     "sa-east-1",
-    "eu-central-1",
     "eu-west-1",
     "eu-west-2",
     "eu-west-3",
@@ -11539,7 +11212,6 @@
     "ap-southeast-1",
     "ap-southeast-2",
     "ca-central-1",
-    "eu-central-1",
     "eu-north-1",
     "eu-west-1",
     "eu-west-2",
@@ -11559,7 +11231,6 @@
     "us-west-2",
     "ca-central-1",
     "sa-east-1",
-    "eu-central-1",
     "eu-west-1",
     "eu-west-2",
     "eu-west-3",
@@ -11584,7 +11255,6 @@
     "ap-southeast-1",
     "ap-southeast-2",
     "ca-central-1",
-    "eu-central-1",
     "eu-north-1",
     "eu-west-1",
     "eu-west-2",
@@ -11604,7 +11274,6 @@
     "us-west-2",
     "ca-central-1",
     "sa-east-1",
-    "eu-central-1",
     "eu-west-1",
     "eu-west-2",
     "eu-west-3",
@@ -11629,7 +11298,6 @@
     "ap-southeast-1",
     "ap-southeast-2",
     "ca-central-1",
-    "eu-central-1",
     "eu-north-1",
     "eu-west-1",
     "eu-west-2",
@@ -11649,7 +11317,6 @@
     "us-west-2",
     "ca-central-1",
     "sa-east-1",
-    "eu-central-1",
     "eu-west-1",
     "eu-west-2",
     "eu-west-3",
@@ -11674,7 +11341,6 @@
     "ap-southeast-1",
     "ap-southeast-2",
     "ca-central-1",
-    "eu-central-1",
     "eu-north-1",
     "eu-west-1",
     "eu-west-2",
@@ -11694,7 +11360,6 @@
     "us-west-2",
     "ca-central-1",
     "sa-east-1",
-    "eu-central-1",
     "eu-west-1",
     "eu-west-2",
     "eu-west-3",
@@ -11719,7 +11384,6 @@
     "ap-southeast-1",
     "ap-southeast-2",
     "ca-central-1",
-    "eu-central-1",
     "eu-north-1",
     "eu-west-1",
     "eu-west-2",
@@ -11739,7 +11403,6 @@
     "us-west-2",
     "ca-central-1",
     "sa-east-1",
-    "eu-central-1",
     "eu-west-1",
     "eu-west-2",
     "eu-west-3",
@@ -11764,7 +11427,6 @@
     "ap-southeast-1",
     "ap-southeast-2",
     "ca-central-1",
-    "eu-central-1",
     "eu-north-1",
     "eu-west-1",
     "eu-west-2",
@@ -11784,7 +11446,6 @@
     "us-west-2",
     "ca-central-1",
     "sa-east-1",
-    "eu-central-1",
     "eu-west-1",
     "eu-west-2",
     "eu-west-3",
@@ -11809,7 +11470,6 @@
     "ap-southeast-1",
     "ap-southeast-2",
     "ca-central-1",
-    "eu-central-1",
     "eu-north-1",
     "eu-west-1",
     "eu-west-2",
@@ -11829,7 +11489,6 @@
     "us-west-2",
     "ca-central-1",
     "sa-east-1",
-    "eu-central-1",
     "eu-west-1",
     "eu-west-2",
     "eu-west-3",
@@ -11854,7 +11513,6 @@
     "ap-southeast-1",
     "ap-southeast-2",
     "ca-central-1",
-    "eu-central-1",
     "eu-north-1",
     "eu-west-1",
     "eu-west-2",
@@ -11874,7 +11532,6 @@
     "us-west-2",
     "ca-central-1",
     "sa-east-1",
-    "eu-central-1",
     "eu-west-1",
     "eu-west-2",
     "eu-west-3",
@@ -11899,7 +11556,6 @@
     "ap-southeast-1",
     "ap-southeast-2",
     "ca-central-1",
-    "eu-central-1",
     "eu-north-1",
     "eu-west-1",
     "eu-west-2",
@@ -11919,7 +11575,6 @@
     "us-west-2",
     "ca-central-1",
     "sa-east-1",
-    "eu-central-1",
     "eu-west-1",
     "eu-west-2",
     "eu-west-3",
@@ -11944,7 +11599,6 @@
     "ap-southeast-1",
     "ap-southeast-2",
     "ca-central-1",
-    "eu-central-1",
     "eu-north-1",
     "eu-west-1",
     "eu-west-2",
@@ -11964,7 +11618,6 @@
     "us-west-2",
     "ca-central-1",
     "sa-east-1",
-    "eu-central-1",
     "eu-west-1",
     "eu-west-2",
     "eu-west-3",
@@ -11989,7 +11642,6 @@
     "ap-southeast-1",
     "ap-southeast-2",
     "ca-central-1",
-    "eu-central-1",
     "eu-north-1",
     "eu-west-1",
     "eu-west-2",
@@ -12009,7 +11661,6 @@
     "us-west-2",
     "ca-central-1",
     "sa-east-1",
-    "eu-central-1",
     "eu-west-1",
     "eu-west-2",
     "eu-west-3",
@@ -12034,7 +11685,6 @@
     "ap-southeast-1",
     "ap-southeast-2",
     "ca-central-1",
-    "eu-central-1",
     "eu-north-1",
     "eu-west-1",
     "eu-west-2",
@@ -12054,7 +11704,6 @@
     "us-west-2",
     "ca-central-1",
     "sa-east-1",
-    "eu-central-1",
     "eu-west-1",
     "eu-west-2",
     "eu-west-3",
@@ -12079,7 +11728,6 @@
     "ap-southeast-1",
     "ap-southeast-2",
     "ca-central-1",
-    "eu-central-1",
     "eu-north-1",
     "eu-west-1",
     "eu-west-2",
@@ -12099,7 +11747,6 @@
     "us-west-2",
     "ca-central-1",
     "sa-east-1",
-    "eu-central-1",
     "eu-west-1",
     "eu-west-2",
     "eu-west-3",
@@ -12124,7 +11771,6 @@
     "ap-southeast-1",
     "ap-southeast-2",
     "ca-central-1",
-    "eu-central-1",
     "eu-north-1",
     "eu-west-1",
     "eu-west-2",
@@ -12144,7 +11790,6 @@
     "us-west-2",
     "ca-central-1",
     "sa-east-1",
-    "eu-central-1",
     "eu-west-1",
     "eu-west-2",
     "eu-west-3",
@@ -12169,7 +11814,6 @@
     "ap-southeast-1",
     "ap-southeast-2",
     "ca-central-1",
-    "eu-central-1",
     "eu-north-1",
     "eu-west-1",
     "eu-west-2",
@@ -12189,7 +11833,6 @@
     "us-west-2",
     "ca-central-1",
     "sa-east-1",
-    "eu-central-1",
     "eu-west-1",
     "eu-west-2",
     "eu-west-3",
@@ -12214,7 +11857,6 @@
     "ap-southeast-1",
     "ap-southeast-2",
     "ca-central-1",
-    "eu-central-1",
     "eu-north-1",
     "eu-west-1",
     "eu-west-2",
@@ -13733,7 +13375,6 @@
   "us-west-2",
   "ca-central-1",
   "sa-east-1",
-  "eu-central-1",
   "eu-west-1",
   "eu-west-2",
   "eu-west-3",
@@ -13753,6 +13394,7 @@
   "ap-southeast-5": 403,
   "ap-southeast-7": 403,
   "ca-west-1": 403,
+  "eu-central-1": "The read operation timed out",
   "eu-central-2": 403,
   "eu-south-1": 403,
   "eu-south-2": 403,
