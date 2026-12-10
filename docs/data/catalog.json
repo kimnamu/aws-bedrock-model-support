@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T07:37:00Z",
+ "generated_at": "2026-12-10T08:36:58Z",
  "models": {
   "amazon.nova-2-5-sonic": {
    "batch": false,
@@ -11101,19 +11101,6 @@
     "us-west-2"
    ]
   },
-  "global.anthropic.claude-sonnet-4-20250514-v1:0": {
-   "from": [
-    "us-west-2"
-   ],
-   "models": [
-    "anthropic.claude-sonnet-4-20250514-v1:0"
-   ],
-   "name": "Global Claude Sonnet 4",
-   "scope": "global",
-   "to": [
-    "us-west-2"
-   ]
-  },
   "global.anthropic.claude-sonnet-4-5-20250929-v1:0": {
    "from": [
     "us-east-1",
@@ -12547,21 +12534,6 @@
     "us-west-2"
    ]
   },
-  "us.amazon.nova-premier-v1:0": {
-   "from": [
-    "us-west-2"
-   ],
-   "models": [
-    "amazon.nova-premier-v1:0"
-   ],
-   "name": "US Nova Premier",
-   "scope": "us",
-   "to": [
-    "us-east-1",
-    "us-east-2",
-    "us-west-2"
-   ]
-  },
   "us.amazon.nova-pro-v1:0": {
    "from": [
     "us-east-1",
@@ -12578,34 +12550,6 @@
     "us-east-1",
     "us-east-2",
     "us-west-1",
-    "us-west-2"
-   ]
-  },
-  "us.anthropic.claude-3-haiku-20240307-v1:0": {
-   "from": [
-    "us-west-2"
-   ],
-   "models": [
-    "anthropic.claude-3-haiku-20240307-v1:0"
-   ],
-   "name": "US Anthropic Claude 3 Haiku",
-   "scope": "us",
-   "to": [
-    "us-east-1",
-    "us-west-2"
-   ]
-  },
-  "us.anthropic.claude-3-sonnet-20240229-v1:0": {
-   "from": [
-    "us-west-2"
-   ],
-   "models": [
-    "anthropic.claude-3-sonnet-20240229-v1:0"
-   ],
-   "name": "US Anthropic Claude 3 Sonnet",
-   "scope": "us",
-   "to": [
-    "us-east-1",
     "us-west-2"
    ]
   },
@@ -13008,62 +12952,6 @@
    "to": [
     "us-east-1",
     "us-east-2",
-    "us-west-2"
-   ]
-  },
-  "us.meta.llama3-2-11b-instruct-v1:0": {
-   "from": [
-    "us-west-2"
-   ],
-   "models": [
-    "meta.llama3-2-11b-instruct-v1:0"
-   ],
-   "name": "US Meta Llama 3.2 11B Instruct",
-   "scope": "us",
-   "to": [
-    "us-east-1",
-    "us-west-2"
-   ]
-  },
-  "us.meta.llama3-2-1b-instruct-v1:0": {
-   "from": [
-    "us-west-2"
-   ],
-   "models": [
-    "meta.llama3-2-1b-instruct-v1:0"
-   ],
-   "name": "US Meta Llama 3.2 1B Instruct",
-   "scope": "us",
-   "to": [
-    "us-east-1",
-    "us-west-2"
-   ]
-  },
-  "us.meta.llama3-2-3b-instruct-v1:0": {
-   "from": [
-    "us-west-2"
-   ],
-   "models": [
-    "meta.llama3-2-3b-instruct-v1:0"
-   ],
-   "name": "US Meta Llama 3.2 3B Instruct",
-   "scope": "us",
-   "to": [
-    "us-east-1",
-    "us-west-2"
-   ]
-  },
-  "us.meta.llama3-2-90b-instruct-v1:0": {
-   "from": [
-    "us-west-2"
-   ],
-   "models": [
-    "meta.llama3-2-90b-instruct-v1:0"
-   ],
-   "name": "US Meta Llama 3.2 90B Instruct",
-   "scope": "us",
-   "to": [
-    "us-east-1",
     "us-west-2"
    ]
   },
