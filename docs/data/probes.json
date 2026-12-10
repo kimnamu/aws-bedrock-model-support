@@ -1,5 +1,5 @@
 {
-"measured_at": "2026-12-09T21:39Z",
+"measured_at": "2026-12-10T21:39Z",
 "models": {
 "amazon.nova-2-lite-v1:0": {
 "baseline": "",
@@ -154,117 +154,15 @@ true,
 "via": "amazon.nova-pro-v1:0"
 },
 "anthropic.claude-fable-5": {
-"baseline": "",
-"results": {
-"cache_point": [
-true,
-""
-],
-"prefill": [
-false,
-"400 The model returned the following errors: This model does not support assistant message prefill. The conversation must end with a user message."
-],
-"stop_sequences": [
-true,
-""
-],
-"system": [
-true,
-""
-],
-"temperature": [
-false,
-"400 The model returned the following errors: `temperature` is deprecated for this model."
-],
-"tool_auto": [
-true,
-""
-],
-"tool_forced": [
-true,
-""
-],
-"top_p": [
-false,
-"400 The model returned the following errors: `top_p` is deprecated for this model."
-]
-},
+"baseline": "400 The model returned the following errors: data retention mode 'default' is not available for this model",
 "via": "us.anthropic.claude-fable-5"
 },
 "anthropic.claude-fable-5-1": {
-"baseline": "",
-"results": {
-"cache_point": [
-true,
-""
-],
-"prefill": [
-false,
-"400 The model returned the following errors: This model does not support assistant message prefill. The conversation must end with a user message."
-],
-"stop_sequences": [
-true,
-""
-],
-"system": [
-true,
-""
-],
-"temperature": [
-false,
-"400 The model returned the following errors: `temperature` is deprecated for this model."
-],
-"tool_auto": [
-true,
-""
-],
-"tool_forced": [
-false,
-"400 The model returned the following errors: tool_choice: type \"tool\" and \"any\" are not supported for this model."
-],
-"top_p": [
-false,
-"400 The model returned the following errors: `top_p` is deprecated for this model."
-]
-},
+"baseline": "400 The model returned the following errors: data retention mode 'default' is not available for this model",
 "via": "us.anthropic.claude-fable-5-1"
 },
 "anthropic.claude-fable-5-2": {
-"baseline": "",
-"results": {
-"cache_point": [
-true,
-""
-],
-"prefill": [
-false,
-"400 The model returned the following errors: This model does not support assistant message prefill. The conversation must end with a user message."
-],
-"stop_sequences": [
-true,
-""
-],
-"system": [
-true,
-""
-],
-"temperature": [
-false,
-"400 The model returned the following errors: `temperature` is deprecated for this model."
-],
-"tool_auto": [
-true,
-""
-],
-"tool_forced": [
-false,
-"400 The model returned the following errors: tool_choice: type \"tool\" and \"any\" are not supported for this model."
-],
-"top_p": [
-false,
-"400 The model returned the following errors: `top_p` is deprecated for this model."
-]
-},
+"baseline": "400 The model returned the following errors: data retention mode 'default' is not available for this model",
 "via": "us.anthropic.claude-fable-5-2"
 },
 "anthropic.claude-haiku-4-5-20251001-v1:0": {
@@ -342,44 +240,6 @@ false,
 ]
 },
 "via": "us.anthropic.claude-haiku-5-5"
-},
-"anthropic.claude-opus-4-5-20251101-v1:0": {
-"baseline": "",
-"results": {
-"cache_point": [
-true,
-""
-],
-"prefill": [
-true,
-""
-],
-"stop_sequences": [
-true,
-""
-],
-"system": [
-true,
-""
-],
-"temperature": [
-true,
-""
-],
-"tool_auto": [
-true,
-""
-],
-"tool_forced": [
-true,
-""
-],
-"top_p": [
-true,
-""
-]
-},
-"via": "us.anthropic.claude-opus-4-5-20251101-v1:0"
 },
 "anthropic.claude-opus-4-6-v1": {
 "baseline": "",
@@ -2404,41 +2264,7 @@ true,
 "via": "qwen.qwen3-vl-235b-a22b"
 },
 "writer.palmyra-vision-7b": {
-"baseline": "",
-"results": {
-"cache_point": [
-false,
-"403 You invoked an unsupported model or your request did not allow prompt caching. See the documentation for more information."
-],
-"prefill": [
-true,
-""
-],
-"stop_sequences": [
-false,
-"400 This model doesn't support the stopSequences field. Remove stopSequences and try again."
-],
-"system": [
-false,
-"400 The model returned the following errors: ErrorEvent { error: APIError { type: \"BadRequestError\", code: Some(400), message: \"Conversation roles must alternate user/assistant/user/assistant/...\", pa"
-],
-"temperature": [
-true,
-""
-],
-"tool_auto": [
-false,
-"400 The model returned the following errors: ErrorEvent { error: APIError { type: \"BadRequestError\", code: Some(400), message: \"\\\"auto\\\" tool choice requires --enable-auto-tool-choice and --tool-call-"
-],
-"tool_forced": [
-false,
-"400 The model returned the following errors: ErrorEvent { error: APIError { type: \"BadRequestError\", code: Some(400), message: \"tool_choice=\\\"required\\\" requires --tool-call-parser to be set\", param: "
-],
-"top_p": [
-true,
-""
-]
-},
+"baseline": "network The read operation timed out",
 "via": "writer.palmyra-vision-7b"
 },
 "xai.grok-4.6": {

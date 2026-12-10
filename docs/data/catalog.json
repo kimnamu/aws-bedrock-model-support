@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T12:37:00Z",
+ "generated_at": "2026-12-10T21:36:54Z",
  "models": {
   "amazon.nova-2-5-sonic": {
    "batch": false,
@@ -1909,8 +1909,8 @@
    "documents": [
     "pdf"
    ],
-   "eol": null,
-   "extended": null,
+   "eol": "2027-05-23T08:00:00Z",
+   "extended": "2027-02-23T08:00:00Z",
    "family": "Claude Opus",
    "guardrails": true,
    "images": [
@@ -1923,7 +1923,7 @@
     "TEXT",
     "IMAGE"
    ],
-   "legacy": null,
+   "legacy": "2026-11-23T08:00:00Z",
    "max_tokens": 64000,
    "name": "Claude Opus 4.5",
    "no_sampling": false,
@@ -1995,7 +1995,7 @@
     ]
    },
    "released": "2025-11-24T00:00:00Z",
-   "status": "ACTIVE",
+   "status": "LEGACY",
    "streaming": true,
    "system_role": true,
    "videos": []
