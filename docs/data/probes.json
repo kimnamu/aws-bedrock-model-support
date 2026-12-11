@@ -1,5 +1,5 @@
 {
-"measured_at": "2026-12-10T21:39Z",
+"measured_at": "2026-12-11T21:39Z",
 "models": {
 "amazon.nova-2-lite-v1:0": {
 "baseline": "",
@@ -1921,6 +1921,10 @@ false,
 },
 "via": "us.openai.gpt-6.2-sol"
 },
+"openai.gpt-6.3-astra": {
+"baseline": "429 Too many tokens, please wait before trying again.",
+"via": "us.openai.gpt-6.3-astra"
+},
 "openai.gpt-oss-120b-1:0": {
 "baseline": "",
 "results": {
@@ -2264,7 +2268,41 @@ true,
 "via": "qwen.qwen3-vl-235b-a22b"
 },
 "writer.palmyra-vision-7b": {
-"baseline": "network The read operation timed out",
+"baseline": "",
+"results": {
+"cache_point": [
+false,
+"403 You invoked an unsupported model or your request did not allow prompt caching. See the documentation for more information."
+],
+"prefill": [
+true,
+""
+],
+"stop_sequences": [
+false,
+"400 This model doesn't support the stopSequences field. Remove stopSequences and try again."
+],
+"system": [
+false,
+"400 The model returned the following errors: ErrorEvent { error: APIError { type: \"BadRequestError\", code: Some(400), message: \"Conversation roles must alternate user/assistant/user/assistant/...\", pa"
+],
+"temperature": [
+true,
+""
+],
+"tool_auto": [
+false,
+"400 The model returned the following errors: ErrorEvent { error: APIError { type: \"BadRequestError\", code: Some(400), message: \"\\\"auto\\\" tool choice requires --enable-auto-tool-choice and --tool-call-"
+],
+"tool_forced": [
+false,
+"400 The model returned the following errors: ErrorEvent { error: APIError { type: \"BadRequestError\", code: Some(400), message: \"tool_choice=\\\"required\\\" requires --tool-call-parser to be set\", param: "
+],
+"top_p": [
+true,
+""
+]
+},
 "via": "writer.palmyra-vision-7b"
 },
 "xai.grok-4.6": {
