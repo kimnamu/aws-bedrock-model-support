@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11 19:10:53 UTC",
+  "generated_at": "2026-12-11 20:11:18 UTC",
   "regions": {
     "us-east-1": {
       "name": "us-east-1",
@@ -78,38 +78,6 @@
           "us-west-2"
         ]
       },
-      "openai.gpt-5.6-terra": {
-        "regions": [
-          "ap-northeast-1",
-          "ap-northeast-2",
-          "ap-south-1",
-          "ap-southeast-1",
-          "ap-southeast-2",
-          "ca-central-1",
-          "eu-central-1",
-          "eu-west-1",
-          "eu-west-2",
-          "eu-west-3",
-          "sa-east-1",
-          "us-east-1",
-          "us-east-2",
-          "us-west-2"
-        ]
-      },
-      "openai.gpt-oss-120b-1:0": {
-        "regions": [
-          "ap-northeast-1",
-          "ap-south-1",
-          "ap-southeast-2",
-          "eu-central-1",
-          "eu-west-1",
-          "eu-west-2",
-          "sa-east-1",
-          "us-east-1",
-          "us-east-2",
-          "us-west-2"
-        ]
-      },
       "openai.gpt-6.2-astra": {
         "regions": [
           "ap-northeast-1",
@@ -140,6 +108,101 @@
           "eu-west-1",
           "eu-west-2",
           "eu-west-3",
+          "sa-east-1",
+          "us-east-1",
+          "us-east-2",
+          "us-west-2"
+        ]
+      },
+      "openai.gpt-oss-20b-1:0": {
+        "regions": [
+          "ap-northeast-1",
+          "ap-south-1",
+          "ap-southeast-2",
+          "eu-central-1",
+          "eu-west-1",
+          "eu-west-2",
+          "sa-east-1",
+          "us-east-1",
+          "us-east-2",
+          "us-west-2"
+        ]
+      },
+      "openai.gpt-6-sol": {
+        "regions": [
+          "ap-northeast-1",
+          "ap-northeast-2",
+          "ap-south-1",
+          "ap-southeast-1",
+          "ap-southeast-2",
+          "ca-central-1",
+          "eu-central-1",
+          "eu-west-1",
+          "eu-west-2",
+          "eu-west-3",
+          "sa-east-1",
+          "us-east-1",
+          "us-east-2",
+          "us-west-2"
+        ]
+      },
+      "openai.gpt-5.6-sol": {
+        "regions": [
+          "ap-northeast-1",
+          "ap-northeast-2",
+          "ap-south-1",
+          "ap-southeast-1",
+          "ap-southeast-2",
+          "ca-central-1",
+          "eu-central-1",
+          "eu-west-1",
+          "eu-west-2",
+          "eu-west-3",
+          "sa-east-1",
+          "us-east-1",
+          "us-east-2",
+          "us-west-2"
+        ]
+      },
+      "openai.gpt-oss-safeguard-20b": {
+        "regions": [
+          "ap-northeast-1",
+          "ap-south-1",
+          "ap-southeast-2",
+          "eu-west-1",
+          "eu-west-2",
+          "sa-east-1",
+          "us-east-1",
+          "us-east-2",
+          "us-west-2"
+        ]
+      },
+      "openai.gpt-5.6-terra": {
+        "regions": [
+          "ap-northeast-1",
+          "ap-northeast-2",
+          "ap-south-1",
+          "ap-southeast-1",
+          "ap-southeast-2",
+          "ca-central-1",
+          "eu-central-1",
+          "eu-west-1",
+          "eu-west-2",
+          "eu-west-3",
+          "sa-east-1",
+          "us-east-1",
+          "us-east-2",
+          "us-west-2"
+        ]
+      },
+      "openai.gpt-oss-120b-1:0": {
+        "regions": [
+          "ap-northeast-1",
+          "ap-south-1",
+          "ap-southeast-2",
+          "eu-central-1",
+          "eu-west-1",
+          "eu-west-2",
           "sa-east-1",
           "us-east-1",
           "us-east-2",
@@ -182,15 +245,9 @@
           "us-west-2"
         ]
       },
-      "openai.gpt-oss-20b-1:0": {
+      "openai.gpt-6.3-astra": {
         "regions": [
-          "ap-northeast-1",
-          "ap-south-1",
-          "ap-southeast-2",
-          "eu-central-1",
-          "eu-west-1",
-          "eu-west-2",
-          "sa-east-1",
+          "ca-central-1",
           "us-east-1",
           "us-east-2",
           "us-west-2"
@@ -203,24 +260,6 @@
           "ap-southeast-2",
           "eu-west-1",
           "eu-west-2",
-          "sa-east-1",
-          "us-east-1",
-          "us-east-2",
-          "us-west-2"
-        ]
-      },
-      "openai.gpt-6-sol": {
-        "regions": [
-          "ap-northeast-1",
-          "ap-northeast-2",
-          "ap-south-1",
-          "ap-southeast-1",
-          "ap-southeast-2",
-          "ca-central-1",
-          "eu-central-1",
-          "eu-west-1",
-          "eu-west-2",
-          "eu-west-3",
           "sa-east-1",
           "us-east-1",
           "us-east-2",
@@ -246,24 +285,6 @@
         ]
       },
       "openai.gpt-5.6-luna": {
-        "regions": [
-          "ap-northeast-1",
-          "ap-northeast-2",
-          "ap-south-1",
-          "ap-southeast-1",
-          "ap-southeast-2",
-          "ca-central-1",
-          "eu-central-1",
-          "eu-west-1",
-          "eu-west-2",
-          "eu-west-3",
-          "sa-east-1",
-          "us-east-1",
-          "us-east-2",
-          "us-west-2"
-        ]
-      },
-      "openai.gpt-5.6-sol": {
         "regions": [
           "ap-northeast-1",
           "ap-northeast-2",
@@ -316,36 +337,10 @@
           "us-east-2",
           "us-west-2"
         ]
-      },
-      "openai.gpt-oss-safeguard-20b": {
-        "regions": [
-          "ap-northeast-1",
-          "ap-south-1",
-          "ap-southeast-2",
-          "eu-west-1",
-          "eu-west-2",
-          "sa-east-1",
-          "us-east-1",
-          "us-east-2",
-          "us-west-2"
-        ]
       }
     },
     "NVIDIA": {
       "nvidia.nemotron-nano-12b-v2": {
-        "regions": [
-          "ap-northeast-1",
-          "ap-south-1",
-          "ap-southeast-2",
-          "eu-west-1",
-          "eu-west-2",
-          "sa-east-1",
-          "us-east-1",
-          "us-east-2",
-          "us-west-2"
-        ]
-      },
-      "nvidia.nemotron-nano-3-30b": {
         "regions": [
           "ap-northeast-1",
           "ap-south-1",
@@ -364,6 +359,19 @@
           "ap-south-1",
           "ap-southeast-2",
           "eu-central-1",
+          "eu-west-1",
+          "eu-west-2",
+          "sa-east-1",
+          "us-east-1",
+          "us-east-2",
+          "us-west-2"
+        ]
+      },
+      "nvidia.nemotron-nano-3-30b": {
+        "regions": [
+          "ap-northeast-1",
+          "ap-south-1",
+          "ap-southeast-2",
           "eu-west-1",
           "eu-west-2",
           "sa-east-1",
@@ -470,43 +478,176 @@
         ]
       }
     },
+    "Moonshot AI": {
+      "moonshotai.kimi-k2.5": {
+        "regions": [
+          "ap-northeast-1",
+          "ap-south-1",
+          "ap-southeast-2",
+          "eu-west-2",
+          "sa-east-1",
+          "us-east-1",
+          "us-east-2",
+          "us-west-2"
+        ]
+      },
+      "moonshotai.kimi-k3.1": {
+        "regions": [
+          "ap-northeast-1",
+          "ap-northeast-2",
+          "ap-south-1",
+          "ap-southeast-1",
+          "ap-southeast-2",
+          "ca-central-1",
+          "eu-central-1",
+          "eu-west-1",
+          "eu-west-2",
+          "eu-west-3",
+          "sa-east-1",
+          "us-east-1",
+          "us-east-2",
+          "us-west-2"
+        ]
+      },
+      "moonshotai.kimi-k3": {
+        "regions": [
+          "ap-northeast-1",
+          "ap-northeast-2",
+          "ap-south-1",
+          "ap-southeast-1",
+          "ap-southeast-2",
+          "ca-central-1",
+          "eu-central-1",
+          "eu-west-1",
+          "eu-west-2",
+          "eu-west-3",
+          "sa-east-1",
+          "us-east-1",
+          "us-east-2",
+          "us-west-2"
+        ]
+      },
+      "moonshot.kimi-k2-thinking": {
+        "regions": [
+          "ap-northeast-1",
+          "ap-south-1",
+          "ap-southeast-2",
+          "sa-east-1",
+          "us-east-1",
+          "us-east-2",
+          "us-west-2"
+        ]
+      }
+    },
+    "Stability AI": {
+      "stability.stable-creative-upscale-v1:0": {
+        "regions": [
+          "us-east-1",
+          "us-east-2",
+          "us-west-2"
+        ]
+      },
+      "stability.stable-image-control-sketch-v1:0": {
+        "regions": [
+          "us-east-1",
+          "us-east-2",
+          "us-west-2"
+        ]
+      },
+      "stability.stable-conservative-upscale-v1:0": {
+        "regions": [
+          "us-east-1",
+          "us-east-2",
+          "us-west-2"
+        ]
+      },
+      "stability.stable-image-search-recolor-v1:0": {
+        "regions": [
+          "us-east-1",
+          "us-east-2",
+          "us-west-2"
+        ]
+      },
+      "stability.stable-fast-upscale-v1:0": {
+        "regions": [
+          "us-east-1",
+          "us-east-2",
+          "us-west-2"
+        ]
+      },
+      "stability.stable-image-erase-object-v1:0": {
+        "regions": [
+          "us-east-1",
+          "us-east-2",
+          "us-west-2"
+        ]
+      },
+      "stability.stable-image-style-guide-v1:0": {
+        "regions": [
+          "us-east-1",
+          "us-east-2",
+          "us-west-2"
+        ]
+      },
+      "stability.stable-style-transfer-v1:0": {
+        "regions": [
+          "us-east-1",
+          "us-east-2",
+          "us-west-2"
+        ]
+      },
+      "stability.stable-image-search-replace-v1:0": {
+        "regions": [
+          "us-east-1",
+          "us-east-2",
+          "us-west-2"
+        ]
+      },
+      "stability.stable-image-remove-background-v1:0": {
+        "regions": [
+          "us-east-1",
+          "us-east-2",
+          "us-west-2"
+        ]
+      },
+      "stability.stable-image-control-structure-v1:0": {
+        "regions": [
+          "us-east-1",
+          "us-east-2",
+          "us-west-2"
+        ]
+      },
+      "stability.stable-outpaint-v1:0": {
+        "regions": [
+          "us-east-1",
+          "us-east-2",
+          "us-west-2"
+        ]
+      },
+      "stability.stable-image-inpaint-v1:0": {
+        "regions": [
+          "us-east-1",
+          "us-east-2",
+          "us-west-2"
+        ]
+      },
+      "stability.sd3-5-large-v1:0": {
+        "regions": [
+          "us-west-2"
+        ]
+      },
+      "stability.stable-image-core-v1:1": {
+        "regions": [
+          "us-west-2"
+        ]
+      },
+      "stability.stable-image-ultra-v1:1": {
+        "regions": [
+          "us-west-2"
+        ]
+      }
+    },
     "Anthropic": {
-      "anthropic.claude-haiku-4-5-20251001-v1:0": {
-        "regions": [
-          "ap-northeast-1",
-          "ap-northeast-2",
-          "ap-south-1",
-          "ap-southeast-1",
-          "ap-southeast-2",
-          "ca-central-1",
-          "eu-central-1",
-          "eu-west-1",
-          "eu-west-2",
-          "eu-west-3",
-          "sa-east-1",
-          "us-east-1",
-          "us-east-2",
-          "us-west-2"
-        ]
-      },
-      "anthropic.claude-opus-5-5": {
-        "regions": [
-          "ap-northeast-1",
-          "ap-northeast-2",
-          "ap-south-1",
-          "ap-southeast-1",
-          "ap-southeast-2",
-          "ca-central-1",
-          "eu-central-1",
-          "eu-west-1",
-          "eu-west-2",
-          "eu-west-3",
-          "sa-east-1",
-          "us-east-1",
-          "us-east-2",
-          "us-west-2"
-        ]
-      },
       "anthropic.claude-fable-5": {
         "regions": [
           "ap-northeast-1",
@@ -525,61 +666,7 @@
           "us-west-2"
         ]
       },
-      "anthropic.claude-haiku-5-5": {
-        "regions": [
-          "ap-northeast-1",
-          "ap-northeast-2",
-          "ap-south-1",
-          "ap-southeast-1",
-          "ap-southeast-2",
-          "ca-central-1",
-          "eu-central-1",
-          "eu-west-1",
-          "eu-west-2",
-          "eu-west-3",
-          "sa-east-1",
-          "us-east-1",
-          "us-east-2",
-          "us-west-2"
-        ]
-      },
       "anthropic.claude-sonnet-4-6": {
-        "regions": [
-          "ap-northeast-1",
-          "ap-northeast-2",
-          "ap-south-1",
-          "ap-southeast-1",
-          "ap-southeast-2",
-          "ca-central-1",
-          "eu-central-1",
-          "eu-west-1",
-          "eu-west-2",
-          "eu-west-3",
-          "sa-east-1",
-          "us-east-1",
-          "us-east-2",
-          "us-west-2"
-        ]
-      },
-      "anthropic.claude-opus-4-6-v1": {
-        "regions": [
-          "ap-northeast-1",
-          "ap-northeast-2",
-          "ap-south-1",
-          "ap-southeast-1",
-          "ap-southeast-2",
-          "ca-central-1",
-          "eu-central-1",
-          "eu-west-1",
-          "eu-west-2",
-          "eu-west-3",
-          "sa-east-1",
-          "us-east-1",
-          "us-east-2",
-          "us-west-2"
-        ]
-      },
-      "anthropic.claude-opus-5": {
         "regions": [
           "ap-northeast-1",
           "ap-northeast-2",
@@ -747,22 +834,8 @@
           "us-east-2",
           "us-west-2"
         ]
-      }
-    },
-    "Moonshot AI": {
-      "moonshotai.kimi-k2.5": {
-        "regions": [
-          "ap-northeast-1",
-          "ap-south-1",
-          "ap-southeast-2",
-          "eu-west-2",
-          "sa-east-1",
-          "us-east-1",
-          "us-east-2",
-          "us-west-2"
-        ]
       },
-      "moonshotai.kimi-k3": {
+      "anthropic.claude-haiku-4-5-20251001-v1:0": {
         "regions": [
           "ap-northeast-1",
           "ap-northeast-2",
@@ -780,146 +853,7 @@
           "us-west-2"
         ]
       },
-      "moonshot.kimi-k2-thinking": {
-        "regions": [
-          "ap-northeast-1",
-          "ap-south-1",
-          "ap-southeast-2",
-          "sa-east-1",
-          "us-east-1",
-          "us-east-2",
-          "us-west-2"
-        ]
-      },
-      "moonshotai.kimi-k3.1": {
-        "regions": [
-          "ap-northeast-1",
-          "ap-northeast-2",
-          "ap-south-1",
-          "ap-southeast-1",
-          "ap-southeast-2",
-          "ca-central-1",
-          "eu-central-1",
-          "eu-west-1",
-          "eu-west-2",
-          "eu-west-3",
-          "sa-east-1",
-          "us-east-1",
-          "us-east-2",
-          "us-west-2"
-        ]
-      }
-    },
-    "Stability AI": {
-      "stability.stable-creative-upscale-v1:0": {
-        "regions": [
-          "us-east-1",
-          "us-east-2",
-          "us-west-2"
-        ]
-      },
-      "stability.stable-image-remove-background-v1:0": {
-        "regions": [
-          "us-east-1",
-          "us-east-2",
-          "us-west-2"
-        ]
-      },
-      "stability.stable-image-control-sketch-v1:0": {
-        "regions": [
-          "us-east-1",
-          "us-east-2",
-          "us-west-2"
-        ]
-      },
-      "stability.stable-conservative-upscale-v1:0": {
-        "regions": [
-          "us-east-1",
-          "us-east-2",
-          "us-west-2"
-        ]
-      },
-      "stability.stable-image-search-recolor-v1:0": {
-        "regions": [
-          "us-east-1",
-          "us-east-2",
-          "us-west-2"
-        ]
-      },
-      "stability.stable-fast-upscale-v1:0": {
-        "regions": [
-          "us-east-1",
-          "us-east-2",
-          "us-west-2"
-        ]
-      },
-      "stability.stable-image-erase-object-v1:0": {
-        "regions": [
-          "us-east-1",
-          "us-east-2",
-          "us-west-2"
-        ]
-      },
-      "stability.stable-image-control-structure-v1:0": {
-        "regions": [
-          "us-east-1",
-          "us-east-2",
-          "us-west-2"
-        ]
-      },
-      "stability.stable-outpaint-v1:0": {
-        "regions": [
-          "us-east-1",
-          "us-east-2",
-          "us-west-2"
-        ]
-      },
-      "stability.stable-image-inpaint-v1:0": {
-        "regions": [
-          "us-east-1",
-          "us-east-2",
-          "us-west-2"
-        ]
-      },
-      "stability.stable-image-style-guide-v1:0": {
-        "regions": [
-          "us-east-1",
-          "us-east-2",
-          "us-west-2"
-        ]
-      },
-      "stability.stable-style-transfer-v1:0": {
-        "regions": [
-          "us-east-1",
-          "us-east-2",
-          "us-west-2"
-        ]
-      },
-      "stability.stable-image-search-replace-v1:0": {
-        "regions": [
-          "us-east-1",
-          "us-east-2",
-          "us-west-2"
-        ]
-      },
-      "stability.sd3-5-large-v1:0": {
-        "regions": [
-          "us-west-2"
-        ]
-      },
-      "stability.stable-image-core-v1:1": {
-        "regions": [
-          "us-west-2"
-        ]
-      },
-      "stability.stable-image-ultra-v1:1": {
-        "regions": [
-          "us-west-2"
-        ]
-      }
-    },
-    "Z.AI": {
-      "zai.glm-5.3": {
+      "anthropic.claude-opus-5-5": {
         "regions": [
           "ap-northeast-1",
           "ap-northeast-2",
@@ -937,38 +871,54 @@
           "us-west-2"
         ]
       },
-      "zai.glm-4.7-flash": {
+      "anthropic.claude-haiku-5-5": {
         "regions": [
           "ap-northeast-1",
+          "ap-northeast-2",
           "ap-south-1",
+          "ap-southeast-1",
           "ap-southeast-2",
+          "ca-central-1",
           "eu-central-1",
           "eu-west-1",
           "eu-west-2",
+          "eu-west-3",
           "sa-east-1",
           "us-east-1",
           "us-east-2",
           "us-west-2"
         ]
       },
-      "zai.glm-5": {
+      "anthropic.claude-opus-4-6-v1": {
         "regions": [
           "ap-northeast-1",
+          "ap-northeast-2",
           "ap-south-1",
+          "ap-southeast-1",
           "ap-southeast-2",
+          "ca-central-1",
+          "eu-central-1",
+          "eu-west-1",
           "eu-west-2",
+          "eu-west-3",
           "sa-east-1",
           "us-east-1",
           "us-east-2",
           "us-west-2"
         ]
       },
-      "zai.glm-4.7": {
+      "anthropic.claude-opus-5": {
         "regions": [
           "ap-northeast-1",
+          "ap-northeast-2",
           "ap-south-1",
+          "ap-southeast-1",
           "ap-southeast-2",
+          "ca-central-1",
+          "eu-central-1",
+          "eu-west-1",
           "eu-west-2",
+          "eu-west-3",
           "sa-east-1",
           "us-east-1",
           "us-east-2",
@@ -1211,101 +1161,6 @@
         ]
       }
     },
-    "TwelveLabs": {
-      "twelvelabs.pegasus-1-5-v1:0": {
-        "regions": [
-          "ap-northeast-1",
-          "ap-northeast-2",
-          "ap-south-1",
-          "ap-southeast-1",
-          "ap-southeast-2",
-          "ca-central-1",
-          "eu-central-1",
-          "eu-west-1",
-          "eu-west-2",
-          "eu-west-3",
-          "sa-east-1",
-          "us-east-1",
-          "us-east-2",
-          "us-west-2"
-        ]
-      },
-      "twelvelabs.pegasus-1-2-v1:0": {
-        "regions": [
-          "ap-northeast-1",
-          "ap-northeast-2",
-          "ap-south-1",
-          "ap-southeast-1",
-          "ap-southeast-2",
-          "ca-central-1",
-          "eu-central-1",
-          "eu-west-1",
-          "eu-west-2",
-          "eu-west-3",
-          "sa-east-1",
-          "us-east-1",
-          "us-east-2",
-          "us-west-2"
-        ]
-      },
-      "twelvelabs.marengo-embed-3-0-v1:0": {
-        "regions": [
-          "ap-northeast-2",
-          "eu-west-1",
-          "us-east-1"
-        ]
-      },
-      "twelvelabs.marengo-embed-2-7-v1:0": {
-        "regions": [
-          "ap-northeast-2",
-          "eu-west-1",
-          "us-east-1"
-        ]
-      }
-    },
-    "MiniMax": {
-      "minimax.minimax-m2": {
-        "regions": [
-          "ap-northeast-1",
-          "ap-south-1",
-          "ap-southeast-2",
-          "eu-west-1",
-          "eu-west-2",
-          "sa-east-1",
-          "us-east-1",
-          "us-east-2",
-          "us-west-2"
-        ]
-      },
-      "minimax.minimax-m2.5": {
-        "regions": [
-          "ap-northeast-1",
-          "ap-south-1",
-          "ap-southeast-2",
-          "eu-central-1",
-          "eu-west-1",
-          "eu-west-2",
-          "sa-east-1",
-          "us-east-1",
-          "us-east-2",
-          "us-west-2"
-        ]
-      },
-      "minimax.minimax-m2.1": {
-        "regions": [
-          "ap-northeast-1",
-          "ap-south-1",
-          "ap-southeast-2",
-          "eu-central-1",
-          "eu-west-1",
-          "eu-west-2",
-          "sa-east-1",
-          "us-east-1",
-          "us-east-2",
-          "us-west-2"
-        ]
-      }
-    },
     "xAI": {
       "xai.grok-4.7": {
         "regions": [
@@ -1358,6 +1213,45 @@
           "us-west-2"
         ]
       },
+      "mistral.ministral-3-8b-instruct": {
+        "regions": [
+          "ap-northeast-1",
+          "ap-south-1",
+          "ap-southeast-2",
+          "eu-west-1",
+          "eu-west-2",
+          "sa-east-1",
+          "us-east-1",
+          "us-east-2",
+          "us-west-2"
+        ]
+      },
+      "mistral.magistral-small-2509": {
+        "regions": [
+          "ap-northeast-1",
+          "ap-south-1",
+          "ap-southeast-2",
+          "eu-west-1",
+          "eu-west-2",
+          "sa-east-1",
+          "us-east-1",
+          "us-east-2",
+          "us-west-2"
+        ]
+      },
+      "mistral.ministral-3-3b-instruct": {
+        "regions": [
+          "ap-northeast-1",
+          "ap-south-1",
+          "ap-southeast-2",
+          "eu-west-1",
+          "eu-west-2",
+          "sa-east-1",
+          "us-east-1",
+          "us-east-2",
+          "us-west-2"
+        ]
+      },
       "mistral.mistral-large-3-675b-instruct": {
         "regions": [
           "ap-northeast-1",
@@ -1396,46 +1290,7 @@
           "us-west-2"
         ]
       },
-      "mistral.ministral-3-8b-instruct": {
-        "regions": [
-          "ap-northeast-1",
-          "ap-south-1",
-          "ap-southeast-2",
-          "eu-west-1",
-          "eu-west-2",
-          "sa-east-1",
-          "us-east-1",
-          "us-east-2",
-          "us-west-2"
-        ]
-      },
       "mistral.voxtral-small-24b-2507": {
-        "regions": [
-          "ap-northeast-1",
-          "ap-south-1",
-          "ap-southeast-2",
-          "eu-west-1",
-          "eu-west-2",
-          "sa-east-1",
-          "us-east-1",
-          "us-east-2",
-          "us-west-2"
-        ]
-      },
-      "mistral.magistral-small-2509": {
-        "regions": [
-          "ap-northeast-1",
-          "ap-south-1",
-          "ap-southeast-2",
-          "eu-west-1",
-          "eu-west-2",
-          "sa-east-1",
-          "us-east-1",
-          "us-east-2",
-          "us-west-2"
-        ]
-      },
-      "mistral.ministral-3-3b-instruct": {
         "regions": [
           "ap-northeast-1",
           "ap-south-1",
@@ -1508,8 +1363,36 @@
         ]
       }
     },
-    "Google": {
-      "google.gemma-3-12b-it": {
+    "MiniMax": {
+      "minimax.minimax-m2.5": {
+        "regions": [
+          "ap-northeast-1",
+          "ap-south-1",
+          "ap-southeast-2",
+          "eu-central-1",
+          "eu-west-1",
+          "eu-west-2",
+          "sa-east-1",
+          "us-east-1",
+          "us-east-2",
+          "us-west-2"
+        ]
+      },
+      "minimax.minimax-m2.1": {
+        "regions": [
+          "ap-northeast-1",
+          "ap-south-1",
+          "ap-southeast-2",
+          "eu-central-1",
+          "eu-west-1",
+          "eu-west-2",
+          "sa-east-1",
+          "us-east-1",
+          "us-east-2",
+          "us-west-2"
+        ]
+      },
+      "minimax.minimax-m2": {
         "regions": [
           "ap-northeast-1",
           "ap-south-1",
@@ -1521,8 +1404,10 @@
           "us-east-2",
           "us-west-2"
         ]
-      },
-      "google.gemma-3-4b-it": {
+      }
+    },
+    "Google": {
+      "google.gemma-3-12b-it": {
         "regions": [
           "ap-northeast-1",
           "ap-south-1",
@@ -1547,6 +1432,71 @@
           "us-east-2",
           "us-west-2"
         ]
+      },
+      "google.gemma-3-4b-it": {
+        "regions": [
+          "ap-northeast-1",
+          "ap-south-1",
+          "ap-southeast-2",
+          "eu-west-1",
+          "eu-west-2",
+          "sa-east-1",
+          "us-east-1",
+          "us-east-2",
+          "us-west-2"
+        ]
+      }
+    },
+    "TwelveLabs": {
+      "twelvelabs.pegasus-1-2-v1:0": {
+        "regions": [
+          "ap-northeast-1",
+          "ap-northeast-2",
+          "ap-south-1",
+          "ap-southeast-1",
+          "ap-southeast-2",
+          "ca-central-1",
+          "eu-central-1",
+          "eu-west-1",
+          "eu-west-2",
+          "eu-west-3",
+          "sa-east-1",
+          "us-east-1",
+          "us-east-2",
+          "us-west-2"
+        ]
+      },
+      "twelvelabs.pegasus-1-5-v1:0": {
+        "regions": [
+          "ap-northeast-1",
+          "ap-northeast-2",
+          "ap-south-1",
+          "ap-southeast-1",
+          "ap-southeast-2",
+          "ca-central-1",
+          "eu-central-1",
+          "eu-west-1",
+          "eu-west-2",
+          "eu-west-3",
+          "sa-east-1",
+          "us-east-1",
+          "us-east-2",
+          "us-west-2"
+        ]
+      },
+      "twelvelabs.marengo-embed-3-0-v1:0": {
+        "regions": [
+          "ap-northeast-2",
+          "eu-west-1",
+          "us-east-1"
+        ]
+      },
+      "twelvelabs.marengo-embed-2-7-v1:0": {
+        "regions": [
+          "ap-northeast-2",
+          "eu-west-1",
+          "us-east-1"
+        ]
       }
     },
     "Writer": {
@@ -1566,6 +1516,64 @@
       },
       "writer.palmyra-vision-7b": {
         "regions": [
+          "us-east-1",
+          "us-east-2",
+          "us-west-2"
+        ]
+      }
+    },
+    "Z.AI": {
+      "zai.glm-4.7": {
+        "regions": [
+          "ap-northeast-1",
+          "ap-south-1",
+          "ap-southeast-2",
+          "eu-west-2",
+          "sa-east-1",
+          "us-east-1",
+          "us-east-2",
+          "us-west-2"
+        ]
+      },
+      "zai.glm-5.3": {
+        "regions": [
+          "ap-northeast-1",
+          "ap-northeast-2",
+          "ap-south-1",
+          "ap-southeast-1",
+          "ap-southeast-2",
+          "ca-central-1",
+          "eu-central-1",
+          "eu-west-1",
+          "eu-west-2",
+          "eu-west-3",
+          "sa-east-1",
+          "us-east-1",
+          "us-east-2",
+          "us-west-2"
+        ]
+      },
+      "zai.glm-4.7-flash": {
+        "regions": [
+          "ap-northeast-1",
+          "ap-south-1",
+          "ap-southeast-2",
+          "eu-central-1",
+          "eu-west-1",
+          "eu-west-2",
+          "sa-east-1",
+          "us-east-1",
+          "us-east-2",
+          "us-west-2"
+        ]
+      },
+      "zai.glm-5": {
+        "regions": [
+          "ap-northeast-1",
+          "ap-south-1",
+          "ap-southeast-2",
+          "eu-west-2",
+          "sa-east-1",
           "us-east-1",
           "us-east-2",
           "us-west-2"
