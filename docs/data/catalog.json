@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T21:36:54Z",
+ "generated_at": "2026-12-11T19:36:59Z",
  "models": {
   "amazon.nova-2-5-sonic": {
    "batch": false,
@@ -7277,6 +7277,73 @@
    "system_role": true,
    "videos": []
   },
+  "openai.gpt-6.3-astra": {
+   "batch": false,
+   "converse": true,
+   "count_tokens": false,
+   "customization": [],
+   "default_max_tokens": null,
+   "documents": [],
+   "eol": null,
+   "extended": null,
+   "family": "GPT-6",
+   "guardrails": true,
+   "images": [
+    "jpeg",
+    "png",
+    "gif",
+    "webp"
+   ],
+   "input": [
+    "TEXT",
+    "IMAGE"
+   ],
+   "legacy": null,
+   "max_tokens": 130000,
+   "name": "GPT-6.3 Astra",
+   "no_sampling": true,
+   "openai_chat": true,
+   "openai_responses": true,
+   "output": [
+    "TEXT"
+   ],
+   "profiles": [
+    "us.openai.gpt-6.3-astra",
+    "global.openai.gpt-6.3-astra"
+   ],
+   "prompt_caching": true,
+   "provider": "OpenAI",
+   "reasoning_field": "reasoning_config",
+   "reasoning_levels": [
+    "low",
+    "medium",
+    "high",
+    "xhigh",
+    "max"
+   ],
+   "regions": {
+    "ca-central-1": [
+     "INFERENCE_PROFILE"
+    ],
+    "us-east-1": [
+     "INFERENCE_PROFILE"
+    ],
+    "us-east-2": [
+     "INFERENCE_PROFILE"
+    ],
+    "us-west-1": [
+     "INFERENCE_PROFILE"
+    ],
+    "us-west-2": [
+     "INFERENCE_PROFILE"
+    ]
+   },
+   "released": "2026-12-10T10:00:00Z",
+   "status": "ACTIVE",
+   "streaming": true,
+   "system_role": true,
+   "videos": []
+  },
   "openai.gpt-oss-120b-1:0": {
    "batch": true,
    "converse": true,
@@ -11868,6 +11935,27 @@
     "us-west-2"
    ]
   },
+  "global.openai.gpt-6.3-astra": {
+   "from": [
+    "us-east-1",
+    "us-east-2",
+    "us-west-1",
+    "us-west-2",
+    "ca-central-1"
+   ],
+   "models": [
+    "openai.gpt-6.3-astra"
+   ],
+   "name": "Global OpenAI GPT-6.3 Astra",
+   "scope": "global",
+   "to": [
+    "ca-central-1",
+    "us-east-1",
+    "us-east-2",
+    "us-west-1",
+    "us-west-2"
+   ]
+  },
   "global.twelvelabs.pegasus-1-2-v1:0": {
    "from": [
     "us-east-1",
@@ -13220,6 +13308,27 @@
     "openai.gpt-6.2-sol"
    ],
    "name": "US OpenAI GPT-6.2 Sol",
+   "scope": "us",
+   "to": [
+    "ca-central-1",
+    "us-east-1",
+    "us-east-2",
+    "us-west-1",
+    "us-west-2"
+   ]
+  },
+  "us.openai.gpt-6.3-astra": {
+   "from": [
+    "us-east-1",
+    "us-east-2",
+    "us-west-1",
+    "us-west-2",
+    "ca-central-1"
+   ],
+   "models": [
+    "openai.gpt-6.3-astra"
+   ],
+   "name": "US OpenAI GPT-6.3 Astra",
    "scope": "us",
    "to": [
     "ca-central-1",
