@@ -1,6 +1,6 @@
 {
 "baseline": "2026-01-26T13:20Z",
-"last_commit": "59ee4bfc8835d3382e556ffb8f394b99c510b044",
+"last_commit": "bdea39462dd62a9b0e9aaa21c419be46977605bc",
 "events": [
 {
 "t": "2026-02-03T03:10Z",
@@ -3448,6 +3448,15 @@
 "eu-west-2",
 "eu-west-3",
 "sa-east-1"
+],
+"removed": []
+},
+{
+"t": "2026-12-11T23:11Z",
+"model": "openai.gpt-6.3-astra",
+"provider": "OpenAI",
+"added": [
+"ap-south-1"
 ],
 "removed": []
 }
