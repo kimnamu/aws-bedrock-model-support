@@ -1,6 +1,42 @@
 {
- "generated_at": "2026-12-12T14:36:16Z",
+ "generated_at": "2026-12-12T16:35:01Z",
  "models": {
+  "amazon.ergo-1.0": {
+   "batch": false,
+   "converse": false,
+   "count_tokens": false,
+   "customization": [],
+   "default_max_tokens": null,
+   "documents": [],
+   "eol": null,
+   "extended": null,
+   "family": null,
+   "guardrails": false,
+   "images": [],
+   "input": [],
+   "legacy": null,
+   "max_tokens": null,
+   "name": "Ergo 1.0",
+   "no_sampling": false,
+   "openai_chat": false,
+   "openai_responses": false,
+   "output": [],
+   "profile_only": true,
+   "profiles": [
+    "us.amazon.ergo-1.0",
+    "global.amazon.ergo-1.0"
+   ],
+   "prompt_caching": false,
+   "provider": "Amazon",
+   "reasoning_field": null,
+   "reasoning_levels": [],
+   "regions": {},
+   "released": null,
+   "status": null,
+   "streaming": false,
+   "system_role": null,
+   "videos": []
+  },
   "amazon.nova-2-5-sonic": {
    "batch": false,
    "converse": false,
@@ -103,6 +139,9 @@
      "INFERENCE_PROFILE"
     ],
     "ap-south-1": [
+     "INFERENCE_PROFILE"
+    ],
+    "ap-southeast-1": [
      "INFERENCE_PROFILE"
     ],
     "ap-southeast-2": [
@@ -354,6 +393,9 @@
     "ap-south-1": [
      "INFERENCE_PROFILE"
     ],
+    "ap-southeast-1": [
+     "INFERENCE_PROFILE"
+    ],
     "ap-southeast-2": [
      "INFERENCE_PROFILE",
      "ON_DEMAND"
@@ -527,6 +569,9 @@
     "ap-south-1": [
      "INFERENCE_PROFILE"
     ],
+    "ap-southeast-1": [
+     "INFERENCE_PROFILE"
+    ],
     "ap-southeast-2": [
      "INFERENCE_PROFILE",
      "ON_DEMAND"
@@ -695,6 +740,9 @@
      "INFERENCE_PROFILE"
     ],
     "ap-south-1": [
+     "INFERENCE_PROFILE"
+    ],
+    "ap-southeast-1": [
      "INFERENCE_PROFILE"
     ],
     "ap-southeast-2": [
@@ -1364,6 +1412,9 @@
     "ap-south-1": [
      "INFERENCE_PROFILE"
     ],
+    "ap-southeast-1": [
+     "INFERENCE_PROFILE"
+    ],
     "ap-southeast-2": [
      "INFERENCE_PROFILE"
     ],
@@ -1464,6 +1515,9 @@
      "INFERENCE_PROFILE"
     ],
     "ap-south-1": [
+     "INFERENCE_PROFILE"
+    ],
+    "ap-southeast-1": [
      "INFERENCE_PROFILE"
     ],
     "ap-southeast-2": [
@@ -1568,6 +1622,9 @@
     "ap-south-1": [
      "INFERENCE_PROFILE"
     ],
+    "ap-southeast-1": [
+     "INFERENCE_PROFILE"
+    ],
     "ap-southeast-2": [
      "INFERENCE_PROFILE"
     ],
@@ -1666,6 +1723,9 @@
      "INFERENCE_PROFILE"
     ],
     "ap-south-1": [
+     "INFERENCE_PROFILE"
+    ],
+    "ap-southeast-1": [
      "INFERENCE_PROFILE"
     ],
     "ap-southeast-2": [
@@ -1772,6 +1832,9 @@
      "INFERENCE_PROFILE"
     ],
     "ap-south-1": [
+     "INFERENCE_PROFILE"
+    ],
+    "ap-southeast-1": [
      "INFERENCE_PROFILE"
     ],
     "ap-southeast-2": [
@@ -1927,6 +1990,9 @@
     "ap-south-1": [
      "INFERENCE_PROFILE"
     ],
+    "ap-southeast-1": [
+     "INFERENCE_PROFILE"
+    ],
     "ap-southeast-2": [
      "INFERENCE_PROFILE"
     ],
@@ -2023,6 +2089,9 @@
      "INFERENCE_PROFILE"
     ],
     "ap-south-1": [
+     "INFERENCE_PROFILE"
+    ],
+    "ap-southeast-1": [
      "INFERENCE_PROFILE"
     ],
     "ap-southeast-2": [
@@ -2125,6 +2194,9 @@
     "ap-south-1": [
      "INFERENCE_PROFILE"
     ],
+    "ap-southeast-1": [
+     "INFERENCE_PROFILE"
+    ],
     "ap-southeast-2": [
      "INFERENCE_PROFILE"
     ],
@@ -2222,6 +2294,9 @@
      "INFERENCE_PROFILE"
     ],
     "ap-south-1": [
+     "INFERENCE_PROFILE"
+    ],
+    "ap-southeast-1": [
      "INFERENCE_PROFILE"
     ],
     "ap-southeast-2": [
@@ -2322,6 +2397,9 @@
      "INFERENCE_PROFILE"
     ],
     "ap-south-1": [
+     "INFERENCE_PROFILE"
+    ],
+    "ap-southeast-1": [
      "INFERENCE_PROFILE"
     ],
     "ap-southeast-2": [
@@ -2429,6 +2507,9 @@
     "ap-south-1": [
      "INFERENCE_PROFILE"
     ],
+    "ap-southeast-1": [
+     "INFERENCE_PROFILE"
+    ],
     "ap-southeast-2": [
      "INFERENCE_PROFILE"
     ],
@@ -2529,6 +2610,9 @@
     "ap-south-1": [
      "INFERENCE_PROFILE"
     ],
+    "ap-southeast-1": [
+     "INFERENCE_PROFILE"
+    ],
     "ap-southeast-2": [
      "INFERENCE_PROFILE"
     ],
@@ -2626,6 +2710,9 @@
      "INFERENCE_PROFILE"
     ],
     "ap-south-1": [
+     "INFERENCE_PROFILE"
+    ],
+    "ap-southeast-1": [
      "INFERENCE_PROFILE"
     ],
     "ap-southeast-2": [
@@ -2728,6 +2815,10 @@
     ],
     "ap-south-1": [
      "INFERENCE_PROFILE"
+    ],
+    "ap-southeast-1": [
+     "INFERENCE_PROFILE",
+     "ON_DEMAND"
     ],
     "ap-southeast-2": [
      "INFERENCE_PROFILE"
@@ -2836,6 +2927,9 @@
     "ap-south-1": [
      "INFERENCE_PROFILE"
     ],
+    "ap-southeast-1": [
+     "INFERENCE_PROFILE"
+    ],
     "ap-southeast-2": [
      "INFERENCE_PROFILE"
     ],
@@ -2912,6 +3006,9 @@
      "ON_DEMAND"
     ],
     "ap-south-1": [
+     "ON_DEMAND"
+    ],
+    "ap-southeast-1": [
      "ON_DEMAND"
     ],
     "ap-southeast-2": [
@@ -3032,6 +3129,9 @@
      "ON_DEMAND"
     ],
     "ap-south-1": [
+     "ON_DEMAND"
+    ],
+    "ap-southeast-1": [
      "ON_DEMAND"
     ],
     "ap-southeast-2": [
@@ -3165,6 +3265,9 @@
      "INFERENCE_PROFILE"
     ],
     "ap-south-1": [
+     "INFERENCE_PROFILE"
+    ],
+    "ap-southeast-1": [
      "INFERENCE_PROFILE"
     ],
     "ap-southeast-2": [
@@ -5553,6 +5656,9 @@
     "ap-south-1": [
      "INFERENCE_PROFILE"
     ],
+    "ap-southeast-1": [
+     "INFERENCE_PROFILE"
+    ],
     "ap-southeast-2": [
      "INFERENCE_PROFILE"
     ],
@@ -5651,6 +5757,9 @@
      "INFERENCE_PROFILE"
     ],
     "ap-south-1": [
+     "INFERENCE_PROFILE"
+    ],
+    "ap-southeast-1": [
      "INFERENCE_PROFILE"
     ],
     "ap-southeast-2": [
@@ -6017,6 +6126,9 @@
     "ap-south-1": [
      "INFERENCE_PROFILE"
     ],
+    "ap-southeast-1": [
+     "INFERENCE_PROFILE"
+    ],
     "ap-southeast-2": [
      "INFERENCE_PROFILE"
     ],
@@ -6115,6 +6227,9 @@
      "INFERENCE_PROFILE"
     ],
     "ap-south-1": [
+     "INFERENCE_PROFILE"
+    ],
+    "ap-southeast-1": [
      "INFERENCE_PROFILE"
     ],
     "ap-southeast-2": [
@@ -6219,6 +6334,9 @@
     "ap-south-1": [
      "INFERENCE_PROFILE"
     ],
+    "ap-southeast-1": [
+     "INFERENCE_PROFILE"
+    ],
     "ap-southeast-2": [
      "INFERENCE_PROFILE"
     ],
@@ -6318,6 +6436,9 @@
      "INFERENCE_PROFILE"
     ],
     "ap-south-1": [
+     "INFERENCE_PROFILE"
+    ],
+    "ap-southeast-1": [
      "INFERENCE_PROFILE"
     ],
     "ap-southeast-2": [
@@ -6422,6 +6543,9 @@
     "ap-south-1": [
      "INFERENCE_PROFILE"
     ],
+    "ap-southeast-1": [
+     "INFERENCE_PROFILE"
+    ],
     "ap-southeast-2": [
      "INFERENCE_PROFILE"
     ],
@@ -6520,6 +6644,9 @@
      "INFERENCE_PROFILE"
     ],
     "ap-south-1": [
+     "INFERENCE_PROFILE"
+    ],
+    "ap-southeast-1": [
      "INFERENCE_PROFILE"
     ],
     "ap-southeast-2": [
@@ -6623,6 +6750,9 @@
     "ap-south-1": [
      "INFERENCE_PROFILE"
     ],
+    "ap-southeast-1": [
+     "INFERENCE_PROFILE"
+    ],
     "ap-southeast-2": [
      "INFERENCE_PROFILE"
     ],
@@ -6724,6 +6854,9 @@
     "ap-south-1": [
      "INFERENCE_PROFILE"
     ],
+    "ap-southeast-1": [
+     "INFERENCE_PROFILE"
+    ],
     "ap-southeast-2": [
      "INFERENCE_PROFILE"
     ],
@@ -6822,6 +6955,9 @@
      "INFERENCE_PROFILE"
     ],
     "ap-south-1": [
+     "INFERENCE_PROFILE"
+    ],
+    "ap-southeast-1": [
      "INFERENCE_PROFILE"
     ],
     "ap-southeast-2": [
@@ -6925,6 +7061,9 @@
     "ap-south-1": [
      "INFERENCE_PROFILE"
     ],
+    "ap-southeast-1": [
+     "INFERENCE_PROFILE"
+    ],
     "ap-southeast-2": [
      "INFERENCE_PROFILE"
     ],
@@ -7023,6 +7162,9 @@
      "INFERENCE_PROFILE"
     ],
     "ap-south-1": [
+     "INFERENCE_PROFILE"
+    ],
+    "ap-southeast-1": [
      "INFERENCE_PROFILE"
     ],
     "ap-southeast-2": [
@@ -7125,6 +7267,9 @@
     "ap-south-1": [
      "INFERENCE_PROFILE"
     ],
+    "ap-southeast-1": [
+     "INFERENCE_PROFILE"
+    ],
     "ap-southeast-2": [
      "INFERENCE_PROFILE"
     ],
@@ -7223,6 +7368,9 @@
      "INFERENCE_PROFILE"
     ],
     "ap-south-1": [
+     "INFERENCE_PROFILE"
+    ],
+    "ap-southeast-1": [
      "INFERENCE_PROFILE"
     ],
     "ap-southeast-2": [
@@ -8874,6 +9022,9 @@
     "ap-south-1": [
      "INFERENCE_PROFILE"
     ],
+    "ap-southeast-1": [
+     "INFERENCE_PROFILE"
+    ],
     "ap-southeast-2": [
      "INFERENCE_PROFILE"
     ],
@@ -8962,6 +9113,9 @@
      "INFERENCE_PROFILE"
     ],
     "ap-south-1": [
+     "INFERENCE_PROFILE"
+    ],
+    "ap-southeast-1": [
      "INFERENCE_PROFILE"
     ],
     "ap-southeast-2": [
@@ -9216,6 +9370,9 @@
     "ap-south-1": [
      "INFERENCE_PROFILE"
     ],
+    "ap-southeast-1": [
+     "INFERENCE_PROFILE"
+    ],
     "ap-southeast-2": [
      "INFERENCE_PROFILE"
     ],
@@ -9313,6 +9470,9 @@
      "INFERENCE_PROFILE"
     ],
     "ap-south-1": [
+     "INFERENCE_PROFILE"
+    ],
+    "ap-southeast-1": [
      "INFERENCE_PROFILE"
     ],
     "ap-southeast-2": [
@@ -9605,6 +9765,9 @@
     "ap-south-1": [
      "INFERENCE_PROFILE"
     ],
+    "ap-southeast-1": [
+     "INFERENCE_PROFILE"
+    ],
     "ap-southeast-2": [
      "INFERENCE_PROFILE"
     ],
@@ -9647,6 +9810,42 @@
    "streaming": true,
    "system_role": true,
    "videos": []
+  },
+  "zai.glm-5.4": {
+   "batch": false,
+   "converse": false,
+   "count_tokens": false,
+   "customization": [],
+   "default_max_tokens": null,
+   "documents": [],
+   "eol": null,
+   "extended": null,
+   "family": null,
+   "guardrails": false,
+   "images": [],
+   "input": [],
+   "legacy": null,
+   "max_tokens": null,
+   "name": "GLM 5.4",
+   "no_sampling": false,
+   "openai_chat": false,
+   "openai_responses": false,
+   "output": [],
+   "profile_only": true,
+   "profiles": [
+    "us.zai.glm-5.4",
+    "global.zai.glm-5.4"
+   ],
+   "prompt_caching": false,
+   "provider": "Z.AI",
+   "reasoning_field": null,
+   "reasoning_levels": [],
+   "regions": {},
+   "released": null,
+   "status": null,
+   "streaming": false,
+   "system_role": null,
+   "videos": []
   }
  },
  "profiles": {
@@ -9655,6 +9854,7 @@
     "ap-northeast-1",
     "ap-northeast-2",
     "ap-south-1",
+    "ap-southeast-1",
     "ap-southeast-2"
    ],
    "models": [
@@ -9669,13 +9869,56 @@
     "ap-south-1",
     "ap-southeast-1",
     "ap-southeast-2"
-   ]
+   ],
+   "to_by_from": {
+    "ap-northeast-1": [
+     "ap-northeast-1",
+     "ap-northeast-2",
+     "ap-northeast-3",
+     "ap-south-1",
+     "ap-southeast-1",
+     "ap-southeast-2"
+    ],
+    "ap-northeast-2": [
+     "ap-northeast-1",
+     "ap-northeast-2",
+     "ap-northeast-3",
+     "ap-south-1",
+     "ap-southeast-1",
+     "ap-southeast-2"
+    ],
+    "ap-south-1": [
+     "ap-northeast-1",
+     "ap-northeast-2",
+     "ap-northeast-3",
+     "ap-south-1",
+     "ap-southeast-1",
+     "ap-southeast-2"
+    ],
+    "ap-southeast-1": [
+     "ap-northeast-1",
+     "ap-northeast-2",
+     "ap-northeast-3",
+     "ap-south-1",
+     "ap-southeast-1",
+     "ap-southeast-2"
+    ],
+    "ap-southeast-2": [
+     "ap-northeast-1",
+     "ap-northeast-2",
+     "ap-northeast-3",
+     "ap-south-1",
+     "ap-southeast-1",
+     "ap-southeast-2"
+    ]
+   }
   },
   "apac.amazon.nova-micro-v1:0": {
    "from": [
     "ap-northeast-1",
     "ap-northeast-2",
     "ap-south-1",
+    "ap-southeast-1",
     "ap-southeast-2"
    ],
    "models": [
@@ -9690,13 +9933,56 @@
     "ap-south-1",
     "ap-southeast-1",
     "ap-southeast-2"
-   ]
+   ],
+   "to_by_from": {
+    "ap-northeast-1": [
+     "ap-northeast-1",
+     "ap-northeast-2",
+     "ap-northeast-3",
+     "ap-south-1",
+     "ap-southeast-1",
+     "ap-southeast-2"
+    ],
+    "ap-northeast-2": [
+     "ap-northeast-1",
+     "ap-northeast-2",
+     "ap-northeast-3",
+     "ap-south-1",
+     "ap-southeast-1",
+     "ap-southeast-2"
+    ],
+    "ap-south-1": [
+     "ap-northeast-1",
+     "ap-northeast-2",
+     "ap-northeast-3",
+     "ap-south-1",
+     "ap-southeast-1",
+     "ap-southeast-2"
+    ],
+    "ap-southeast-1": [
+     "ap-northeast-1",
+     "ap-northeast-2",
+     "ap-northeast-3",
+     "ap-south-1",
+     "ap-southeast-1",
+     "ap-southeast-2"
+    ],
+    "ap-southeast-2": [
+     "ap-northeast-1",
+     "ap-northeast-2",
+     "ap-northeast-3",
+     "ap-south-1",
+     "ap-southeast-1",
+     "ap-southeast-2"
+    ]
+   }
   },
   "apac.amazon.nova-pro-v1:0": {
    "from": [
     "ap-northeast-1",
     "ap-northeast-2",
     "ap-south-1",
+    "ap-southeast-1",
     "ap-southeast-2"
    ],
    "models": [
@@ -9711,7 +9997,49 @@
     "ap-south-1",
     "ap-southeast-1",
     "ap-southeast-2"
-   ]
+   ],
+   "to_by_from": {
+    "ap-northeast-1": [
+     "ap-northeast-1",
+     "ap-northeast-2",
+     "ap-northeast-3",
+     "ap-south-1",
+     "ap-southeast-1",
+     "ap-southeast-2"
+    ],
+    "ap-northeast-2": [
+     "ap-northeast-1",
+     "ap-northeast-2",
+     "ap-northeast-3",
+     "ap-south-1",
+     "ap-southeast-1",
+     "ap-southeast-2"
+    ],
+    "ap-south-1": [
+     "ap-northeast-1",
+     "ap-northeast-2",
+     "ap-northeast-3",
+     "ap-south-1",
+     "ap-southeast-1",
+     "ap-southeast-2"
+    ],
+    "ap-southeast-1": [
+     "ap-northeast-1",
+     "ap-northeast-2",
+     "ap-northeast-3",
+     "ap-south-1",
+     "ap-southeast-1",
+     "ap-southeast-2"
+    ],
+    "ap-southeast-2": [
+     "ap-northeast-1",
+     "ap-northeast-2",
+     "ap-northeast-3",
+     "ap-south-1",
+     "ap-southeast-1",
+     "ap-southeast-2"
+    ]
+   }
   },
   "apac.twelvelabs.marengo-embed-2-7-v1:0": {
    "from": [
@@ -9732,7 +10060,20 @@
     "ap-southeast-2",
     "ap-southeast-3",
     "ap-southeast-4"
-   ]
+   ],
+   "to_by_from": {
+    "ap-northeast-2": [
+     "ap-northeast-1",
+     "ap-northeast-2",
+     "ap-northeast-3",
+     "ap-south-1",
+     "ap-south-2",
+     "ap-southeast-1",
+     "ap-southeast-2",
+     "ap-southeast-3",
+     "ap-southeast-4"
+    ]
+   }
   },
   "apac.twelvelabs.pegasus-1-2-v1:0": {
    "from": [
@@ -9752,7 +10093,19 @@
     "ap-southeast-1",
     "ap-southeast-2",
     "ap-southeast-4"
-   ]
+   ],
+   "to_by_from": {
+    "ap-northeast-2": [
+     "ap-northeast-1",
+     "ap-northeast-2",
+     "ap-northeast-3",
+     "ap-south-1",
+     "ap-south-2",
+     "ap-southeast-1",
+     "ap-southeast-2",
+     "ap-southeast-4"
+    ]
+   }
   },
   "au.anthropic.claude-haiku-4-5-20251001-v1:0": {
    "from": [
@@ -9766,7 +10119,13 @@
    "to": [
     "ap-southeast-2",
     "ap-southeast-4"
-   ]
+   ],
+   "to_by_from": {
+    "ap-southeast-2": [
+     "ap-southeast-2",
+     "ap-southeast-4"
+    ]
+   }
   },
   "au.anthropic.claude-haiku-5-5": {
    "from": [
@@ -9780,7 +10139,13 @@
    "to": [
     "ap-southeast-2",
     "ap-southeast-4"
-   ]
+   ],
+   "to_by_from": {
+    "ap-southeast-2": [
+     "ap-southeast-2",
+     "ap-southeast-4"
+    ]
+   }
   },
   "au.anthropic.claude-opus-4-6-v1": {
    "from": [
@@ -9794,7 +10159,13 @@
    "to": [
     "ap-southeast-2",
     "ap-southeast-4"
-   ]
+   ],
+   "to_by_from": {
+    "ap-southeast-2": [
+     "ap-southeast-2",
+     "ap-southeast-4"
+    ]
+   }
   },
   "au.anthropic.claude-opus-4-7": {
    "from": [
@@ -9808,7 +10179,13 @@
    "to": [
     "ap-southeast-2",
     "ap-southeast-4"
-   ]
+   ],
+   "to_by_from": {
+    "ap-southeast-2": [
+     "ap-southeast-2",
+     "ap-southeast-4"
+    ]
+   }
   },
   "au.anthropic.claude-opus-4-8": {
    "from": [
@@ -9822,7 +10199,13 @@
    "to": [
     "ap-southeast-2",
     "ap-southeast-4"
-   ]
+   ],
+   "to_by_from": {
+    "ap-southeast-2": [
+     "ap-southeast-2",
+     "ap-southeast-4"
+    ]
+   }
   },
   "au.anthropic.claude-opus-5": {
    "from": [
@@ -9836,7 +10219,13 @@
    "to": [
     "ap-southeast-2",
     "ap-southeast-4"
-   ]
+   ],
+   "to_by_from": {
+    "ap-southeast-2": [
+     "ap-southeast-2",
+     "ap-southeast-4"
+    ]
+   }
   },
   "au.anthropic.claude-opus-5-5": {
    "from": [
@@ -9850,7 +10239,13 @@
    "to": [
     "ap-southeast-2",
     "ap-southeast-4"
-   ]
+   ],
+   "to_by_from": {
+    "ap-southeast-2": [
+     "ap-southeast-2",
+     "ap-southeast-4"
+    ]
+   }
   },
   "au.anthropic.claude-sonnet-4-5-20250929-v1:0": {
    "from": [
@@ -9864,7 +10259,13 @@
    "to": [
     "ap-southeast-2",
     "ap-southeast-4"
-   ]
+   ],
+   "to_by_from": {
+    "ap-southeast-2": [
+     "ap-southeast-2",
+     "ap-southeast-4"
+    ]
+   }
   },
   "au.anthropic.claude-sonnet-4-6": {
    "from": [
@@ -9878,7 +10279,13 @@
    "to": [
     "ap-southeast-2",
     "ap-southeast-4"
-   ]
+   ],
+   "to_by_from": {
+    "ap-southeast-2": [
+     "ap-southeast-2",
+     "ap-southeast-4"
+    ]
+   }
   },
   "au.anthropic.claude-sonnet-5": {
    "from": [
@@ -9892,7 +10299,13 @@
    "to": [
     "ap-southeast-2",
     "ap-southeast-4"
-   ]
+   ],
+   "to_by_from": {
+    "ap-southeast-2": [
+     "ap-southeast-2",
+     "ap-southeast-4"
+    ]
+   }
   },
   "au.anthropic.claude-sonnet-5-5": {
    "from": [
@@ -9906,7 +10319,13 @@
    "to": [
     "ap-southeast-2",
     "ap-southeast-4"
-   ]
+   ],
+   "to_by_from": {
+    "ap-southeast-2": [
+     "ap-southeast-2",
+     "ap-southeast-4"
+    ]
+   }
   },
   "ca.amazon.nova-lite-v1:0": {
    "from": [
@@ -9920,7 +10339,13 @@
    "to": [
     "ca-central-1",
     "ca-west-1"
-   ]
+   ],
+   "to_by_from": {
+    "ca-central-1": [
+     "ca-central-1",
+     "ca-west-1"
+    ]
+   }
   },
   "ca.anthropic.claude-haiku-5-5": {
    "from": [
@@ -9934,7 +10359,13 @@
    "to": [
     "ca-central-1",
     "ca-west-1"
-   ]
+   ],
+   "to_by_from": {
+    "ca-central-1": [
+     "ca-central-1",
+     "ca-west-1"
+    ]
+   }
   },
   "ca.anthropic.claude-sonnet-5-5": {
    "from": [
@@ -9948,7 +10379,13 @@
    "to": [
     "ca-central-1",
     "ca-west-1"
-   ]
+   ],
+   "to_by_from": {
+    "ca-central-1": [
+     "ca-central-1",
+     "ca-west-1"
+    ]
+   }
   },
   "eu.amazon.nova-2-lite-v1:0": {
    "from": [
@@ -9969,7 +10406,41 @@
     "eu-south-2",
     "eu-west-1",
     "eu-west-3"
-   ]
+   ],
+   "to_by_from": {
+    "eu-central-1": [
+     "eu-central-1",
+     "eu-north-1",
+     "eu-south-1",
+     "eu-south-2",
+     "eu-west-1",
+     "eu-west-3"
+    ],
+    "eu-north-1": [
+     "eu-central-1",
+     "eu-north-1",
+     "eu-south-1",
+     "eu-south-2",
+     "eu-west-1",
+     "eu-west-3"
+    ],
+    "eu-west-1": [
+     "eu-central-1",
+     "eu-north-1",
+     "eu-south-1",
+     "eu-south-2",
+     "eu-west-1",
+     "eu-west-3"
+    ],
+    "eu-west-3": [
+     "eu-central-1",
+     "eu-north-1",
+     "eu-south-1",
+     "eu-south-2",
+     "eu-west-1",
+     "eu-west-3"
+    ]
+   }
   },
   "eu.amazon.nova-lite-v1:0": {
    "from": [
@@ -9988,7 +10459,33 @@
     "eu-north-1",
     "eu-west-1",
     "eu-west-3"
-   ]
+   ],
+   "to_by_from": {
+    "eu-central-1": [
+     "eu-central-1",
+     "eu-north-1",
+     "eu-west-1",
+     "eu-west-3"
+    ],
+    "eu-north-1": [
+     "eu-central-1",
+     "eu-north-1",
+     "eu-west-1",
+     "eu-west-3"
+    ],
+    "eu-west-1": [
+     "eu-central-1",
+     "eu-north-1",
+     "eu-west-1",
+     "eu-west-3"
+    ],
+    "eu-west-3": [
+     "eu-central-1",
+     "eu-north-1",
+     "eu-west-1",
+     "eu-west-3"
+    ]
+   }
   },
   "eu.amazon.nova-micro-v1:0": {
    "from": [
@@ -10007,7 +10504,33 @@
     "eu-north-1",
     "eu-west-1",
     "eu-west-3"
-   ]
+   ],
+   "to_by_from": {
+    "eu-central-1": [
+     "eu-central-1",
+     "eu-north-1",
+     "eu-west-1",
+     "eu-west-3"
+    ],
+    "eu-north-1": [
+     "eu-central-1",
+     "eu-north-1",
+     "eu-west-1",
+     "eu-west-3"
+    ],
+    "eu-west-1": [
+     "eu-central-1",
+     "eu-north-1",
+     "eu-west-1",
+     "eu-west-3"
+    ],
+    "eu-west-3": [
+     "eu-central-1",
+     "eu-north-1",
+     "eu-west-1",
+     "eu-west-3"
+    ]
+   }
   },
   "eu.amazon.nova-pro-v1:0": {
    "from": [
@@ -10026,7 +10549,33 @@
     "eu-north-1",
     "eu-west-1",
     "eu-west-3"
-   ]
+   ],
+   "to_by_from": {
+    "eu-central-1": [
+     "eu-central-1",
+     "eu-north-1",
+     "eu-west-1",
+     "eu-west-3"
+    ],
+    "eu-north-1": [
+     "eu-central-1",
+     "eu-north-1",
+     "eu-west-1",
+     "eu-west-3"
+    ],
+    "eu-west-1": [
+     "eu-central-1",
+     "eu-north-1",
+     "eu-west-1",
+     "eu-west-3"
+    ],
+    "eu-west-3": [
+     "eu-central-1",
+     "eu-north-1",
+     "eu-west-1",
+     "eu-west-3"
+    ]
+   }
   },
   "eu.anthropic.claude-haiku-4-5-20251001-v1:0": {
    "from": [
@@ -10049,7 +10598,50 @@
     "eu-west-1",
     "eu-west-2",
     "eu-west-3"
-   ]
+   ],
+   "to_by_from": {
+    "eu-central-1": [
+     "eu-central-1",
+     "eu-north-1",
+     "eu-south-1",
+     "eu-south-2",
+     "eu-west-1",
+     "eu-west-3"
+    ],
+    "eu-north-1": [
+     "eu-central-1",
+     "eu-north-1",
+     "eu-south-1",
+     "eu-south-2",
+     "eu-west-1",
+     "eu-west-3"
+    ],
+    "eu-west-1": [
+     "eu-central-1",
+     "eu-north-1",
+     "eu-south-1",
+     "eu-south-2",
+     "eu-west-1",
+     "eu-west-3"
+    ],
+    "eu-west-2": [
+     "eu-central-1",
+     "eu-north-1",
+     "eu-south-1",
+     "eu-south-2",
+     "eu-west-1",
+     "eu-west-2",
+     "eu-west-3"
+    ],
+    "eu-west-3": [
+     "eu-central-1",
+     "eu-north-1",
+     "eu-south-1",
+     "eu-south-2",
+     "eu-west-1",
+     "eu-west-3"
+    ]
+   }
   },
   "eu.anthropic.claude-haiku-5-5": {
    "from": [
@@ -10072,7 +10664,50 @@
     "eu-west-1",
     "eu-west-2",
     "eu-west-3"
-   ]
+   ],
+   "to_by_from": {
+    "eu-central-1": [
+     "eu-central-1",
+     "eu-north-1",
+     "eu-south-1",
+     "eu-south-2",
+     "eu-west-1",
+     "eu-west-3"
+    ],
+    "eu-north-1": [
+     "eu-central-1",
+     "eu-north-1",
+     "eu-south-1",
+     "eu-south-2",
+     "eu-west-1",
+     "eu-west-3"
+    ],
+    "eu-west-1": [
+     "eu-central-1",
+     "eu-north-1",
+     "eu-south-1",
+     "eu-south-2",
+     "eu-west-1",
+     "eu-west-3"
+    ],
+    "eu-west-2": [
+     "eu-central-1",
+     "eu-north-1",
+     "eu-south-1",
+     "eu-south-2",
+     "eu-west-1",
+     "eu-west-2",
+     "eu-west-3"
+    ],
+    "eu-west-3": [
+     "eu-central-1",
+     "eu-north-1",
+     "eu-south-1",
+     "eu-south-2",
+     "eu-west-1",
+     "eu-west-3"
+    ]
+   }
   },
   "eu.anthropic.claude-opus-4-5-20251101-v1:0": {
    "from": [
@@ -10095,7 +10730,50 @@
     "eu-west-1",
     "eu-west-2",
     "eu-west-3"
-   ]
+   ],
+   "to_by_from": {
+    "eu-central-1": [
+     "eu-central-1",
+     "eu-north-1",
+     "eu-south-1",
+     "eu-south-2",
+     "eu-west-1",
+     "eu-west-3"
+    ],
+    "eu-north-1": [
+     "eu-central-1",
+     "eu-north-1",
+     "eu-south-1",
+     "eu-south-2",
+     "eu-west-1",
+     "eu-west-3"
+    ],
+    "eu-west-1": [
+     "eu-central-1",
+     "eu-north-1",
+     "eu-south-1",
+     "eu-south-2",
+     "eu-west-1",
+     "eu-west-3"
+    ],
+    "eu-west-2": [
+     "eu-central-1",
+     "eu-north-1",
+     "eu-south-1",
+     "eu-south-2",
+     "eu-west-1",
+     "eu-west-2",
+     "eu-west-3"
+    ],
+    "eu-west-3": [
+     "eu-central-1",
+     "eu-north-1",
+     "eu-south-1",
+     "eu-south-2",
+     "eu-west-1",
+     "eu-west-3"
+    ]
+   }
   },
   "eu.anthropic.claude-opus-4-6-v1": {
    "from": [
@@ -10118,7 +10796,50 @@
     "eu-west-1",
     "eu-west-2",
     "eu-west-3"
-   ]
+   ],
+   "to_by_from": {
+    "eu-central-1": [
+     "eu-central-1",
+     "eu-north-1",
+     "eu-south-1",
+     "eu-south-2",
+     "eu-west-1",
+     "eu-west-3"
+    ],
+    "eu-north-1": [
+     "eu-central-1",
+     "eu-north-1",
+     "eu-south-1",
+     "eu-south-2",
+     "eu-west-1",
+     "eu-west-3"
+    ],
+    "eu-west-1": [
+     "eu-central-1",
+     "eu-north-1",
+     "eu-south-1",
+     "eu-south-2",
+     "eu-west-1",
+     "eu-west-3"
+    ],
+    "eu-west-2": [
+     "eu-central-1",
+     "eu-north-1",
+     "eu-south-1",
+     "eu-south-2",
+     "eu-west-1",
+     "eu-west-2",
+     "eu-west-3"
+    ],
+    "eu-west-3": [
+     "eu-central-1",
+     "eu-north-1",
+     "eu-south-1",
+     "eu-south-2",
+     "eu-west-1",
+     "eu-west-3"
+    ]
+   }
   },
   "eu.anthropic.claude-opus-4-7": {
    "from": [
@@ -10141,7 +10862,50 @@
     "eu-west-1",
     "eu-west-2",
     "eu-west-3"
-   ]
+   ],
+   "to_by_from": {
+    "eu-central-1": [
+     "eu-central-1",
+     "eu-north-1",
+     "eu-south-1",
+     "eu-south-2",
+     "eu-west-1",
+     "eu-west-3"
+    ],
+    "eu-north-1": [
+     "eu-central-1",
+     "eu-north-1",
+     "eu-south-1",
+     "eu-south-2",
+     "eu-west-1",
+     "eu-west-3"
+    ],
+    "eu-west-1": [
+     "eu-central-1",
+     "eu-north-1",
+     "eu-south-1",
+     "eu-south-2",
+     "eu-west-1",
+     "eu-west-3"
+    ],
+    "eu-west-2": [
+     "eu-central-1",
+     "eu-north-1",
+     "eu-south-1",
+     "eu-south-2",
+     "eu-west-1",
+     "eu-west-2",
+     "eu-west-3"
+    ],
+    "eu-west-3": [
+     "eu-central-1",
+     "eu-north-1",
+     "eu-south-1",
+     "eu-south-2",
+     "eu-west-1",
+     "eu-west-3"
+    ]
+   }
   },
   "eu.anthropic.claude-opus-4-8": {
    "from": [
@@ -10164,7 +10928,50 @@
     "eu-west-1",
     "eu-west-2",
     "eu-west-3"
-   ]
+   ],
+   "to_by_from": {
+    "eu-central-1": [
+     "eu-central-1",
+     "eu-north-1",
+     "eu-south-1",
+     "eu-south-2",
+     "eu-west-1",
+     "eu-west-3"
+    ],
+    "eu-north-1": [
+     "eu-central-1",
+     "eu-north-1",
+     "eu-south-1",
+     "eu-south-2",
+     "eu-west-1",
+     "eu-west-3"
+    ],
+    "eu-west-1": [
+     "eu-central-1",
+     "eu-north-1",
+     "eu-south-1",
+     "eu-south-2",
+     "eu-west-1",
+     "eu-west-3"
+    ],
+    "eu-west-2": [
+     "eu-central-1",
+     "eu-north-1",
+     "eu-south-1",
+     "eu-south-2",
+     "eu-west-1",
+     "eu-west-2",
+     "eu-west-3"
+    ],
+    "eu-west-3": [
+     "eu-central-1",
+     "eu-north-1",
+     "eu-south-1",
+     "eu-south-2",
+     "eu-west-1",
+     "eu-west-3"
+    ]
+   }
   },
   "eu.anthropic.claude-opus-5": {
    "from": [
@@ -10187,7 +10994,50 @@
     "eu-west-1",
     "eu-west-2",
     "eu-west-3"
-   ]
+   ],
+   "to_by_from": {
+    "eu-central-1": [
+     "eu-central-1",
+     "eu-north-1",
+     "eu-south-1",
+     "eu-south-2",
+     "eu-west-1",
+     "eu-west-3"
+    ],
+    "eu-north-1": [
+     "eu-central-1",
+     "eu-north-1",
+     "eu-south-1",
+     "eu-south-2",
+     "eu-west-1",
+     "eu-west-3"
+    ],
+    "eu-west-1": [
+     "eu-central-1",
+     "eu-north-1",
+     "eu-south-1",
+     "eu-south-2",
+     "eu-west-1",
+     "eu-west-3"
+    ],
+    "eu-west-2": [
+     "eu-central-1",
+     "eu-north-1",
+     "eu-south-1",
+     "eu-south-2",
+     "eu-west-1",
+     "eu-west-2",
+     "eu-west-3"
+    ],
+    "eu-west-3": [
+     "eu-central-1",
+     "eu-north-1",
+     "eu-south-1",
+     "eu-south-2",
+     "eu-west-1",
+     "eu-west-3"
+    ]
+   }
   },
   "eu.anthropic.claude-opus-5-5": {
    "from": [
@@ -10210,7 +11060,50 @@
     "eu-west-1",
     "eu-west-2",
     "eu-west-3"
-   ]
+   ],
+   "to_by_from": {
+    "eu-central-1": [
+     "eu-central-1",
+     "eu-north-1",
+     "eu-south-1",
+     "eu-south-2",
+     "eu-west-1",
+     "eu-west-3"
+    ],
+    "eu-north-1": [
+     "eu-central-1",
+     "eu-north-1",
+     "eu-south-1",
+     "eu-south-2",
+     "eu-west-1",
+     "eu-west-3"
+    ],
+    "eu-west-1": [
+     "eu-central-1",
+     "eu-north-1",
+     "eu-south-1",
+     "eu-south-2",
+     "eu-west-1",
+     "eu-west-3"
+    ],
+    "eu-west-2": [
+     "eu-central-1",
+     "eu-north-1",
+     "eu-south-1",
+     "eu-south-2",
+     "eu-west-1",
+     "eu-west-2",
+     "eu-west-3"
+    ],
+    "eu-west-3": [
+     "eu-central-1",
+     "eu-north-1",
+     "eu-south-1",
+     "eu-south-2",
+     "eu-west-1",
+     "eu-west-3"
+    ]
+   }
   },
   "eu.anthropic.claude-sonnet-4-5-20250929-v1:0": {
    "from": [
@@ -10233,7 +11126,50 @@
     "eu-west-1",
     "eu-west-2",
     "eu-west-3"
-   ]
+   ],
+   "to_by_from": {
+    "eu-central-1": [
+     "eu-central-1",
+     "eu-north-1",
+     "eu-south-1",
+     "eu-south-2",
+     "eu-west-1",
+     "eu-west-3"
+    ],
+    "eu-north-1": [
+     "eu-central-1",
+     "eu-north-1",
+     "eu-south-1",
+     "eu-south-2",
+     "eu-west-1",
+     "eu-west-3"
+    ],
+    "eu-west-1": [
+     "eu-central-1",
+     "eu-north-1",
+     "eu-south-1",
+     "eu-south-2",
+     "eu-west-1",
+     "eu-west-3"
+    ],
+    "eu-west-2": [
+     "eu-central-1",
+     "eu-north-1",
+     "eu-south-1",
+     "eu-south-2",
+     "eu-west-1",
+     "eu-west-2",
+     "eu-west-3"
+    ],
+    "eu-west-3": [
+     "eu-central-1",
+     "eu-north-1",
+     "eu-south-1",
+     "eu-south-2",
+     "eu-west-1",
+     "eu-west-3"
+    ]
+   }
   },
   "eu.anthropic.claude-sonnet-4-6": {
    "from": [
@@ -10256,7 +11192,50 @@
     "eu-west-1",
     "eu-west-2",
     "eu-west-3"
-   ]
+   ],
+   "to_by_from": {
+    "eu-central-1": [
+     "eu-central-1",
+     "eu-north-1",
+     "eu-south-1",
+     "eu-south-2",
+     "eu-west-1",
+     "eu-west-3"
+    ],
+    "eu-north-1": [
+     "eu-central-1",
+     "eu-north-1",
+     "eu-south-1",
+     "eu-south-2",
+     "eu-west-1",
+     "eu-west-3"
+    ],
+    "eu-west-1": [
+     "eu-central-1",
+     "eu-north-1",
+     "eu-south-1",
+     "eu-south-2",
+     "eu-west-1",
+     "eu-west-3"
+    ],
+    "eu-west-2": [
+     "eu-central-1",
+     "eu-north-1",
+     "eu-south-1",
+     "eu-south-2",
+     "eu-west-1",
+     "eu-west-2",
+     "eu-west-3"
+    ],
+    "eu-west-3": [
+     "eu-central-1",
+     "eu-north-1",
+     "eu-south-1",
+     "eu-south-2",
+     "eu-west-1",
+     "eu-west-3"
+    ]
+   }
   },
   "eu.anthropic.claude-sonnet-5": {
    "from": [
@@ -10279,7 +11258,50 @@
     "eu-west-1",
     "eu-west-2",
     "eu-west-3"
-   ]
+   ],
+   "to_by_from": {
+    "eu-central-1": [
+     "eu-central-1",
+     "eu-north-1",
+     "eu-south-1",
+     "eu-south-2",
+     "eu-west-1",
+     "eu-west-3"
+    ],
+    "eu-north-1": [
+     "eu-central-1",
+     "eu-north-1",
+     "eu-south-1",
+     "eu-south-2",
+     "eu-west-1",
+     "eu-west-3"
+    ],
+    "eu-west-1": [
+     "eu-central-1",
+     "eu-north-1",
+     "eu-south-1",
+     "eu-south-2",
+     "eu-west-1",
+     "eu-west-3"
+    ],
+    "eu-west-2": [
+     "eu-central-1",
+     "eu-north-1",
+     "eu-south-1",
+     "eu-south-2",
+     "eu-west-1",
+     "eu-west-2",
+     "eu-west-3"
+    ],
+    "eu-west-3": [
+     "eu-central-1",
+     "eu-north-1",
+     "eu-south-1",
+     "eu-south-2",
+     "eu-west-1",
+     "eu-west-3"
+    ]
+   }
   },
   "eu.anthropic.claude-sonnet-5-5": {
    "from": [
@@ -10302,7 +11324,50 @@
     "eu-west-1",
     "eu-west-2",
     "eu-west-3"
-   ]
+   ],
+   "to_by_from": {
+    "eu-central-1": [
+     "eu-central-1",
+     "eu-north-1",
+     "eu-south-1",
+     "eu-south-2",
+     "eu-west-1",
+     "eu-west-3"
+    ],
+    "eu-north-1": [
+     "eu-central-1",
+     "eu-north-1",
+     "eu-south-1",
+     "eu-south-2",
+     "eu-west-1",
+     "eu-west-3"
+    ],
+    "eu-west-1": [
+     "eu-central-1",
+     "eu-north-1",
+     "eu-south-1",
+     "eu-south-2",
+     "eu-west-1",
+     "eu-west-3"
+    ],
+    "eu-west-2": [
+     "eu-central-1",
+     "eu-north-1",
+     "eu-south-1",
+     "eu-south-2",
+     "eu-west-1",
+     "eu-west-2",
+     "eu-west-3"
+    ],
+    "eu-west-3": [
+     "eu-central-1",
+     "eu-north-1",
+     "eu-south-1",
+     "eu-south-2",
+     "eu-west-1",
+     "eu-west-3"
+    ]
+   }
   },
   "eu.cohere.embed-v4:0": {
    "from": [
@@ -10325,7 +11390,50 @@
     "eu-west-1",
     "eu-west-2",
     "eu-west-3"
-   ]
+   ],
+   "to_by_from": {
+    "eu-central-1": [
+     "eu-central-1",
+     "eu-north-1",
+     "eu-south-1",
+     "eu-south-2",
+     "eu-west-1",
+     "eu-west-3"
+    ],
+    "eu-north-1": [
+     "eu-central-1",
+     "eu-north-1",
+     "eu-south-1",
+     "eu-south-2",
+     "eu-west-1",
+     "eu-west-3"
+    ],
+    "eu-west-1": [
+     "eu-central-1",
+     "eu-north-1",
+     "eu-south-1",
+     "eu-south-2",
+     "eu-west-1",
+     "eu-west-3"
+    ],
+    "eu-west-2": [
+     "eu-central-1",
+     "eu-north-1",
+     "eu-south-1",
+     "eu-south-2",
+     "eu-west-1",
+     "eu-west-2",
+     "eu-west-3"
+    ],
+    "eu-west-3": [
+     "eu-central-1",
+     "eu-north-1",
+     "eu-south-1",
+     "eu-south-2",
+     "eu-west-1",
+     "eu-west-3"
+    ]
+   }
   },
   "eu.mistral.pixtral-large-2502-v1:0": {
    "from": [
@@ -10344,7 +11452,33 @@
     "eu-north-1",
     "eu-west-1",
     "eu-west-3"
-   ]
+   ],
+   "to_by_from": {
+    "eu-central-1": [
+     "eu-central-1",
+     "eu-north-1",
+     "eu-west-1",
+     "eu-west-3"
+    ],
+    "eu-north-1": [
+     "eu-central-1",
+     "eu-north-1",
+     "eu-west-1",
+     "eu-west-3"
+    ],
+    "eu-west-1": [
+     "eu-central-1",
+     "eu-north-1",
+     "eu-west-1",
+     "eu-west-3"
+    ],
+    "eu-west-3": [
+     "eu-central-1",
+     "eu-north-1",
+     "eu-west-1",
+     "eu-west-3"
+    ]
+   }
   },
   "eu.twelvelabs.marengo-embed-2-7-v1:0": {
    "from": [
@@ -10362,7 +11496,17 @@
     "eu-south-2",
     "eu-west-1",
     "eu-west-3"
-   ]
+   ],
+   "to_by_from": {
+    "eu-west-1": [
+     "eu-central-1",
+     "eu-north-1",
+     "eu-south-1",
+     "eu-south-2",
+     "eu-west-1",
+     "eu-west-3"
+    ]
+   }
   },
   "eu.twelvelabs.marengo-embed-3-0-v1:0": {
    "from": [
@@ -10380,7 +11524,17 @@
     "eu-south-2",
     "eu-west-1",
     "eu-west-3"
-   ]
+   ],
+   "to_by_from": {
+    "eu-west-1": [
+     "eu-central-1",
+     "eu-north-1",
+     "eu-south-1",
+     "eu-south-2",
+     "eu-west-1",
+     "eu-west-3"
+    ]
+   }
   },
   "eu.twelvelabs.pegasus-1-2-v1:0": {
    "from": [
@@ -10403,7 +11557,50 @@
     "eu-west-1",
     "eu-west-2",
     "eu-west-3"
-   ]
+   ],
+   "to_by_from": {
+    "eu-central-1": [
+     "eu-central-1",
+     "eu-north-1",
+     "eu-south-1",
+     "eu-south-2",
+     "eu-west-1",
+     "eu-west-3"
+    ],
+    "eu-north-1": [
+     "eu-central-1",
+     "eu-north-1",
+     "eu-south-1",
+     "eu-south-2",
+     "eu-west-1",
+     "eu-west-3"
+    ],
+    "eu-west-1": [
+     "eu-central-1",
+     "eu-north-1",
+     "eu-south-1",
+     "eu-south-2",
+     "eu-west-1",
+     "eu-west-3"
+    ],
+    "eu-west-2": [
+     "eu-central-1",
+     "eu-north-1",
+     "eu-south-1",
+     "eu-south-2",
+     "eu-west-1",
+     "eu-west-2",
+     "eu-west-3"
+    ],
+    "eu-west-3": [
+     "eu-central-1",
+     "eu-north-1",
+     "eu-south-1",
+     "eu-south-2",
+     "eu-west-1",
+     "eu-west-3"
+    ]
+   }
   },
   "global.amazon.ergo-1.0": {
    "from": [
@@ -10422,6 +11619,7 @@
     "ap-northeast-2",
     "ap-northeast-3",
     "ap-south-1",
+    "ap-southeast-1",
     "ap-southeast-2"
    ],
    "models": [
@@ -10434,6 +11632,7 @@
     "ap-northeast-2",
     "ap-northeast-3",
     "ap-south-1",
+    "ap-southeast-1",
     "ap-southeast-2",
     "ca-central-1",
     "eu-central-1",
@@ -10463,6 +11662,7 @@
     "ap-northeast-1",
     "ap-northeast-2",
     "ap-south-1",
+    "ap-southeast-1",
     "ap-southeast-2"
    ],
    "models": [
@@ -10474,6 +11674,7 @@
     "ap-northeast-1",
     "ap-northeast-2",
     "ap-south-1",
+    "ap-southeast-1",
     "ap-southeast-2",
     "ca-central-1",
     "eu-central-1",
@@ -10504,6 +11705,7 @@
     "ap-northeast-2",
     "ap-northeast-3",
     "ap-south-1",
+    "ap-southeast-1",
     "ap-southeast-2"
    ],
    "models": [
@@ -10516,6 +11718,7 @@
     "ap-northeast-2",
     "ap-northeast-3",
     "ap-south-1",
+    "ap-southeast-1",
     "ap-southeast-2",
     "ca-central-1",
     "eu-central-1",
@@ -10547,6 +11750,7 @@
     "ap-northeast-2",
     "ap-northeast-3",
     "ap-south-1",
+    "ap-southeast-1",
     "ap-southeast-2"
    ],
    "models": [
@@ -10559,6 +11763,7 @@
     "ap-northeast-2",
     "ap-northeast-3",
     "ap-south-1",
+    "ap-southeast-1",
     "ap-southeast-2",
     "ca-central-1",
     "eu-central-1",
@@ -10590,6 +11795,7 @@
     "ap-northeast-2",
     "ap-northeast-3",
     "ap-south-1",
+    "ap-southeast-1",
     "ap-southeast-2"
    ],
    "models": [
@@ -10602,6 +11808,7 @@
     "ap-northeast-2",
     "ap-northeast-3",
     "ap-south-1",
+    "ap-southeast-1",
     "ap-southeast-2",
     "ca-central-1",
     "eu-central-1",
@@ -10633,6 +11840,7 @@
     "ap-northeast-2",
     "ap-northeast-3",
     "ap-south-1",
+    "ap-southeast-1",
     "ap-southeast-2"
    ],
    "models": [
@@ -10645,6 +11853,7 @@
     "ap-northeast-2",
     "ap-northeast-3",
     "ap-south-1",
+    "ap-southeast-1",
     "ap-southeast-2",
     "ca-central-1",
     "eu-central-1",
@@ -10676,6 +11885,7 @@
     "ap-northeast-2",
     "ap-northeast-3",
     "ap-south-1",
+    "ap-southeast-1",
     "ap-southeast-2"
    ],
    "models": [
@@ -10688,6 +11898,7 @@
     "ap-northeast-2",
     "ap-northeast-3",
     "ap-south-1",
+    "ap-southeast-1",
     "ap-southeast-2",
     "ca-central-1",
     "eu-central-1",
@@ -10719,6 +11930,7 @@
     "ap-northeast-2",
     "ap-northeast-3",
     "ap-south-1",
+    "ap-southeast-1",
     "ap-southeast-2"
    ],
    "models": [
@@ -10731,6 +11943,7 @@
     "ap-northeast-2",
     "ap-northeast-3",
     "ap-south-1",
+    "ap-southeast-1",
     "ap-southeast-2",
     "ca-central-1",
     "eu-central-1",
@@ -10762,6 +11975,7 @@
     "ap-northeast-2",
     "ap-northeast-3",
     "ap-south-1",
+    "ap-southeast-1",
     "ap-southeast-2"
    ],
    "models": [
@@ -10774,6 +11988,7 @@
     "ap-northeast-2",
     "ap-northeast-3",
     "ap-south-1",
+    "ap-southeast-1",
     "ap-southeast-2",
     "ca-central-1",
     "eu-central-1",
@@ -10805,6 +12020,7 @@
     "ap-northeast-2",
     "ap-northeast-3",
     "ap-south-1",
+    "ap-southeast-1",
     "ap-southeast-2"
    ],
    "models": [
@@ -10817,6 +12033,7 @@
     "ap-northeast-2",
     "ap-northeast-3",
     "ap-south-1",
+    "ap-southeast-1",
     "ap-southeast-2",
     "ca-central-1",
     "eu-central-1",
@@ -10848,6 +12065,7 @@
     "ap-northeast-2",
     "ap-northeast-3",
     "ap-south-1",
+    "ap-southeast-1",
     "ap-southeast-2"
    ],
    "models": [
@@ -10860,6 +12078,7 @@
     "ap-northeast-2",
     "ap-northeast-3",
     "ap-south-1",
+    "ap-southeast-1",
     "ap-southeast-2",
     "ca-central-1",
     "eu-central-1",
@@ -10891,6 +12110,7 @@
     "ap-northeast-2",
     "ap-northeast-3",
     "ap-south-1",
+    "ap-southeast-1",
     "ap-southeast-2"
    ],
    "models": [
@@ -10903,6 +12123,7 @@
     "ap-northeast-2",
     "ap-northeast-3",
     "ap-south-1",
+    "ap-southeast-1",
     "ap-southeast-2",
     "ca-central-1",
     "eu-central-1",
@@ -10934,6 +12155,7 @@
     "ap-northeast-2",
     "ap-northeast-3",
     "ap-south-1",
+    "ap-southeast-1",
     "ap-southeast-2"
    ],
    "models": [
@@ -10946,6 +12168,7 @@
     "ap-northeast-2",
     "ap-northeast-3",
     "ap-south-1",
+    "ap-southeast-1",
     "ap-southeast-2",
     "ca-central-1",
     "eu-central-1",
@@ -10977,6 +12200,7 @@
     "ap-northeast-2",
     "ap-northeast-3",
     "ap-south-1",
+    "ap-southeast-1",
     "ap-southeast-2"
    ],
    "models": [
@@ -10989,6 +12213,7 @@
     "ap-northeast-2",
     "ap-northeast-3",
     "ap-south-1",
+    "ap-southeast-1",
     "ap-southeast-2",
     "ca-central-1",
     "eu-central-1",
@@ -11020,6 +12245,7 @@
     "ap-northeast-2",
     "ap-northeast-3",
     "ap-south-1",
+    "ap-southeast-1",
     "ap-southeast-2"
    ],
    "models": [
@@ -11032,6 +12258,7 @@
     "ap-northeast-2",
     "ap-northeast-3",
     "ap-south-1",
+    "ap-southeast-1",
     "ap-southeast-2",
     "ca-central-1",
     "eu-central-1",
@@ -11063,6 +12290,7 @@
     "ap-northeast-2",
     "ap-northeast-3",
     "ap-south-1",
+    "ap-southeast-1",
     "ap-southeast-2"
    ],
    "models": [
@@ -11075,6 +12303,7 @@
     "ap-northeast-2",
     "ap-northeast-3",
     "ap-south-1",
+    "ap-southeast-1",
     "ap-southeast-2",
     "ca-central-1",
     "eu-central-1",
@@ -11106,6 +12335,7 @@
     "ap-northeast-2",
     "ap-northeast-3",
     "ap-south-1",
+    "ap-southeast-1",
     "ap-southeast-2"
    ],
    "models": [
@@ -11118,6 +12348,7 @@
     "ap-northeast-2",
     "ap-northeast-3",
     "ap-south-1",
+    "ap-southeast-1",
     "ap-southeast-2",
     "ca-central-1",
     "eu-central-1",
@@ -11149,6 +12380,7 @@
     "ap-northeast-2",
     "ap-northeast-3",
     "ap-south-1",
+    "ap-southeast-1",
     "ap-southeast-2"
    ],
    "models": [
@@ -11161,6 +12393,7 @@
     "ap-northeast-2",
     "ap-northeast-3",
     "ap-south-1",
+    "ap-southeast-1",
     "ap-southeast-2",
     "ca-central-1",
     "eu-central-1",
@@ -11192,6 +12425,7 @@
     "ap-northeast-2",
     "ap-northeast-3",
     "ap-south-1",
+    "ap-southeast-1",
     "ap-southeast-2"
    ],
    "models": [
@@ -11204,6 +12438,7 @@
     "ap-northeast-2",
     "ap-northeast-3",
     "ap-south-1",
+    "ap-southeast-1",
     "ap-southeast-2",
     "ca-central-1",
     "eu-central-1",
@@ -11235,6 +12470,7 @@
     "ap-northeast-2",
     "ap-northeast-3",
     "ap-south-1",
+    "ap-southeast-1",
     "ap-southeast-2"
    ],
    "models": [
@@ -11247,6 +12483,7 @@
     "ap-northeast-2",
     "ap-northeast-3",
     "ap-south-1",
+    "ap-southeast-1",
     "ap-southeast-2",
     "ca-central-1",
     "eu-central-1",
@@ -11278,6 +12515,7 @@
     "ap-northeast-2",
     "ap-northeast-3",
     "ap-south-1",
+    "ap-southeast-1",
     "ap-southeast-2"
    ],
    "models": [
@@ -11290,6 +12528,7 @@
     "ap-northeast-2",
     "ap-northeast-3",
     "ap-south-1",
+    "ap-southeast-1",
     "ap-southeast-2",
     "ca-central-1",
     "eu-central-1",
@@ -11321,6 +12560,7 @@
     "ap-northeast-2",
     "ap-northeast-3",
     "ap-south-1",
+    "ap-southeast-1",
     "ap-southeast-2"
    ],
    "models": [
@@ -11333,6 +12573,7 @@
     "ap-northeast-2",
     "ap-northeast-3",
     "ap-south-1",
+    "ap-southeast-1",
     "ap-southeast-2",
     "ca-central-1",
     "eu-central-1",
@@ -11364,6 +12605,7 @@
     "ap-northeast-2",
     "ap-northeast-3",
     "ap-south-1",
+    "ap-southeast-1",
     "ap-southeast-2"
    ],
    "models": [
@@ -11376,6 +12618,7 @@
     "ap-northeast-2",
     "ap-northeast-3",
     "ap-south-1",
+    "ap-southeast-1",
     "ap-southeast-2",
     "ca-central-1",
     "eu-central-1",
@@ -11407,6 +12650,7 @@
     "ap-northeast-2",
     "ap-northeast-3",
     "ap-south-1",
+    "ap-southeast-1",
     "ap-southeast-2"
    ],
    "models": [
@@ -11419,6 +12663,7 @@
     "ap-northeast-2",
     "ap-northeast-3",
     "ap-south-1",
+    "ap-southeast-1",
     "ap-southeast-2",
     "ca-central-1",
     "eu-central-1",
@@ -11450,6 +12695,7 @@
     "ap-northeast-2",
     "ap-northeast-3",
     "ap-south-1",
+    "ap-southeast-1",
     "ap-southeast-2"
    ],
    "models": [
@@ -11462,6 +12708,7 @@
     "ap-northeast-2",
     "ap-northeast-3",
     "ap-south-1",
+    "ap-southeast-1",
     "ap-southeast-2",
     "ca-central-1",
     "eu-central-1",
@@ -11493,6 +12740,7 @@
     "ap-northeast-2",
     "ap-northeast-3",
     "ap-south-1",
+    "ap-southeast-1",
     "ap-southeast-2"
    ],
    "models": [
@@ -11505,6 +12753,7 @@
     "ap-northeast-2",
     "ap-northeast-3",
     "ap-south-1",
+    "ap-southeast-1",
     "ap-southeast-2",
     "ca-central-1",
     "eu-central-1",
@@ -11536,6 +12785,7 @@
     "ap-northeast-2",
     "ap-northeast-3",
     "ap-south-1",
+    "ap-southeast-1",
     "ap-southeast-2"
    ],
    "models": [
@@ -11548,6 +12798,7 @@
     "ap-northeast-2",
     "ap-northeast-3",
     "ap-south-1",
+    "ap-southeast-1",
     "ap-southeast-2",
     "ca-central-1",
     "eu-central-1",
@@ -11579,6 +12830,7 @@
     "ap-northeast-2",
     "ap-northeast-3",
     "ap-south-1",
+    "ap-southeast-1",
     "ap-southeast-2"
    ],
    "models": [
@@ -11591,6 +12843,7 @@
     "ap-northeast-2",
     "ap-northeast-3",
     "ap-south-1",
+    "ap-southeast-1",
     "ap-southeast-2",
     "ca-central-1",
     "eu-central-1",
@@ -11622,6 +12875,7 @@
     "ap-northeast-2",
     "ap-northeast-3",
     "ap-south-1",
+    "ap-southeast-1",
     "ap-southeast-2"
    ],
    "models": [
@@ -11634,6 +12888,7 @@
     "ap-northeast-2",
     "ap-northeast-3",
     "ap-south-1",
+    "ap-southeast-1",
     "ap-southeast-2",
     "ca-central-1",
     "eu-central-1",
@@ -11665,6 +12920,7 @@
     "ap-northeast-2",
     "ap-northeast-3",
     "ap-south-1",
+    "ap-southeast-1",
     "ap-southeast-2"
    ],
    "models": [
@@ -11677,6 +12933,7 @@
     "ap-northeast-2",
     "ap-northeast-3",
     "ap-south-1",
+    "ap-southeast-1",
     "ap-southeast-2",
     "ca-central-1",
     "eu-central-1",
@@ -11708,6 +12965,7 @@
     "ap-northeast-2",
     "ap-northeast-3",
     "ap-south-1",
+    "ap-southeast-1",
     "ap-southeast-2"
    ],
    "models": [
@@ -11720,6 +12978,7 @@
     "ap-northeast-2",
     "ap-northeast-3",
     "ap-south-1",
+    "ap-southeast-1",
     "ap-southeast-2",
     "ca-central-1",
     "eu-central-1",
@@ -11751,6 +13010,7 @@
     "ap-northeast-2",
     "ap-northeast-3",
     "ap-south-1",
+    "ap-southeast-1",
     "ap-southeast-2"
    ],
    "models": [
@@ -11763,6 +13023,7 @@
     "ap-northeast-2",
     "ap-northeast-3",
     "ap-south-1",
+    "ap-southeast-1",
     "ap-southeast-2",
     "ca-central-1",
     "eu-central-1",
@@ -11794,6 +13055,7 @@
     "ap-northeast-2",
     "ap-northeast-3",
     "ap-south-1",
+    "ap-southeast-1",
     "ap-southeast-2"
    ],
    "models": [
@@ -11806,6 +13068,7 @@
     "ap-northeast-2",
     "ap-northeast-3",
     "ap-south-1",
+    "ap-southeast-1",
     "ap-southeast-2",
     "ca-central-1",
     "eu-central-1",
@@ -11837,6 +13100,7 @@
     "ap-northeast-2",
     "ap-northeast-3",
     "ap-south-1",
+    "ap-southeast-1",
     "ap-southeast-2"
    ],
    "models": [
@@ -11849,6 +13113,7 @@
     "ap-northeast-2",
     "ap-northeast-3",
     "ap-south-1",
+    "ap-southeast-1",
     "ap-southeast-2",
     "ca-central-1",
     "eu-central-1",
@@ -11880,6 +13145,7 @@
     "ap-northeast-2",
     "ap-northeast-3",
     "ap-south-1",
+    "ap-southeast-1",
     "ap-southeast-2"
    ],
    "models": [
@@ -11892,6 +13158,7 @@
     "ap-northeast-2",
     "ap-northeast-3",
     "ap-south-1",
+    "ap-southeast-1",
     "ap-southeast-2",
     "ca-central-1",
     "eu-central-1",
@@ -11923,6 +13190,7 @@
     "ap-northeast-2",
     "ap-northeast-3",
     "ap-south-1",
+    "ap-southeast-1",
     "ap-southeast-2"
    ],
    "models": [
@@ -11935,6 +13203,7 @@
     "ap-northeast-2",
     "ap-northeast-3",
     "ap-south-1",
+    "ap-southeast-1",
     "ap-southeast-2",
     "ca-central-1",
     "eu-central-1",
@@ -11966,6 +13235,7 @@
     "ap-northeast-2",
     "ap-northeast-3",
     "ap-south-1",
+    "ap-southeast-1",
     "ap-southeast-2"
    ],
    "models": [
@@ -11978,6 +13248,7 @@
     "ap-northeast-2",
     "ap-northeast-3",
     "ap-south-1",
+    "ap-southeast-1",
     "ap-southeast-2",
     "ca-central-1",
     "eu-central-1",
@@ -12009,6 +13280,7 @@
     "ap-northeast-2",
     "ap-northeast-3",
     "ap-south-1",
+    "ap-southeast-1",
     "ap-southeast-2"
    ],
    "models": [
@@ -12021,6 +13293,7 @@
     "ap-northeast-2",
     "ap-northeast-3",
     "ap-south-1",
+    "ap-southeast-1",
     "ap-southeast-2",
     "ca-central-1",
     "eu-central-1",
@@ -12052,6 +13325,7 @@
     "ap-northeast-2",
     "ap-northeast-3",
     "ap-south-1",
+    "ap-southeast-1",
     "ap-southeast-2"
    ],
    "models": [
@@ -12064,6 +13338,7 @@
     "ap-northeast-2",
     "ap-northeast-3",
     "ap-south-1",
+    "ap-southeast-1",
     "ap-southeast-2",
     "ca-central-1",
     "eu-central-1",
@@ -12090,7 +13365,13 @@
    "to": [
     "ap-south-1",
     "ap-south-2"
-   ]
+   ],
+   "to_by_from": {
+    "ap-south-1": [
+     "ap-south-1",
+     "ap-south-2"
+    ]
+   }
   },
   "in.anthropic.claude-opus-5": {
    "from": [
@@ -12104,7 +13385,13 @@
    "to": [
     "ap-south-1",
     "ap-south-2"
-   ]
+   ],
+   "to_by_from": {
+    "ap-south-1": [
+     "ap-south-1",
+     "ap-south-2"
+    ]
+   }
   },
   "in.anthropic.claude-sonnet-5": {
    "from": [
@@ -12118,7 +13405,13 @@
    "to": [
     "ap-south-1",
     "ap-south-2"
-   ]
+   ],
+   "to_by_from": {
+    "ap-south-1": [
+     "ap-south-1",
+     "ap-south-2"
+    ]
+   }
   },
   "in.moonshotai.kimi-k3": {
    "from": [
@@ -12132,7 +13425,13 @@
    "to": [
     "ap-south-1",
     "ap-south-2"
-   ]
+   ],
+   "to_by_from": {
+    "ap-south-1": [
+     "ap-south-1",
+     "ap-south-2"
+    ]
+   }
   },
   "in.moonshotai.kimi-k3.1": {
    "from": [
@@ -12146,7 +13445,13 @@
    "to": [
     "ap-south-1",
     "ap-south-2"
-   ]
+   ],
+   "to_by_from": {
+    "ap-south-1": [
+     "ap-south-1",
+     "ap-south-2"
+    ]
+   }
   },
   "in.openai.gpt-5.6-luna": {
    "from": [
@@ -12160,7 +13465,13 @@
    "to": [
     "ap-south-1",
     "ap-south-2"
-   ]
+   ],
+   "to_by_from": {
+    "ap-south-1": [
+     "ap-south-1",
+     "ap-south-2"
+    ]
+   }
   },
   "in.openai.gpt-5.6-terra": {
    "from": [
@@ -12174,7 +13485,13 @@
    "to": [
     "ap-south-1",
     "ap-south-2"
-   ]
+   ],
+   "to_by_from": {
+    "ap-south-1": [
+     "ap-south-1",
+     "ap-south-2"
+    ]
+   }
   },
   "jp.amazon.nova-2-lite-v1:0": {
    "from": [
@@ -12188,7 +13505,13 @@
    "to": [
     "ap-northeast-1",
     "ap-northeast-3"
-   ]
+   ],
+   "to_by_from": {
+    "ap-northeast-1": [
+     "ap-northeast-1",
+     "ap-northeast-3"
+    ]
+   }
   },
   "jp.anthropic.claude-haiku-4-5-20251001-v1:0": {
    "from": [
@@ -12203,7 +13526,17 @@
    "to": [
     "ap-northeast-1",
     "ap-northeast-3"
-   ]
+   ],
+   "to_by_from": {
+    "ap-northeast-1": [
+     "ap-northeast-1",
+     "ap-northeast-3"
+    ],
+    "ap-northeast-3": [
+     "ap-northeast-1",
+     "ap-northeast-3"
+    ]
+   }
   },
   "jp.anthropic.claude-haiku-5-5": {
    "from": [
@@ -12218,7 +13551,17 @@
    "to": [
     "ap-northeast-1",
     "ap-northeast-3"
-   ]
+   ],
+   "to_by_from": {
+    "ap-northeast-1": [
+     "ap-northeast-1",
+     "ap-northeast-3"
+    ],
+    "ap-northeast-3": [
+     "ap-northeast-1",
+     "ap-northeast-3"
+    ]
+   }
   },
   "jp.anthropic.claude-opus-4-7": {
    "from": [
@@ -12233,7 +13576,17 @@
    "to": [
     "ap-northeast-1",
     "ap-northeast-3"
-   ]
+   ],
+   "to_by_from": {
+    "ap-northeast-1": [
+     "ap-northeast-1",
+     "ap-northeast-3"
+    ],
+    "ap-northeast-3": [
+     "ap-northeast-1",
+     "ap-northeast-3"
+    ]
+   }
   },
   "jp.anthropic.claude-opus-4-8": {
    "from": [
@@ -12248,7 +13601,17 @@
    "to": [
     "ap-northeast-1",
     "ap-northeast-3"
-   ]
+   ],
+   "to_by_from": {
+    "ap-northeast-1": [
+     "ap-northeast-1",
+     "ap-northeast-3"
+    ],
+    "ap-northeast-3": [
+     "ap-northeast-1",
+     "ap-northeast-3"
+    ]
+   }
   },
   "jp.anthropic.claude-opus-5-5": {
    "from": [
@@ -12263,7 +13626,17 @@
    "to": [
     "ap-northeast-1",
     "ap-northeast-3"
-   ]
+   ],
+   "to_by_from": {
+    "ap-northeast-1": [
+     "ap-northeast-1",
+     "ap-northeast-3"
+    ],
+    "ap-northeast-3": [
+     "ap-northeast-1",
+     "ap-northeast-3"
+    ]
+   }
   },
   "jp.anthropic.claude-sonnet-4-5-20250929-v1:0": {
    "from": [
@@ -12278,7 +13651,17 @@
    "to": [
     "ap-northeast-1",
     "ap-northeast-3"
-   ]
+   ],
+   "to_by_from": {
+    "ap-northeast-1": [
+     "ap-northeast-1",
+     "ap-northeast-3"
+    ],
+    "ap-northeast-3": [
+     "ap-northeast-1",
+     "ap-northeast-3"
+    ]
+   }
   },
   "jp.anthropic.claude-sonnet-4-6": {
    "from": [
@@ -12293,7 +13676,17 @@
    "to": [
     "ap-northeast-1",
     "ap-northeast-3"
-   ]
+   ],
+   "to_by_from": {
+    "ap-northeast-1": [
+     "ap-northeast-1",
+     "ap-northeast-3"
+    ],
+    "ap-northeast-3": [
+     "ap-northeast-1",
+     "ap-northeast-3"
+    ]
+   }
   },
   "jp.anthropic.claude-sonnet-5-5": {
    "from": [
@@ -12308,7 +13701,17 @@
    "to": [
     "ap-northeast-1",
     "ap-northeast-3"
-   ]
+   ],
+   "to_by_from": {
+    "ap-northeast-1": [
+     "ap-northeast-1",
+     "ap-northeast-3"
+    ],
+    "ap-northeast-3": [
+     "ap-northeast-1",
+     "ap-northeast-3"
+    ]
+   }
   },
   "us.amazon.ergo-1.0": {
    "from": [
@@ -12327,7 +13730,33 @@
     "us-east-2",
     "us-west-1",
     "us-west-2"
-   ]
+   ],
+   "to_by_from": {
+    "us-east-1": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-1",
+     "us-west-2"
+    ],
+    "us-east-2": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-1",
+     "us-west-2"
+    ],
+    "us-west-1": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-1",
+     "us-west-2"
+    ],
+    "us-west-2": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-1",
+     "us-west-2"
+    ]
+   }
   },
   "us.amazon.nova-2-lite-v1:0": {
    "from": [
@@ -12348,7 +13777,36 @@
     "us-east-2",
     "us-west-1",
     "us-west-2"
-   ]
+   ],
+   "to_by_from": {
+    "ca-central-1": [
+     "ca-central-1",
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ],
+    "us-east-1": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ],
+    "us-east-2": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ],
+    "us-west-1": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-1",
+     "us-west-2"
+    ],
+    "us-west-2": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ]
+   }
   },
   "us.amazon.nova-lite-v1:0": {
    "from": [
@@ -12367,7 +13825,30 @@
     "us-east-2",
     "us-west-1",
     "us-west-2"
-   ]
+   ],
+   "to_by_from": {
+    "us-east-1": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ],
+    "us-east-2": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ],
+    "us-west-1": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-1",
+     "us-west-2"
+    ],
+    "us-west-2": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ]
+   }
   },
   "us.amazon.nova-micro-v1:0": {
    "from": [
@@ -12384,7 +13865,24 @@
     "us-east-1",
     "us-east-2",
     "us-west-2"
-   ]
+   ],
+   "to_by_from": {
+    "us-east-1": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ],
+    "us-east-2": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ],
+    "us-west-2": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ]
+   }
   },
   "us.amazon.nova-pro-v1:0": {
    "from": [
@@ -12403,7 +13901,30 @@
     "us-east-2",
     "us-west-1",
     "us-west-2"
-   ]
+   ],
+   "to_by_from": {
+    "us-east-1": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ],
+    "us-east-2": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ],
+    "us-west-1": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-1",
+     "us-west-2"
+    ],
+    "us-west-2": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ]
+   }
   },
   "us.anthropic.claude-fable-5": {
    "from": [
@@ -12424,7 +13945,36 @@
     "us-east-2",
     "us-west-1",
     "us-west-2"
-   ]
+   ],
+   "to_by_from": {
+    "ca-central-1": [
+     "ca-central-1",
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ],
+    "us-east-1": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ],
+    "us-east-2": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ],
+    "us-west-1": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-1",
+     "us-west-2"
+    ],
+    "us-west-2": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ]
+   }
   },
   "us.anthropic.claude-fable-5-1": {
    "from": [
@@ -12445,7 +13995,36 @@
     "us-east-2",
     "us-west-1",
     "us-west-2"
-   ]
+   ],
+   "to_by_from": {
+    "ca-central-1": [
+     "ca-central-1",
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ],
+    "us-east-1": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ],
+    "us-east-2": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ],
+    "us-west-1": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-1",
+     "us-west-2"
+    ],
+    "us-west-2": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ]
+   }
   },
   "us.anthropic.claude-fable-5-2": {
    "from": [
@@ -12466,7 +14045,36 @@
     "us-east-2",
     "us-west-1",
     "us-west-2"
-   ]
+   ],
+   "to_by_from": {
+    "ca-central-1": [
+     "ca-central-1",
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ],
+    "us-east-1": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ],
+    "us-east-2": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ],
+    "us-west-1": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-1",
+     "us-west-2"
+    ],
+    "us-west-2": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ]
+   }
   },
   "us.anthropic.claude-haiku-4-5-20251001-v1:0": {
    "from": [
@@ -12487,7 +14095,36 @@
     "us-east-2",
     "us-west-1",
     "us-west-2"
-   ]
+   ],
+   "to_by_from": {
+    "ca-central-1": [
+     "ca-central-1",
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ],
+    "us-east-1": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ],
+    "us-east-2": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ],
+    "us-west-1": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-1",
+     "us-west-2"
+    ],
+    "us-west-2": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ]
+   }
   },
   "us.anthropic.claude-haiku-5-5": {
    "from": [
@@ -12508,7 +14145,36 @@
     "us-east-2",
     "us-west-1",
     "us-west-2"
-   ]
+   ],
+   "to_by_from": {
+    "ca-central-1": [
+     "ca-central-1",
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ],
+    "us-east-1": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ],
+    "us-east-2": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ],
+    "us-west-1": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-1",
+     "us-west-2"
+    ],
+    "us-west-2": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ]
+   }
   },
   "us.anthropic.claude-opus-4-1-20250805-v1:0": {
    "from": [
@@ -12525,7 +14191,24 @@
     "us-east-1",
     "us-east-2",
     "us-west-2"
-   ]
+   ],
+   "to_by_from": {
+    "us-east-1": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ],
+    "us-east-2": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ],
+    "us-west-2": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ]
+   }
   },
   "us.anthropic.claude-opus-4-5-20251101-v1:0": {
    "from": [
@@ -12546,7 +14229,36 @@
     "us-east-2",
     "us-west-1",
     "us-west-2"
-   ]
+   ],
+   "to_by_from": {
+    "ca-central-1": [
+     "ca-central-1",
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ],
+    "us-east-1": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ],
+    "us-east-2": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ],
+    "us-west-1": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-1",
+     "us-west-2"
+    ],
+    "us-west-2": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ]
+   }
   },
   "us.anthropic.claude-opus-4-6-v1": {
    "from": [
@@ -12567,7 +14279,36 @@
     "us-east-2",
     "us-west-1",
     "us-west-2"
-   ]
+   ],
+   "to_by_from": {
+    "ca-central-1": [
+     "ca-central-1",
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ],
+    "us-east-1": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ],
+    "us-east-2": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ],
+    "us-west-1": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-1",
+     "us-west-2"
+    ],
+    "us-west-2": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ]
+   }
   },
   "us.anthropic.claude-opus-4-7": {
    "from": [
@@ -12588,7 +14329,36 @@
     "us-east-2",
     "us-west-1",
     "us-west-2"
-   ]
+   ],
+   "to_by_from": {
+    "ca-central-1": [
+     "ca-central-1",
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ],
+    "us-east-1": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ],
+    "us-east-2": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ],
+    "us-west-1": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-1",
+     "us-west-2"
+    ],
+    "us-west-2": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ]
+   }
   },
   "us.anthropic.claude-opus-4-8": {
    "from": [
@@ -12609,7 +14379,36 @@
     "us-east-2",
     "us-west-1",
     "us-west-2"
-   ]
+   ],
+   "to_by_from": {
+    "ca-central-1": [
+     "ca-central-1",
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ],
+    "us-east-1": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ],
+    "us-east-2": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ],
+    "us-west-1": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-1",
+     "us-west-2"
+    ],
+    "us-west-2": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ]
+   }
   },
   "us.anthropic.claude-opus-5": {
    "from": [
@@ -12630,7 +14429,36 @@
     "us-east-2",
     "us-west-1",
     "us-west-2"
-   ]
+   ],
+   "to_by_from": {
+    "ca-central-1": [
+     "ca-central-1",
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ],
+    "us-east-1": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ],
+    "us-east-2": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ],
+    "us-west-1": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-1",
+     "us-west-2"
+    ],
+    "us-west-2": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ]
+   }
   },
   "us.anthropic.claude-opus-5-5": {
    "from": [
@@ -12651,7 +14479,36 @@
     "us-east-2",
     "us-west-1",
     "us-west-2"
-   ]
+   ],
+   "to_by_from": {
+    "ca-central-1": [
+     "ca-central-1",
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ],
+    "us-east-1": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ],
+    "us-east-2": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ],
+    "us-west-1": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-1",
+     "us-west-2"
+    ],
+    "us-west-2": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ]
+   }
   },
   "us.anthropic.claude-sonnet-4-5-20250929-v1:0": {
    "from": [
@@ -12672,7 +14529,36 @@
     "us-east-2",
     "us-west-1",
     "us-west-2"
-   ]
+   ],
+   "to_by_from": {
+    "ca-central-1": [
+     "ca-central-1",
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ],
+    "us-east-1": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ],
+    "us-east-2": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ],
+    "us-west-1": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-1",
+     "us-west-2"
+    ],
+    "us-west-2": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ]
+   }
   },
   "us.anthropic.claude-sonnet-4-6": {
    "from": [
@@ -12693,7 +14579,36 @@
     "us-east-2",
     "us-west-1",
     "us-west-2"
-   ]
+   ],
+   "to_by_from": {
+    "ca-central-1": [
+     "ca-central-1",
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ],
+    "us-east-1": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ],
+    "us-east-2": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ],
+    "us-west-1": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-1",
+     "us-west-2"
+    ],
+    "us-west-2": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ]
+   }
   },
   "us.anthropic.claude-sonnet-5": {
    "from": [
@@ -12714,7 +14629,36 @@
     "us-east-2",
     "us-west-1",
     "us-west-2"
-   ]
+   ],
+   "to_by_from": {
+    "ca-central-1": [
+     "ca-central-1",
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ],
+    "us-east-1": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ],
+    "us-east-2": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ],
+    "us-west-1": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-1",
+     "us-west-2"
+    ],
+    "us-west-2": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ]
+   }
   },
   "us.anthropic.claude-sonnet-5-5": {
    "from": [
@@ -12735,7 +14679,36 @@
     "us-east-2",
     "us-west-1",
     "us-west-2"
-   ]
+   ],
+   "to_by_from": {
+    "ca-central-1": [
+     "ca-central-1",
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ],
+    "us-east-1": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ],
+    "us-east-2": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ],
+    "us-west-1": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-1",
+     "us-west-2"
+    ],
+    "us-west-2": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ]
+   }
   },
   "us.cohere.embed-v4:0": {
    "from": [
@@ -12754,7 +14727,30 @@
     "us-east-2",
     "us-west-1",
     "us-west-2"
-   ]
+   ],
+   "to_by_from": {
+    "us-east-1": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ],
+    "us-east-2": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ],
+    "us-west-1": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-1",
+     "us-west-2"
+    ],
+    "us-west-2": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ]
+   }
   },
   "us.deepseek.r1-v1:0": {
    "from": [
@@ -12771,7 +14767,24 @@
     "us-east-1",
     "us-east-2",
     "us-west-2"
-   ]
+   ],
+   "to_by_from": {
+    "us-east-1": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ],
+    "us-east-2": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ],
+    "us-west-2": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ]
+   }
   },
   "us.meta.llama3-1-70b-instruct-v1:0": {
    "from": [
@@ -12788,7 +14801,24 @@
     "us-east-1",
     "us-east-2",
     "us-west-2"
-   ]
+   ],
+   "to_by_from": {
+    "us-east-1": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ],
+    "us-east-2": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ],
+    "us-west-2": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ]
+   }
   },
   "us.meta.llama3-1-8b-instruct-v1:0": {
    "from": [
@@ -12805,7 +14835,24 @@
     "us-east-1",
     "us-east-2",
     "us-west-2"
-   ]
+   ],
+   "to_by_from": {
+    "us-east-1": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ],
+    "us-east-2": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ],
+    "us-west-2": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ]
+   }
   },
   "us.meta.llama3-3-70b-instruct-v1:0": {
    "from": [
@@ -12822,7 +14869,24 @@
     "us-east-1",
     "us-east-2",
     "us-west-2"
-   ]
+   ],
+   "to_by_from": {
+    "us-east-1": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ],
+    "us-east-2": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ],
+    "us-west-2": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ]
+   }
   },
   "us.meta.llama4-maverick-17b-instruct-v1:0": {
    "from": [
@@ -12841,7 +14905,30 @@
     "us-east-2",
     "us-west-1",
     "us-west-2"
-   ]
+   ],
+   "to_by_from": {
+    "us-east-1": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ],
+    "us-east-2": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ],
+    "us-west-1": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-1",
+     "us-west-2"
+    ],
+    "us-west-2": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ]
+   }
   },
   "us.meta.llama4-scout-17b-instruct-v1:0": {
    "from": [
@@ -12860,7 +14947,30 @@
     "us-east-2",
     "us-west-1",
     "us-west-2"
-   ]
+   ],
+   "to_by_from": {
+    "us-east-1": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ],
+    "us-east-2": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ],
+    "us-west-1": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-1",
+     "us-west-2"
+    ],
+    "us-west-2": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ]
+   }
   },
   "us.mistral.pixtral-large-2502-v1:0": {
    "from": [
@@ -12877,7 +14987,24 @@
     "us-east-1",
     "us-east-2",
     "us-west-2"
-   ]
+   ],
+   "to_by_from": {
+    "us-east-1": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ],
+    "us-east-2": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ],
+    "us-west-2": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ]
+   }
   },
   "us.moonshotai.kimi-k3": {
    "from": [
@@ -12898,7 +15025,36 @@
     "us-east-2",
     "us-west-1",
     "us-west-2"
-   ]
+   ],
+   "to_by_from": {
+    "ca-central-1": [
+     "ca-central-1",
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ],
+    "us-east-1": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ],
+    "us-east-2": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ],
+    "us-west-1": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-1",
+     "us-west-2"
+    ],
+    "us-west-2": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ]
+   }
   },
   "us.moonshotai.kimi-k3.1": {
    "from": [
@@ -12919,7 +15075,36 @@
     "us-east-2",
     "us-west-1",
     "us-west-2"
-   ]
+   ],
+   "to_by_from": {
+    "ca-central-1": [
+     "ca-central-1",
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ],
+    "us-east-1": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ],
+    "us-east-2": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ],
+    "us-west-1": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-1",
+     "us-west-2"
+    ],
+    "us-west-2": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ]
+   }
   },
   "us.openai.gpt-5.4": {
    "from": [
@@ -12938,7 +15123,34 @@
     "us-east-1",
     "us-east-2",
     "us-west-2"
-   ]
+   ],
+   "to_by_from": {
+    "ca-central-1": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ],
+    "us-east-1": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ],
+    "us-east-2": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ],
+    "us-west-1": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ],
+    "us-west-2": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ]
+   }
   },
   "us.openai.gpt-5.5": {
    "from": [
@@ -12957,7 +15169,31 @@
     "us-east-1",
     "us-east-2",
     "us-west-2"
-   ]
+   ],
+   "to_by_from": {
+    "ca-central-1": [
+     "us-east-1",
+     "us-east-2"
+    ],
+    "us-east-1": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ],
+    "us-east-2": [
+     "us-east-1",
+     "us-east-2"
+    ],
+    "us-west-1": [
+     "us-east-1",
+     "us-east-2"
+    ],
+    "us-west-2": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ]
+   }
   },
   "us.openai.gpt-5.6-luna": {
    "from": [
@@ -12978,7 +15214,36 @@
     "us-east-2",
     "us-west-1",
     "us-west-2"
-   ]
+   ],
+   "to_by_from": {
+    "ca-central-1": [
+     "ca-central-1",
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ],
+    "us-east-1": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ],
+    "us-east-2": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ],
+    "us-west-1": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-1",
+     "us-west-2"
+    ],
+    "us-west-2": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ]
+   }
   },
   "us.openai.gpt-5.6-sol": {
    "from": [
@@ -12999,7 +15264,36 @@
     "us-east-2",
     "us-west-1",
     "us-west-2"
-   ]
+   ],
+   "to_by_from": {
+    "ca-central-1": [
+     "ca-central-1",
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ],
+    "us-east-1": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ],
+    "us-east-2": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ],
+    "us-west-1": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-1",
+     "us-west-2"
+    ],
+    "us-west-2": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ]
+   }
   },
   "us.openai.gpt-5.6-terra": {
    "from": [
@@ -13020,7 +15314,36 @@
     "us-east-2",
     "us-west-1",
     "us-west-2"
-   ]
+   ],
+   "to_by_from": {
+    "ca-central-1": [
+     "ca-central-1",
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ],
+    "us-east-1": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ],
+    "us-east-2": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ],
+    "us-west-1": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-1",
+     "us-west-2"
+    ],
+    "us-west-2": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ]
+   }
   },
   "us.openai.gpt-6-astra": {
    "from": [
@@ -13041,7 +15364,36 @@
     "us-east-2",
     "us-west-1",
     "us-west-2"
-   ]
+   ],
+   "to_by_from": {
+    "ca-central-1": [
+     "ca-central-1",
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ],
+    "us-east-1": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ],
+    "us-east-2": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ],
+    "us-west-1": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-1",
+     "us-west-2"
+    ],
+    "us-west-2": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ]
+   }
   },
   "us.openai.gpt-6-luna": {
    "from": [
@@ -13062,7 +15414,36 @@
     "us-east-2",
     "us-west-1",
     "us-west-2"
-   ]
+   ],
+   "to_by_from": {
+    "ca-central-1": [
+     "ca-central-1",
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ],
+    "us-east-1": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ],
+    "us-east-2": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ],
+    "us-west-1": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-1",
+     "us-west-2"
+    ],
+    "us-west-2": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ]
+   }
   },
   "us.openai.gpt-6-sol": {
    "from": [
@@ -13083,7 +15464,36 @@
     "us-east-2",
     "us-west-1",
     "us-west-2"
-   ]
+   ],
+   "to_by_from": {
+    "ca-central-1": [
+     "ca-central-1",
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ],
+    "us-east-1": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ],
+    "us-east-2": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ],
+    "us-west-1": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-1",
+     "us-west-2"
+    ],
+    "us-west-2": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ]
+   }
   },
   "us.openai.gpt-6.1-sol": {
    "from": [
@@ -13104,7 +15514,36 @@
     "us-east-2",
     "us-west-1",
     "us-west-2"
-   ]
+   ],
+   "to_by_from": {
+    "ca-central-1": [
+     "ca-central-1",
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ],
+    "us-east-1": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ],
+    "us-east-2": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ],
+    "us-west-1": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-1",
+     "us-west-2"
+    ],
+    "us-west-2": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ]
+   }
   },
   "us.openai.gpt-6.1-terra": {
    "from": [
@@ -13125,7 +15564,36 @@
     "us-east-2",
     "us-west-1",
     "us-west-2"
-   ]
+   ],
+   "to_by_from": {
+    "ca-central-1": [
+     "ca-central-1",
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ],
+    "us-east-1": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ],
+    "us-east-2": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ],
+    "us-west-1": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-1",
+     "us-west-2"
+    ],
+    "us-west-2": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ]
+   }
   },
   "us.openai.gpt-6.2-astra": {
    "from": [
@@ -13146,7 +15614,34 @@
     "us-east-2",
     "us-west-1",
     "us-west-2"
-   ]
+   ],
+   "to_by_from": {
+    "ca-central-1": [
+     "ca-central-1",
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ],
+    "us-east-1": [
+     "us-east-1"
+    ],
+    "us-east-2": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ],
+    "us-west-1": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-1",
+     "us-west-2"
+    ],
+    "us-west-2": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ]
+   }
   },
   "us.openai.gpt-6.2-sol": {
    "from": [
@@ -13167,7 +15662,34 @@
     "us-east-2",
     "us-west-1",
     "us-west-2"
-   ]
+   ],
+   "to_by_from": {
+    "ca-central-1": [
+     "ca-central-1",
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ],
+    "us-east-1": [
+     "us-east-1"
+    ],
+    "us-east-2": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ],
+    "us-west-1": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-1",
+     "us-west-2"
+    ],
+    "us-west-2": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ]
+   }
   },
   "us.openai.gpt-6.3-astra": {
    "from": [
@@ -13188,7 +15710,36 @@
     "us-east-2",
     "us-west-1",
     "us-west-2"
-   ]
+   ],
+   "to_by_from": {
+    "ca-central-1": [
+     "ca-central-1",
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ],
+    "us-east-1": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ],
+    "us-east-2": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ],
+    "us-west-1": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-1",
+     "us-west-2"
+    ],
+    "us-west-2": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ]
+   }
   },
   "us.stability.stable-conservative-upscale-v1:0": {
    "from": [
@@ -13205,7 +15756,24 @@
     "us-east-1",
     "us-east-2",
     "us-west-2"
-   ]
+   ],
+   "to_by_from": {
+    "us-east-1": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ],
+    "us-east-2": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ],
+    "us-west-2": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ]
+   }
   },
   "us.stability.stable-creative-upscale-v1:0": {
    "from": [
@@ -13222,7 +15790,24 @@
     "us-east-1",
     "us-east-2",
     "us-west-2"
-   ]
+   ],
+   "to_by_from": {
+    "us-east-1": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ],
+    "us-east-2": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ],
+    "us-west-2": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ]
+   }
   },
   "us.stability.stable-fast-upscale-v1:0": {
    "from": [
@@ -13239,7 +15824,24 @@
     "us-east-1",
     "us-east-2",
     "us-west-2"
-   ]
+   ],
+   "to_by_from": {
+    "us-east-1": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ],
+    "us-east-2": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ],
+    "us-west-2": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ]
+   }
   },
   "us.stability.stable-image-control-sketch-v1:0": {
    "from": [
@@ -13256,7 +15858,24 @@
     "us-east-1",
     "us-east-2",
     "us-west-2"
-   ]
+   ],
+   "to_by_from": {
+    "us-east-1": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ],
+    "us-east-2": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ],
+    "us-west-2": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ]
+   }
   },
   "us.stability.stable-image-control-structure-v1:0": {
    "from": [
@@ -13273,7 +15892,24 @@
     "us-east-1",
     "us-east-2",
     "us-west-2"
-   ]
+   ],
+   "to_by_from": {
+    "us-east-1": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ],
+    "us-east-2": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ],
+    "us-west-2": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ]
+   }
   },
   "us.stability.stable-image-erase-object-v1:0": {
    "from": [
@@ -13290,7 +15926,24 @@
     "us-east-1",
     "us-east-2",
     "us-west-2"
-   ]
+   ],
+   "to_by_from": {
+    "us-east-1": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ],
+    "us-east-2": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ],
+    "us-west-2": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ]
+   }
   },
   "us.stability.stable-image-inpaint-v1:0": {
    "from": [
@@ -13307,7 +15960,24 @@
     "us-east-1",
     "us-east-2",
     "us-west-2"
-   ]
+   ],
+   "to_by_from": {
+    "us-east-1": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ],
+    "us-east-2": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ],
+    "us-west-2": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ]
+   }
   },
   "us.stability.stable-image-remove-background-v1:0": {
    "from": [
@@ -13324,7 +15994,24 @@
     "us-east-1",
     "us-east-2",
     "us-west-2"
-   ]
+   ],
+   "to_by_from": {
+    "us-east-1": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ],
+    "us-east-2": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ],
+    "us-west-2": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ]
+   }
   },
   "us.stability.stable-image-search-recolor-v1:0": {
    "from": [
@@ -13341,7 +16028,24 @@
     "us-east-1",
     "us-east-2",
     "us-west-2"
-   ]
+   ],
+   "to_by_from": {
+    "us-east-1": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ],
+    "us-east-2": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ],
+    "us-west-2": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ]
+   }
   },
   "us.stability.stable-image-search-replace-v1:0": {
    "from": [
@@ -13358,7 +16062,24 @@
     "us-east-1",
     "us-east-2",
     "us-west-2"
-   ]
+   ],
+   "to_by_from": {
+    "us-east-1": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ],
+    "us-east-2": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ],
+    "us-west-2": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ]
+   }
   },
   "us.stability.stable-image-style-guide-v1:0": {
    "from": [
@@ -13375,7 +16096,24 @@
     "us-east-1",
     "us-east-2",
     "us-west-2"
-   ]
+   ],
+   "to_by_from": {
+    "us-east-1": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ],
+    "us-east-2": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ],
+    "us-west-2": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ]
+   }
   },
   "us.stability.stable-outpaint-v1:0": {
    "from": [
@@ -13392,7 +16130,24 @@
     "us-east-1",
     "us-east-2",
     "us-west-2"
-   ]
+   ],
+   "to_by_from": {
+    "us-east-1": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ],
+    "us-east-2": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ],
+    "us-west-2": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ]
+   }
   },
   "us.stability.stable-style-transfer-v1:0": {
    "from": [
@@ -13409,7 +16164,24 @@
     "us-east-1",
     "us-east-2",
     "us-west-2"
-   ]
+   ],
+   "to_by_from": {
+    "us-east-1": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ],
+    "us-east-2": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ],
+    "us-west-2": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ]
+   }
   },
   "us.twelvelabs.marengo-embed-2-7-v1:0": {
    "from": [
@@ -13425,7 +16197,15 @@
     "us-east-2",
     "us-west-1",
     "us-west-2"
-   ]
+   ],
+   "to_by_from": {
+    "us-east-1": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-1",
+     "us-west-2"
+    ]
+   }
   },
   "us.twelvelabs.marengo-embed-3-0-v1:0": {
    "from": [
@@ -13440,7 +16220,14 @@
     "us-east-1",
     "us-east-2",
     "us-west-2"
-   ]
+   ],
+   "to_by_from": {
+    "us-east-1": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ]
+   }
   },
   "us.twelvelabs.pegasus-1-2-v1:0": {
    "from": [
@@ -13459,7 +16246,31 @@
     "us-east-2",
     "us-west-1",
     "us-west-2"
-   ]
+   ],
+   "to_by_from": {
+    "us-east-1": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-1",
+     "us-west-2"
+    ],
+    "us-east-2": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ],
+    "us-west-1": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-1",
+     "us-west-2"
+    ],
+    "us-west-2": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ]
+   }
   },
   "us.twelvelabs.pegasus-1-5-v1:0": {
    "from": [
@@ -13478,7 +16289,30 @@
     "us-east-2",
     "us-west-1",
     "us-west-2"
-   ]
+   ],
+   "to_by_from": {
+    "us-east-1": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ],
+    "us-east-2": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ],
+    "us-west-1": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-1",
+     "us-west-2"
+    ],
+    "us-west-2": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ]
+   }
   },
   "us.writer.palmyra-x4-v1:0": {
    "from": [
@@ -13497,7 +16331,30 @@
     "us-east-2",
     "us-west-1",
     "us-west-2"
-   ]
+   ],
+   "to_by_from": {
+    "us-east-1": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ],
+    "us-east-2": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ],
+    "us-west-1": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-1",
+     "us-west-2"
+    ],
+    "us-west-2": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ]
+   }
   },
   "us.writer.palmyra-x5-v1:0": {
    "from": [
@@ -13516,7 +16373,30 @@
     "us-east-2",
     "us-west-1",
     "us-west-2"
-   ]
+   ],
+   "to_by_from": {
+    "us-east-1": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ],
+    "us-east-2": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ],
+    "us-west-1": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-1",
+     "us-west-2"
+    ],
+    "us-west-2": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ]
+   }
   },
   "us.xai.grok-4.6": {
    "from": [
@@ -13537,7 +16417,36 @@
     "us-east-2",
     "us-west-1",
     "us-west-2"
-   ]
+   ],
+   "to_by_from": {
+    "ca-central-1": [
+     "ca-central-1",
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ],
+    "us-east-1": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ],
+    "us-east-2": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ],
+    "us-west-1": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-1",
+     "us-west-2"
+    ],
+    "us-west-2": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ]
+   }
   },
   "us.xai.grok-4.7": {
    "from": [
@@ -13558,7 +16467,36 @@
     "us-east-2",
     "us-west-1",
     "us-west-2"
-   ]
+   ],
+   "to_by_from": {
+    "ca-central-1": [
+     "ca-central-1",
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ],
+    "us-east-1": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ],
+    "us-east-2": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ],
+    "us-west-1": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-1",
+     "us-west-2"
+    ],
+    "us-west-2": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ]
+   }
   },
   "us.zai.glm-5.3": {
    "from": [
@@ -13577,7 +16515,30 @@
     "us-east-2",
     "us-west-1",
     "us-west-2"
-   ]
+   ],
+   "to_by_from": {
+    "us-east-1": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ],
+    "us-east-2": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ],
+    "us-west-1": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-1",
+     "us-west-2"
+    ],
+    "us-west-2": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ]
+   }
   },
   "us.zai.glm-5.4": {
    "from": [
@@ -13596,7 +16557,30 @@
     "us-east-2",
     "us-west-1",
     "us-west-2"
-   ]
+   ],
+   "to_by_from": {
+    "us-east-1": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ],
+    "us-east-2": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ],
+    "us-west-1": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-1",
+     "us-west-2"
+    ],
+    "us-west-2": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ]
+   }
   }
  },
  "regions": [
@@ -13615,12 +16599,12 @@
   "ap-northeast-2",
   "ap-northeast-3",
   "ap-south-1",
+  "ap-southeast-1",
   "ap-southeast-2"
  ],
  "skipped_regions": {
   "ap-east-2": 403,
   "ap-south-2": 403,
-  "ap-southeast-1": "The read operation timed out",
   "ap-southeast-3": 403,
   "ap-southeast-4": 403,
   "ap-southeast-5": 403,
@@ -13632,5 +16616,6 @@
   "il-central-1": 403,
   "me-central-1": 500,
   "mx-central-1": 403
- }
+ },
+ "stale": {}
 }

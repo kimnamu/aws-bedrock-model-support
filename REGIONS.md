@@ -1,12 +1,12 @@
 # Which Bedrock model ID to call, by region
 
-Generated from [catalog.json](docs/data/catalog.json) at 2026-12-12T14:36:16Z. "in-region" means the bare model ID has on-demand throughput there; otherwise call the inference profile shown. Legacy models are left out. Search and per-model detail: [the site](https://kimnamu.github.io/aws-bedrock-model-support/).
+Generated from [catalog.json](docs/data/catalog.json) at 2026-12-12T16:35:01Z. "in-region" means the bare model ID has on-demand throughput there; otherwise call the inference profile shown. Legacy models are left out. Search and per-model detail: [the site](https://kimnamu.github.io/aws-bedrock-model-support/).
 
-[us-east-1](#us-east-1), [us-east-2](#us-east-2), [us-west-1](#us-west-1), [us-west-2](#us-west-2), [ca-central-1](#ca-central-1), [sa-east-1](#sa-east-1), [eu-central-1](#eu-central-1), [eu-west-1](#eu-west-1), [eu-west-2](#eu-west-2), [eu-west-3](#eu-west-3), [eu-north-1](#eu-north-1), [ap-northeast-1](#ap-northeast-1), [ap-northeast-2](#ap-northeast-2), [ap-northeast-3](#ap-northeast-3), [ap-south-1](#ap-south-1), [ap-southeast-2](#ap-southeast-2)
+[us-east-1](#us-east-1), [us-east-2](#us-east-2), [us-west-1](#us-west-1), [us-west-2](#us-west-2), [ca-central-1](#ca-central-1), [sa-east-1](#sa-east-1), [eu-central-1](#eu-central-1), [eu-west-1](#eu-west-1), [eu-west-2](#eu-west-2), [eu-west-3](#eu-west-3), [eu-north-1](#eu-north-1), [ap-northeast-1](#ap-northeast-1), [ap-northeast-2](#ap-northeast-2), [ap-northeast-3](#ap-northeast-3), [ap-south-1](#ap-south-1), [ap-southeast-1](#ap-southeast-1), [ap-southeast-2](#ap-southeast-2)
 
 ## us-east-1
 
-99 models.
+101 models.
 
 | Model | Provider | ID to call | Route |
 |---|---|---|---|
@@ -21,6 +21,7 @@ Generated from [catalog.json](docs/data/catalog.json) at 2026-12-12T14:36:16Z. "
 | Titan Text Embeddings V2 | Amazon | `amazon.titan-embed-text-v2:0` | in-region |
 | Titan Multimodal Embeddings G1 | Amazon | `amazon.titan-embed-image-v1` | in-region |
 | Titan Text Embeddings v2 | Amazon | `amazon.titan-embed-g1-text-02` | in-region |
+| Ergo 1.0 | Amazon | `us.amazon.ergo-1.0` | US profile |
 | Claude Fable 5.2 | Anthropic | `us.anthropic.claude-fable-5-2` | US profile |
 | Claude Haiku 5.5 | Anthropic | `us.anthropic.claude-haiku-5-5` | US profile |
 | Claude Sonnet 5.5 | Anthropic | `us.anthropic.claude-sonnet-5-5` | US profile |
@@ -107,12 +108,13 @@ Generated from [catalog.json](docs/data/catalog.json) at 2026-12-12T14:36:16Z. "
 | GLM 5 | Z.AI | `zai.glm-5` | in-region |
 | GLM 4.7 | Z.AI | `zai.glm-4.7` | in-region |
 | GLM 4.7 Flash | Z.AI | `zai.glm-4.7-flash` | in-region |
+| GLM 5.4 | Z.AI | `us.zai.glm-5.4` | US profile |
 | Grok 4.7 | xAI | `us.xai.grok-4.7` | US profile |
 | Grok 4.6 | xAI | `us.xai.grok-4.6` | US profile |
 
 ## us-east-2
 
-88 models.
+90 models.
 
 | Model | Provider | ID to call | Route |
 |---|---|---|---|
@@ -121,6 +123,7 @@ Generated from [catalog.json](docs/data/catalog.json) at 2026-12-12T14:36:16Z. "
 | Nova Micro | Amazon | `us.amazon.nova-micro-v1:0` | US profile |
 | Nova Pro | Amazon | `us.amazon.nova-pro-v1:0` | US profile |
 | Titan Text Embeddings V2 | Amazon | `amazon.titan-embed-text-v2:0` | in-region |
+| Ergo 1.0 | Amazon | `us.amazon.ergo-1.0` | US profile |
 | Claude Fable 5.2 | Anthropic | `us.anthropic.claude-fable-5-2` | US profile |
 | Claude Haiku 5.5 | Anthropic | `us.anthropic.claude-haiku-5-5` | US profile |
 | Claude Sonnet 5.5 | Anthropic | `us.anthropic.claude-sonnet-5-5` | US profile |
@@ -202,18 +205,20 @@ Generated from [catalog.json](docs/data/catalog.json) at 2026-12-12T14:36:16Z. "
 | GLM 5 | Z.AI | `zai.glm-5` | in-region |
 | GLM 4.7 | Z.AI | `zai.glm-4.7` | in-region |
 | GLM 4.7 Flash | Z.AI | `zai.glm-4.7-flash` | in-region |
+| GLM 5.4 | Z.AI | `us.zai.glm-5.4` | US profile |
 | Grok 4.7 | xAI | `us.xai.grok-4.7` | US profile |
 | Grok 4.6 | xAI | `us.xai.grok-4.6` | US profile |
 
 ## us-west-1
 
-36 models.
+38 models.
 
 | Model | Provider | ID to call | Route |
 |---|---|---|---|
 | Nova 2 Lite | Amazon | `us.amazon.nova-2-lite-v1:0` | US profile |
 | Nova Lite | Amazon | `us.amazon.nova-lite-v1:0` | US profile |
 | Nova Pro | Amazon | `us.amazon.nova-pro-v1:0` | US profile |
+| Ergo 1.0 | Amazon | `us.amazon.ergo-1.0` | US profile |
 | Claude Fable 5.2 | Anthropic | `us.anthropic.claude-fable-5-2` | US profile |
 | Claude Haiku 5.5 | Anthropic | `us.anthropic.claude-haiku-5-5` | US profile |
 | Claude Sonnet 5.5 | Anthropic | `us.anthropic.claude-sonnet-5-5` | US profile |
@@ -245,12 +250,13 @@ Generated from [catalog.json](docs/data/catalog.json) at 2026-12-12T14:36:16Z. "
 | GPT 5.4 | OpenAI | `us.openai.gpt-5.4` | US profile |
 | Pegasus v1.5 | TwelveLabs | `us.twelvelabs.pegasus-1-5-v1:0` | US profile |
 | GLM 5.3 | Z.AI | `us.zai.glm-5.3` | US profile |
+| GLM 5.4 | Z.AI | `us.zai.glm-5.4` | US profile |
 | Grok 4.7 | xAI | `us.xai.grok-4.7` | US profile |
 | Grok 4.6 | xAI | `us.xai.grok-4.6` | US profile |
 
 ## us-west-2
 
-100 models.
+102 models.
 
 | Model | Provider | ID to call | Route |
 |---|---|---|---|
@@ -265,6 +271,7 @@ Generated from [catalog.json](docs/data/catalog.json) at 2026-12-12T14:36:16Z. "
 | Titan Text Embeddings V2 | Amazon | `amazon.titan-embed-text-v2:0` | in-region |
 | Titan Multimodal Embeddings G1 | Amazon | `amazon.titan-embed-image-v1` | in-region |
 | Titan Text Embeddings v2 | Amazon | `amazon.titan-embed-g1-text-02` | in-region |
+| Ergo 1.0 | Amazon | `us.amazon.ergo-1.0` | US profile |
 | Claude Fable 5.2 | Anthropic | `us.anthropic.claude-fable-5-2` | US profile |
 | Claude Haiku 5.5 | Anthropic | `us.anthropic.claude-haiku-5-5` | US profile |
 | Claude Sonnet 5.5 | Anthropic | `us.anthropic.claude-sonnet-5-5` | US profile |
@@ -352,12 +359,13 @@ Generated from [catalog.json](docs/data/catalog.json) at 2026-12-12T14:36:16Z. "
 | GLM 5 | Z.AI | `zai.glm-5` | in-region |
 | GLM 4.7 | Z.AI | `zai.glm-4.7` | in-region |
 | GLM 4.7 Flash | Z.AI | `zai.glm-4.7-flash` | in-region |
+| GLM 5.4 | Z.AI | `us.zai.glm-5.4` | US profile |
 | Grok 4.7 | xAI | `us.xai.grok-4.7` | US profile |
 | Grok 4.6 | xAI | `us.xai.grok-4.6` | US profile |
 
 ## ca-central-1
 
-42 models.
+44 models.
 
 | Model | Provider | ID to call | Route |
 |---|---|---|---|
@@ -366,6 +374,7 @@ Generated from [catalog.json](docs/data/catalog.json) at 2026-12-12T14:36:16Z. "
 | Nova Lite | Amazon | `ca.amazon.nova-lite-v1:0` | CA profile |
 | Titan Text Embeddings V2 | Amazon | `amazon.titan-embed-text-v2:0` | in-region |
 | Titan Multimodal Embeddings G1 | Amazon | `amazon.titan-embed-image-v1` | in-region |
+| Ergo 1.0 | Amazon | `global.amazon.ergo-1.0` | global profile |
 | Claude Fable 5.2 | Anthropic | `us.anthropic.claude-fable-5-2` | US profile |
 | Claude Haiku 5.5 | Anthropic | `us.anthropic.claude-haiku-5-5` | US profile |
 | Claude Sonnet 5.5 | Anthropic | `us.anthropic.claude-sonnet-5-5` | US profile |
@@ -401,17 +410,19 @@ Generated from [catalog.json](docs/data/catalog.json) at 2026-12-12T14:36:16Z. "
 | GPT 5.4 | OpenAI | `us.openai.gpt-5.4` | US profile |
 | Pegasus v1.5 | TwelveLabs | `global.twelvelabs.pegasus-1-5-v1:0` | global profile |
 | GLM 5.3 | Z.AI | `global.zai.glm-5.3` | global profile |
+| GLM 5.4 | Z.AI | `global.zai.glm-5.4` | global profile |
 | Grok 4.7 | xAI | `us.xai.grok-4.7` | US profile |
 | Grok 4.6 | xAI | `us.xai.grok-4.6` | US profile |
 
 ## sa-east-1
 
-70 models.
+72 models.
 
 | Model | Provider | ID to call | Route |
 |---|---|---|---|
 | Titan Text Embeddings V2 | Amazon | `amazon.titan-embed-text-v2:0` | in-region |
 | Titan Multimodal Embeddings G1 | Amazon | `amazon.titan-embed-image-v1` | in-region |
+| Ergo 1.0 | Amazon | `global.amazon.ergo-1.0` | global profile |
 | Claude Fable 5.2 | Anthropic | `global.anthropic.claude-fable-5-2` | global profile |
 | Claude Haiku 5.5 | Anthropic | `global.anthropic.claude-haiku-5-5` | global profile |
 | Claude Sonnet 5.5 | Anthropic | `global.anthropic.claude-sonnet-5-5` | global profile |
@@ -478,12 +489,13 @@ Generated from [catalog.json](docs/data/catalog.json) at 2026-12-12T14:36:16Z. "
 | GLM 5 | Z.AI | `zai.glm-5` | in-region |
 | GLM 4.7 | Z.AI | `zai.glm-4.7` | in-region |
 | GLM 4.7 Flash | Z.AI | `zai.glm-4.7-flash` | in-region |
+| GLM 5.4 | Z.AI | `global.zai.glm-5.4` | global profile |
 | Grok 4.7 | xAI | `global.xai.grok-4.7` | global profile |
 | Grok 4.6 | xAI | `global.xai.grok-4.6` | global profile |
 
 ## eu-central-1
 
-55 models.
+57 models.
 
 | Model | Provider | ID to call | Route |
 |---|---|---|---|
@@ -495,6 +507,7 @@ Generated from [catalog.json](docs/data/catalog.json) at 2026-12-12T14:36:16Z. "
 | Nova Pro | Amazon | `eu.amazon.nova-pro-v1:0` | EU profile |
 | Titan Text Embeddings V2 | Amazon | `amazon.titan-embed-text-v2:0` | in-region |
 | Titan Multimodal Embeddings G1 | Amazon | `amazon.titan-embed-image-v1` | in-region |
+| Ergo 1.0 | Amazon | `global.amazon.ergo-1.0` | global profile |
 | Claude Fable 5.2 | Anthropic | `global.anthropic.claude-fable-5-2` | global profile |
 | Claude Haiku 5.5 | Anthropic | `eu.anthropic.claude-haiku-5-5` | EU profile |
 | Claude Sonnet 5.5 | Anthropic | `eu.anthropic.claude-sonnet-5-5` | EU profile |
@@ -540,12 +553,13 @@ Generated from [catalog.json](docs/data/catalog.json) at 2026-12-12T14:36:16Z. "
 | Pegasus v1.5 | TwelveLabs | `global.twelvelabs.pegasus-1-5-v1:0` | global profile |
 | GLM 5.3 | Z.AI | `global.zai.glm-5.3` | global profile |
 | GLM 4.7 Flash | Z.AI | `zai.glm-4.7-flash` | in-region |
+| GLM 5.4 | Z.AI | `global.zai.glm-5.4` | global profile |
 | Grok 4.7 | xAI | `global.xai.grok-4.7` | global profile |
 | Grok 4.6 | xAI | `global.xai.grok-4.6` | global profile |
 
 ## eu-west-1
 
-71 models.
+73 models.
 
 | Model | Provider | ID to call | Route |
 |---|---|---|---|
@@ -555,6 +569,7 @@ Generated from [catalog.json](docs/data/catalog.json) at 2026-12-12T14:36:16Z. "
 | Nova Pro | Amazon | `eu.amazon.nova-pro-v1:0` | EU profile |
 | Titan Text Embeddings V2 | Amazon | `amazon.titan-embed-text-v2:0` | in-region |
 | Titan Multimodal Embeddings G1 | Amazon | `amazon.titan-embed-image-v1` | in-region |
+| Ergo 1.0 | Amazon | `global.amazon.ergo-1.0` | global profile |
 | Claude Fable 5.2 | Anthropic | `global.anthropic.claude-fable-5-2` | global profile |
 | Claude Haiku 5.5 | Anthropic | `eu.anthropic.claude-haiku-5-5` | EU profile |
 | Claude Sonnet 5.5 | Anthropic | `eu.anthropic.claude-sonnet-5-5` | EU profile |
@@ -618,12 +633,13 @@ Generated from [catalog.json](docs/data/catalog.json) at 2026-12-12T14:36:16Z. "
 | Marengo Embed v2.7 | TwelveLabs | `twelvelabs.marengo-embed-2-7-v1:0` | in-region |
 | GLM 5.3 | Z.AI | `global.zai.glm-5.3` | global profile |
 | GLM 4.7 Flash | Z.AI | `zai.glm-4.7-flash` | in-region |
+| GLM 5.4 | Z.AI | `global.zai.glm-5.4` | global profile |
 | Grok 4.7 | xAI | `global.xai.grok-4.7` | global profile |
 | Grok 4.6 | xAI | `global.xai.grok-4.6` | global profile |
 
 ## eu-west-2
 
-76 models.
+78 models.
 
 | Model | Provider | ID to call | Route |
 |---|---|---|---|
@@ -633,6 +649,7 @@ Generated from [catalog.json](docs/data/catalog.json) at 2026-12-12T14:36:16Z. "
 | Nova Pro | Amazon | `amazon.nova-pro-v1:0` | in-region |
 | Titan Text Embeddings V2 | Amazon | `amazon.titan-embed-text-v2:0` | in-region |
 | Titan Multimodal Embeddings G1 | Amazon | `amazon.titan-embed-image-v1` | in-region |
+| Ergo 1.0 | Amazon | `global.amazon.ergo-1.0` | global profile |
 | Claude Fable 5.2 | Anthropic | `global.anthropic.claude-fable-5-2` | global profile |
 | Claude Haiku 5.5 | Anthropic | `eu.anthropic.claude-haiku-5-5` | EU profile |
 | Claude Sonnet 5.5 | Anthropic | `eu.anthropic.claude-sonnet-5-5` | EU profile |
@@ -701,12 +718,13 @@ Generated from [catalog.json](docs/data/catalog.json) at 2026-12-12T14:36:16Z. "
 | GLM 5 | Z.AI | `zai.glm-5` | in-region |
 | GLM 4.7 | Z.AI | `zai.glm-4.7` | in-region |
 | GLM 4.7 Flash | Z.AI | `zai.glm-4.7-flash` | in-region |
+| GLM 5.4 | Z.AI | `global.zai.glm-5.4` | global profile |
 | Grok 4.7 | xAI | `global.xai.grok-4.7` | global profile |
 | Grok 4.6 | xAI | `global.xai.grok-4.6` | global profile |
 
 ## eu-west-3
 
-43 models.
+45 models.
 
 | Model | Provider | ID to call | Route |
 |---|---|---|---|
@@ -716,6 +734,7 @@ Generated from [catalog.json](docs/data/catalog.json) at 2026-12-12T14:36:16Z. "
 | Nova Pro | Amazon | `eu.amazon.nova-pro-v1:0` | EU profile |
 | Titan Text Embeddings V2 | Amazon | `amazon.titan-embed-text-v2:0` | in-region |
 | Titan Multimodal Embeddings G1 | Amazon | `amazon.titan-embed-image-v1` | in-region |
+| Ergo 1.0 | Amazon | `global.amazon.ergo-1.0` | global profile |
 | Claude Fable 5.2 | Anthropic | `global.anthropic.claude-fable-5-2` | global profile |
 | Claude Haiku 5.5 | Anthropic | `eu.anthropic.claude-haiku-5-5` | EU profile |
 | Claude Sonnet 5.5 | Anthropic | `eu.anthropic.claude-sonnet-5-5` | EU profile |
@@ -751,12 +770,13 @@ Generated from [catalog.json](docs/data/catalog.json) at 2026-12-12T14:36:16Z. "
 | GPT 5.4 | OpenAI | `global.openai.gpt-5.4` | global profile |
 | Pegasus v1.5 | TwelveLabs | `global.twelvelabs.pegasus-1-5-v1:0` | global profile |
 | GLM 5.3 | Z.AI | `global.zai.glm-5.3` | global profile |
+| GLM 5.4 | Z.AI | `global.zai.glm-5.4` | global profile |
 | Grok 4.7 | xAI | `global.xai.grok-4.7` | global profile |
 | Grok 4.6 | xAI | `global.xai.grok-4.6` | global profile |
 
 ## eu-north-1
 
-57 models.
+59 models.
 
 | Model | Provider | ID to call | Route |
 |---|---|---|---|
@@ -767,6 +787,7 @@ Generated from [catalog.json](docs/data/catalog.json) at 2026-12-12T14:36:16Z. "
 | Nova Micro | Amazon | `eu.amazon.nova-micro-v1:0` | EU profile |
 | Nova Pro | Amazon | `eu.amazon.nova-pro-v1:0` | EU profile |
 | Titan Text Embeddings V2 | Amazon | `amazon.titan-embed-text-v2:0` | in-region |
+| Ergo 1.0 | Amazon | `global.amazon.ergo-1.0` | global profile |
 | Claude Fable 5.2 | Anthropic | `global.anthropic.claude-fable-5-2` | global profile |
 | Claude Haiku 5.5 | Anthropic | `eu.anthropic.claude-haiku-5-5` | EU profile |
 | Claude Sonnet 5.5 | Anthropic | `eu.anthropic.claude-sonnet-5-5` | EU profile |
@@ -815,12 +836,13 @@ Generated from [catalog.json](docs/data/catalog.json) at 2026-12-12T14:36:16Z. "
 | GLM 5 | Z.AI | `zai.glm-5` | in-region |
 | GLM 4.7 | Z.AI | `zai.glm-4.7` | in-region |
 | GLM 4.7 Flash | Z.AI | `zai.glm-4.7-flash` | in-region |
+| GLM 5.4 | Z.AI | `global.zai.glm-5.4` | global profile |
 | Grok 4.7 | xAI | `global.xai.grok-4.7` | global profile |
 | Grok 4.6 | xAI | `global.xai.grok-4.6` | global profile |
 
 ## ap-northeast-1
 
-80 models.
+82 models.
 
 | Model | Provider | ID to call | Route |
 |---|---|---|---|
@@ -833,6 +855,7 @@ Generated from [catalog.json](docs/data/catalog.json) at 2026-12-12T14:36:16Z. "
 | Nova Micro | Amazon | `apac.amazon.nova-micro-v1:0` | APAC profile |
 | Nova Pro | Amazon | `apac.amazon.nova-pro-v1:0` | APAC profile |
 | Titan Text Embeddings V2 | Amazon | `amazon.titan-embed-text-v2:0` | in-region |
+| Ergo 1.0 | Amazon | `global.amazon.ergo-1.0` | global profile |
 | Claude Fable 5.2 | Anthropic | `global.anthropic.claude-fable-5-2` | global profile |
 | Claude Haiku 5.5 | Anthropic | `jp.anthropic.claude-haiku-5-5` | JP profile |
 | Claude Sonnet 5.5 | Anthropic | `jp.anthropic.claude-sonnet-5-5` | JP profile |
@@ -902,12 +925,13 @@ Generated from [catalog.json](docs/data/catalog.json) at 2026-12-12T14:36:16Z. "
 | GLM 5 | Z.AI | `zai.glm-5` | in-region |
 | GLM 4.7 | Z.AI | `zai.glm-4.7` | in-region |
 | GLM 4.7 Flash | Z.AI | `zai.glm-4.7-flash` | in-region |
+| GLM 5.4 | Z.AI | `global.zai.glm-5.4` | global profile |
 | Grok 4.7 | xAI | `global.xai.grok-4.7` | global profile |
 | Grok 4.6 | xAI | `global.xai.grok-4.6` | global profile |
 
 ## ap-northeast-2
 
-40 models.
+42 models.
 
 | Model | Provider | ID to call | Route |
 |---|---|---|---|
@@ -916,6 +940,7 @@ Generated from [catalog.json](docs/data/catalog.json) at 2026-12-12T14:36:16Z. "
 | Nova Micro | Amazon | `apac.amazon.nova-micro-v1:0` | APAC profile |
 | Nova Pro | Amazon | `apac.amazon.nova-pro-v1:0` | APAC profile |
 | Titan Text Embeddings V2 | Amazon | `amazon.titan-embed-text-v2:0` | in-region |
+| Ergo 1.0 | Amazon | `global.amazon.ergo-1.0` | global profile |
 | Claude Fable 5.2 | Anthropic | `global.anthropic.claude-fable-5-2` | global profile |
 | Claude Haiku 5.5 | Anthropic | `global.anthropic.claude-haiku-5-5` | global profile |
 | Claude Sonnet 5.5 | Anthropic | `global.anthropic.claude-sonnet-5-5` | global profile |
@@ -949,16 +974,18 @@ Generated from [catalog.json](docs/data/catalog.json) at 2026-12-12T14:36:16Z. "
 | Marengo Embed 3.0 | TwelveLabs | `twelvelabs.marengo-embed-3-0-v1:0` | in-region |
 | Marengo Embed v2.7 | TwelveLabs | `twelvelabs.marengo-embed-2-7-v1:0` | in-region |
 | GLM 5.3 | Z.AI | `global.zai.glm-5.3` | global profile |
+| GLM 5.4 | Z.AI | `global.zai.glm-5.4` | global profile |
 | Grok 4.7 | xAI | `global.xai.grok-4.7` | global profile |
 | Grok 4.6 | xAI | `global.xai.grok-4.6` | global profile |
 
 ## ap-northeast-3
 
-34 models.
+36 models.
 
 | Model | Provider | ID to call | Route |
 |---|---|---|---|
 | Titan Text Embeddings V2 | Amazon | `amazon.titan-embed-text-v2:0` | in-region |
+| Ergo 1.0 | Amazon | `global.amazon.ergo-1.0` | global profile |
 | Claude Fable 5.2 | Anthropic | `global.anthropic.claude-fable-5-2` | global profile |
 | Claude Haiku 5.5 | Anthropic | `jp.anthropic.claude-haiku-5-5` | JP profile |
 | Claude Sonnet 5.5 | Anthropic | `jp.anthropic.claude-sonnet-5-5` | JP profile |
@@ -990,12 +1017,13 @@ Generated from [catalog.json](docs/data/catalog.json) at 2026-12-12T14:36:16Z. "
 | GPT 5.4 | OpenAI | `global.openai.gpt-5.4` | global profile |
 | Pegasus v1.5 | TwelveLabs | `global.twelvelabs.pegasus-1-5-v1:0` | global profile |
 | GLM 5.3 | Z.AI | `global.zai.glm-5.3` | global profile |
+| GLM 5.4 | Z.AI | `global.zai.glm-5.4` | global profile |
 | Grok 4.7 | xAI | `global.xai.grok-4.7` | global profile |
 | Grok 4.6 | xAI | `global.xai.grok-4.6` | global profile |
 
 ## ap-south-1
 
-77 models.
+79 models.
 
 | Model | Provider | ID to call | Route |
 |---|---|---|---|
@@ -1005,6 +1033,7 @@ Generated from [catalog.json](docs/data/catalog.json) at 2026-12-12T14:36:16Z. "
 | Nova Pro | Amazon | `apac.amazon.nova-pro-v1:0` | APAC profile |
 | Titan Text Embeddings V2 | Amazon | `amazon.titan-embed-text-v2:0` | in-region |
 | Titan Multimodal Embeddings G1 | Amazon | `amazon.titan-embed-image-v1` | in-region |
+| Ergo 1.0 | Amazon | `global.amazon.ergo-1.0` | global profile |
 | Claude Fable 5.2 | Anthropic | `global.anthropic.claude-fable-5-2` | global profile |
 | Claude Haiku 5.5 | Anthropic | `global.anthropic.claude-haiku-5-5` | global profile |
 | Claude Sonnet 5.5 | Anthropic | `global.anthropic.claude-sonnet-5-5` | global profile |
@@ -1074,12 +1103,61 @@ Generated from [catalog.json](docs/data/catalog.json) at 2026-12-12T14:36:16Z. "
 | GLM 5 | Z.AI | `zai.glm-5` | in-region |
 | GLM 4.7 | Z.AI | `zai.glm-4.7` | in-region |
 | GLM 4.7 Flash | Z.AI | `zai.glm-4.7-flash` | in-region |
+| GLM 5.4 | Z.AI | `global.zai.glm-5.4` | global profile |
+| Grok 4.7 | xAI | `global.xai.grok-4.7` | global profile |
+| Grok 4.6 | xAI | `global.xai.grok-4.6` | global profile |
+
+## ap-southeast-1
+
+41 models.
+
+| Model | Provider | ID to call | Route |
+|---|---|---|---|
+| Nova 2 Lite | Amazon | `global.amazon.nova-2-lite-v1:0` | global profile |
+| Nova Lite | Amazon | `apac.amazon.nova-lite-v1:0` | APAC profile |
+| Nova Micro | Amazon | `apac.amazon.nova-micro-v1:0` | APAC profile |
+| Nova Pro | Amazon | `apac.amazon.nova-pro-v1:0` | APAC profile |
+| Ergo 1.0 | Amazon | `global.amazon.ergo-1.0` | global profile |
+| Claude Fable 5.2 | Anthropic | `global.anthropic.claude-fable-5-2` | global profile |
+| Claude Haiku 5.5 | Anthropic | `global.anthropic.claude-haiku-5-5` | global profile |
+| Claude Sonnet 5.5 | Anthropic | `global.anthropic.claude-sonnet-5-5` | global profile |
+| Claude Opus 5.5 | Anthropic | `global.anthropic.claude-opus-5-5` | global profile |
+| Claude Fable 5.1 | Anthropic | `global.anthropic.claude-fable-5-1` | global profile |
+| Claude Opus 5 | Anthropic | `global.anthropic.claude-opus-5` | global profile |
+| Claude Sonnet 5 | Anthropic | `anthropic.claude-sonnet-5` | in-region |
+| Claude Fable 5 | Anthropic | `global.anthropic.claude-fable-5` | global profile |
+| Claude Opus 4.8 | Anthropic | `global.anthropic.claude-opus-4-8` | global profile |
+| Claude Opus 4.7 | Anthropic | `global.anthropic.claude-opus-4-7` | global profile |
+| Claude Sonnet 4.6 | Anthropic | `global.anthropic.claude-sonnet-4-6` | global profile |
+| Claude Opus 4.6 | Anthropic | `global.anthropic.claude-opus-4-6-v1` | global profile |
+| Claude Haiku 4.5 | Anthropic | `global.anthropic.claude-haiku-4-5-20251001-v1:0` | global profile |
+| Embed v4 | Cohere | `global.cohere.embed-v4:0` | global profile |
+| Embed English | Cohere | `cohere.embed-english-v3` | in-region |
+| Embed Multilingual | Cohere | `cohere.embed-multilingual-v3` | in-region |
+| Kimi K3.1 | Moonshot AI | `global.moonshotai.kimi-k3.1` | global profile |
+| Kimi K3 | Moonshot AI | `global.moonshotai.kimi-k3` | global profile |
+| GPT-6.3 Astra | OpenAI | `global.openai.gpt-6.3-astra` | global profile |
+| GPT-6.2 Astra | OpenAI | `global.openai.gpt-6.2-astra` | global profile |
+| GPT-6.2 Sol | OpenAI | `global.openai.gpt-6.2-sol` | global profile |
+| GPT-6.1 Terra | OpenAI | `global.openai.gpt-6.1-terra` | global profile |
+| GPT-6.1 Sol | OpenAI | `global.openai.gpt-6.1-sol` | global profile |
+| GPT-6 Luna | OpenAI | `global.openai.gpt-6-luna` | global profile |
+| GPT-6 Sol | OpenAI | `global.openai.gpt-6-sol` | global profile |
+| GPT-6 Astra | OpenAI | `global.openai.gpt-6-astra` | global profile |
+| GPT-5.6 Luna | OpenAI | `global.openai.gpt-5.6-luna` | global profile |
+| GPT-5.6 Sol | OpenAI | `global.openai.gpt-5.6-sol` | global profile |
+| GPT-5.6 Terra | OpenAI | `global.openai.gpt-5.6-terra` | global profile |
+| GPT 5.5 | OpenAI | `global.openai.gpt-5.5` | global profile |
+| GPT 5.4 | OpenAI | `global.openai.gpt-5.4` | global profile |
+| Pegasus v1.5 | TwelveLabs | `global.twelvelabs.pegasus-1-5-v1:0` | global profile |
+| GLM 5.3 | Z.AI | `global.zai.glm-5.3` | global profile |
+| GLM 5.4 | Z.AI | `global.zai.glm-5.4` | global profile |
 | Grok 4.7 | xAI | `global.xai.grok-4.7` | global profile |
 | Grok 4.6 | xAI | `global.xai.grok-4.6` | global profile |
 
 ## ap-southeast-2
 
-78 models.
+80 models.
 
 | Model | Provider | ID to call | Route |
 |---|---|---|---|
@@ -1089,6 +1167,7 @@ Generated from [catalog.json](docs/data/catalog.json) at 2026-12-12T14:36:16Z. "
 | Nova Pro | Amazon | `amazon.nova-pro-v1:0` | in-region |
 | Titan Text Embeddings V2 | Amazon | `amazon.titan-embed-text-v2:0` | in-region |
 | Titan Multimodal Embeddings G1 | Amazon | `amazon.titan-embed-image-v1` | in-region |
+| Ergo 1.0 | Amazon | `global.amazon.ergo-1.0` | global profile |
 | Claude Fable 5.2 | Anthropic | `global.anthropic.claude-fable-5-2` | global profile |
 | Claude Haiku 5.5 | Anthropic | `au.anthropic.claude-haiku-5-5` | AU profile |
 | Claude Sonnet 5.5 | Anthropic | `au.anthropic.claude-sonnet-5-5` | AU profile |
@@ -1159,5 +1238,6 @@ Generated from [catalog.json](docs/data/catalog.json) at 2026-12-12T14:36:16Z. "
 | GLM 5 | Z.AI | `zai.glm-5` | in-region |
 | GLM 4.7 | Z.AI | `zai.glm-4.7` | in-region |
 | GLM 4.7 Flash | Z.AI | `zai.glm-4.7-flash` | in-region |
+| GLM 5.4 | Z.AI | `global.zai.glm-5.4` | global profile |
 | Grok 4.7 | xAI | `global.xai.grok-4.7` | global profile |
 | Grok 4.6 | xAI | `global.xai.grok-4.6` | global profile |
