@@ -1,0 +1,14 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "aws-bedrock-model-support",
+  "description": "Amazon Bedrock model ID, inference profile and parameter lookups by region.",
+  "owner": {"name": "kimnamu", "url": "https://github.com/kimnamu"},
+  "plugins": [
+    {
+      "name": "bedrock-model-id",
+      "source": "./",
+      "description": "Which Bedrock model ID or inference profile to call from each region, which Converse parameters each model rejects, and when it retires.",
+      "license": "MIT"
+    }
+  ]
+}

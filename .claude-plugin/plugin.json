@@ -1,0 +1,10 @@
+{
+  "name": "bedrock-model-id",
+  "version": "0.1.0",
+  "description": "Which Amazon Bedrock model ID or inference profile to call from each AWS region, which Converse parameters each model rejects, and retirement dates, from hourly-refreshed public JSON.",
+  "author": {"name": "kimnamu", "url": "https://github.com/kimnamu"},
+  "homepage": "https://kimnamu.github.io/aws-bedrock-model-support/",
+  "repository": "https://github.com/kimnamu/aws-bedrock-model-support",
+  "license": "MIT",
+  "keywords": ["aws", "bedrock", "inference-profiles", "model-ids", "converse-api"]
+}

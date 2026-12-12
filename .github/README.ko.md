@@ -31,4 +31,14 @@ curl -s https://kimnamu.github.io/aws-bedrock-model-support/data/catalog.json \
   | jq '.models["anthropic.claude-opus-5-5"].profiles'
 ```
 
+## Claude Code에서 쓰기
+
+이 저장소는 Claude Code 플러그인이기도 합니다. 플러그인의 스킬이 같은 JSON을 읽어 오기 때문에, 에이전트가 기억에 의존해 ID를 짐작하지 않고 리전에 맞는 ID를 골라 줍니다.
+
+```
+/plugin install bedrock-model-id --marketplace kimnamu/aws-bedrock-model-support
+```
+
+예전 버전이라면 `/plugin marketplace add kimnamu/aws-bedrock-model-support`를 먼저 실행하고 `/plugin install bedrock-model-id@aws-bedrock-model-support`로 설치하면 됩니다. 다른 에이전트는 [skills/bedrock-model-id/SKILL.md](../skills/bedrock-model-id/SKILL.md)를 바로 읽으면 됩니다.
+
 AWS가 만든 페이지가 아니라 개인이 운영하는 커뮤니티 프로젝트입니다. 틀린 값을 발견하면 이슈로 알려 주세요.
