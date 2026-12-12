@@ -1,12 +1,12 @@
 # Which Bedrock model ID to call, by region
 
-Generated from [catalog.json](docs/data/catalog.json) at 2026-12-08T06:09:36Z. "in-region" means the bare model ID has on-demand throughput there; otherwise call the inference profile shown. Legacy models are left out. Search and per-model detail: [the site](https://kimnamu.github.io/aws-bedrock-model-support/).
+Generated from [catalog.json](docs/data/catalog.json) at 2026-12-12T14:36:16Z. "in-region" means the bare model ID has on-demand throughput there; otherwise call the inference profile shown. Legacy models are left out. Search and per-model detail: [the site](https://kimnamu.github.io/aws-bedrock-model-support/).
 
-[us-east-1](#us-east-1), [us-east-2](#us-east-2), [us-west-1](#us-west-1), [us-west-2](#us-west-2), [ca-central-1](#ca-central-1), [sa-east-1](#sa-east-1), [eu-central-1](#eu-central-1), [eu-west-1](#eu-west-1), [eu-west-2](#eu-west-2), [eu-west-3](#eu-west-3), [eu-north-1](#eu-north-1), [ap-northeast-1](#ap-northeast-1), [ap-northeast-2](#ap-northeast-2), [ap-northeast-3](#ap-northeast-3), [ap-south-1](#ap-south-1), [ap-southeast-1](#ap-southeast-1), [ap-southeast-2](#ap-southeast-2)
+[us-east-1](#us-east-1), [us-east-2](#us-east-2), [us-west-1](#us-west-1), [us-west-2](#us-west-2), [ca-central-1](#ca-central-1), [sa-east-1](#sa-east-1), [eu-central-1](#eu-central-1), [eu-west-1](#eu-west-1), [eu-west-2](#eu-west-2), [eu-west-3](#eu-west-3), [eu-north-1](#eu-north-1), [ap-northeast-1](#ap-northeast-1), [ap-northeast-2](#ap-northeast-2), [ap-northeast-3](#ap-northeast-3), [ap-south-1](#ap-south-1), [ap-southeast-2](#ap-southeast-2)
 
 ## us-east-1
 
-102 models.
+99 models.
 
 | Model | Provider | ID to call | Route |
 |---|---|---|---|
@@ -21,8 +21,6 @@ Generated from [catalog.json](docs/data/catalog.json) at 2026-12-08T06:09:36Z. "
 | Titan Text Embeddings V2 | Amazon | `amazon.titan-embed-text-v2:0` | in-region |
 | Titan Multimodal Embeddings G1 | Amazon | `amazon.titan-embed-image-v1` | in-region |
 | Titan Text Embeddings v2 | Amazon | `amazon.titan-embed-g1-text-02` | in-region |
-| Amazon Ergo 1.0 | Amazon | `us.amazon.ergo-1.0` | US profile |
-| Nova Premier | Amazon | `us.amazon.nova-premier-v1:0` | US profile |
 | Claude Fable 5.2 | Anthropic | `us.anthropic.claude-fable-5-2` | US profile |
 | Claude Haiku 5.5 | Anthropic | `us.anthropic.claude-haiku-5-5` | US profile |
 | Claude Sonnet 5.5 | Anthropic | `us.anthropic.claude-sonnet-5-5` | US profile |
@@ -35,7 +33,6 @@ Generated from [catalog.json](docs/data/catalog.json) at 2026-12-08T06:09:36Z. "
 | Claude Opus 4.7 | Anthropic | `us.anthropic.claude-opus-4-7` | US profile |
 | Claude Sonnet 4.6 | Anthropic | `us.anthropic.claude-sonnet-4-6` | US profile |
 | Claude Opus 4.6 | Anthropic | `us.anthropic.claude-opus-4-6-v1` | US profile |
-| Claude Opus 4.5 | Anthropic | `us.anthropic.claude-opus-4-5-20251101-v1:0` | US profile |
 | Claude Haiku 4.5 | Anthropic | `us.anthropic.claude-haiku-4-5-20251001-v1:0` | US profile |
 | Embed v4 | Cohere | `cohere.embed-v4:0` | in-region |
 | Embed English | Cohere | `cohere.embed-english-v3` | in-region |
@@ -67,6 +64,7 @@ Generated from [catalog.json](docs/data/catalog.json) at 2026-12-08T06:09:36Z. "
 | Nemotron Nano 3 30B | NVIDIA | `nvidia.nemotron-nano-3-30b` | in-region |
 | NVIDIA Nemotron Nano 12B v2 VL BF16 | NVIDIA | `nvidia.nemotron-nano-12b-v2` | in-region |
 | NVIDIA Nemotron Nano 9B v2 | NVIDIA | `nvidia.nemotron-nano-9b-v2` | in-region |
+| GPT-6.3 Astra | OpenAI | `us.openai.gpt-6.3-astra` | US profile |
 | GPT-6.2 Astra | OpenAI | `us.openai.gpt-6.2-astra` | US profile |
 | GPT-6.2 Sol | OpenAI | `us.openai.gpt-6.2-sol` | US profile |
 | GPT-6.1 Terra | OpenAI | `us.openai.gpt-6.1-terra` | US profile |
@@ -109,13 +107,12 @@ Generated from [catalog.json](docs/data/catalog.json) at 2026-12-08T06:09:36Z. "
 | GLM 5 | Z.AI | `zai.glm-5` | in-region |
 | GLM 4.7 | Z.AI | `zai.glm-4.7` | in-region |
 | GLM 4.7 Flash | Z.AI | `zai.glm-4.7-flash` | in-region |
-| Z.AI GLM 5.4 | Z.AI | `us.zai.glm-5.4` | US profile |
 | Grok 4.7 | xAI | `us.xai.grok-4.7` | US profile |
 | Grok 4.6 | xAI | `us.xai.grok-4.6` | US profile |
 
 ## us-east-2
 
-91 models.
+88 models.
 
 | Model | Provider | ID to call | Route |
 |---|---|---|---|
@@ -124,8 +121,6 @@ Generated from [catalog.json](docs/data/catalog.json) at 2026-12-08T06:09:36Z. "
 | Nova Micro | Amazon | `us.amazon.nova-micro-v1:0` | US profile |
 | Nova Pro | Amazon | `us.amazon.nova-pro-v1:0` | US profile |
 | Titan Text Embeddings V2 | Amazon | `amazon.titan-embed-text-v2:0` | in-region |
-| Amazon Ergo 1.0 | Amazon | `us.amazon.ergo-1.0` | US profile |
-| Nova Premier | Amazon | `us.amazon.nova-premier-v1:0` | US profile |
 | Claude Fable 5.2 | Anthropic | `us.anthropic.claude-fable-5-2` | US profile |
 | Claude Haiku 5.5 | Anthropic | `us.anthropic.claude-haiku-5-5` | US profile |
 | Claude Sonnet 5.5 | Anthropic | `us.anthropic.claude-sonnet-5-5` | US profile |
@@ -138,7 +133,6 @@ Generated from [catalog.json](docs/data/catalog.json) at 2026-12-08T06:09:36Z. "
 | Claude Opus 4.7 | Anthropic | `us.anthropic.claude-opus-4-7` | US profile |
 | Claude Sonnet 4.6 | Anthropic | `us.anthropic.claude-sonnet-4-6` | US profile |
 | Claude Opus 4.6 | Anthropic | `us.anthropic.claude-opus-4-6-v1` | US profile |
-| Claude Opus 4.5 | Anthropic | `us.anthropic.claude-opus-4-5-20251101-v1:0` | US profile |
 | Claude Haiku 4.5 | Anthropic | `us.anthropic.claude-haiku-4-5-20251001-v1:0` | US profile |
 | Embed v4 | Cohere | `us.cohere.embed-v4:0` | US profile |
 | DeepSeek V3.2 | DeepSeek | `deepseek.v3.2` | in-region |
@@ -166,6 +160,7 @@ Generated from [catalog.json](docs/data/catalog.json) at 2026-12-08T06:09:36Z. "
 | Nemotron Nano 3 30B | NVIDIA | `nvidia.nemotron-nano-3-30b` | in-region |
 | NVIDIA Nemotron Nano 12B v2 VL BF16 | NVIDIA | `nvidia.nemotron-nano-12b-v2` | in-region |
 | NVIDIA Nemotron Nano 9B v2 | NVIDIA | `nvidia.nemotron-nano-9b-v2` | in-region |
+| GPT-6.3 Astra | OpenAI | `us.openai.gpt-6.3-astra` | US profile |
 | GPT-6.2 Astra | OpenAI | `us.openai.gpt-6.2-astra` | US profile |
 | GPT-6.2 Sol | OpenAI | `us.openai.gpt-6.2-sol` | US profile |
 | GPT-6.1 Terra | OpenAI | `us.openai.gpt-6.1-terra` | US profile |
@@ -207,20 +202,18 @@ Generated from [catalog.json](docs/data/catalog.json) at 2026-12-08T06:09:36Z. "
 | GLM 5 | Z.AI | `zai.glm-5` | in-region |
 | GLM 4.7 | Z.AI | `zai.glm-4.7` | in-region |
 | GLM 4.7 Flash | Z.AI | `zai.glm-4.7-flash` | in-region |
-| Z.AI GLM 5.4 | Z.AI | `us.zai.glm-5.4` | US profile |
 | Grok 4.7 | xAI | `us.xai.grok-4.7` | US profile |
 | Grok 4.6 | xAI | `us.xai.grok-4.6` | US profile |
 
 ## us-west-1
 
-38 models.
+36 models.
 
 | Model | Provider | ID to call | Route |
 |---|---|---|---|
 | Nova 2 Lite | Amazon | `us.amazon.nova-2-lite-v1:0` | US profile |
 | Nova Lite | Amazon | `us.amazon.nova-lite-v1:0` | US profile |
 | Nova Pro | Amazon | `us.amazon.nova-pro-v1:0` | US profile |
-| Amazon Ergo 1.0 | Amazon | `us.amazon.ergo-1.0` | US profile |
 | Claude Fable 5.2 | Anthropic | `us.anthropic.claude-fable-5-2` | US profile |
 | Claude Haiku 5.5 | Anthropic | `us.anthropic.claude-haiku-5-5` | US profile |
 | Claude Sonnet 5.5 | Anthropic | `us.anthropic.claude-sonnet-5-5` | US profile |
@@ -233,11 +226,11 @@ Generated from [catalog.json](docs/data/catalog.json) at 2026-12-08T06:09:36Z. "
 | Claude Opus 4.7 | Anthropic | `us.anthropic.claude-opus-4-7` | US profile |
 | Claude Sonnet 4.6 | Anthropic | `us.anthropic.claude-sonnet-4-6` | US profile |
 | Claude Opus 4.6 | Anthropic | `us.anthropic.claude-opus-4-6-v1` | US profile |
-| Claude Opus 4.5 | Anthropic | `us.anthropic.claude-opus-4-5-20251101-v1:0` | US profile |
 | Claude Haiku 4.5 | Anthropic | `us.anthropic.claude-haiku-4-5-20251001-v1:0` | US profile |
 | Embed v4 | Cohere | `us.cohere.embed-v4:0` | US profile |
 | Kimi K3.1 | Moonshot AI | `us.moonshotai.kimi-k3.1` | US profile |
 | Kimi K3 | Moonshot AI | `us.moonshotai.kimi-k3` | US profile |
+| GPT-6.3 Astra | OpenAI | `us.openai.gpt-6.3-astra` | US profile |
 | GPT-6.2 Astra | OpenAI | `us.openai.gpt-6.2-astra` | US profile |
 | GPT-6.2 Sol | OpenAI | `us.openai.gpt-6.2-sol` | US profile |
 | GPT-6.1 Terra | OpenAI | `us.openai.gpt-6.1-terra` | US profile |
@@ -252,13 +245,12 @@ Generated from [catalog.json](docs/data/catalog.json) at 2026-12-08T06:09:36Z. "
 | GPT 5.4 | OpenAI | `us.openai.gpt-5.4` | US profile |
 | Pegasus v1.5 | TwelveLabs | `us.twelvelabs.pegasus-1-5-v1:0` | US profile |
 | GLM 5.3 | Z.AI | `us.zai.glm-5.3` | US profile |
-| Z.AI GLM 5.4 | Z.AI | `us.zai.glm-5.4` | US profile |
 | Grok 4.7 | xAI | `us.xai.grok-4.7` | US profile |
 | Grok 4.6 | xAI | `us.xai.grok-4.6` | US profile |
 
 ## us-west-2
 
-103 models.
+100 models.
 
 | Model | Provider | ID to call | Route |
 |---|---|---|---|
@@ -273,8 +265,6 @@ Generated from [catalog.json](docs/data/catalog.json) at 2026-12-08T06:09:36Z. "
 | Titan Text Embeddings V2 | Amazon | `amazon.titan-embed-text-v2:0` | in-region |
 | Titan Multimodal Embeddings G1 | Amazon | `amazon.titan-embed-image-v1` | in-region |
 | Titan Text Embeddings v2 | Amazon | `amazon.titan-embed-g1-text-02` | in-region |
-| Amazon Ergo 1.0 | Amazon | `us.amazon.ergo-1.0` | US profile |
-| Nova Premier | Amazon | `us.amazon.nova-premier-v1:0` | US profile |
 | Claude Fable 5.2 | Anthropic | `us.anthropic.claude-fable-5-2` | US profile |
 | Claude Haiku 5.5 | Anthropic | `us.anthropic.claude-haiku-5-5` | US profile |
 | Claude Sonnet 5.5 | Anthropic | `us.anthropic.claude-sonnet-5-5` | US profile |
@@ -287,7 +277,6 @@ Generated from [catalog.json](docs/data/catalog.json) at 2026-12-08T06:09:36Z. "
 | Claude Opus 4.7 | Anthropic | `us.anthropic.claude-opus-4-7` | US profile |
 | Claude Sonnet 4.6 | Anthropic | `us.anthropic.claude-sonnet-4-6` | US profile |
 | Claude Opus 4.6 | Anthropic | `us.anthropic.claude-opus-4-6-v1` | US profile |
-| Claude Opus 4.5 | Anthropic | `us.anthropic.claude-opus-4-5-20251101-v1:0` | US profile |
 | Claude Haiku 4.5 | Anthropic | `us.anthropic.claude-haiku-4-5-20251001-v1:0` | US profile |
 | Embed v4 | Cohere | `us.cohere.embed-v4:0` | US profile |
 | Embed English | Cohere | `cohere.embed-english-v3` | in-region |
@@ -321,6 +310,7 @@ Generated from [catalog.json](docs/data/catalog.json) at 2026-12-08T06:09:36Z. "
 | Nemotron Nano 3 30B | NVIDIA | `nvidia.nemotron-nano-3-30b` | in-region |
 | NVIDIA Nemotron Nano 12B v2 VL BF16 | NVIDIA | `nvidia.nemotron-nano-12b-v2` | in-region |
 | NVIDIA Nemotron Nano 9B v2 | NVIDIA | `nvidia.nemotron-nano-9b-v2` | in-region |
+| GPT-6.3 Astra | OpenAI | `us.openai.gpt-6.3-astra` | US profile |
 | GPT-6.2 Astra | OpenAI | `us.openai.gpt-6.2-astra` | US profile |
 | GPT-6.2 Sol | OpenAI | `us.openai.gpt-6.2-sol` | US profile |
 | GPT-6.1 Terra | OpenAI | `us.openai.gpt-6.1-terra` | US profile |
@@ -362,13 +352,12 @@ Generated from [catalog.json](docs/data/catalog.json) at 2026-12-08T06:09:36Z. "
 | GLM 5 | Z.AI | `zai.glm-5` | in-region |
 | GLM 4.7 | Z.AI | `zai.glm-4.7` | in-region |
 | GLM 4.7 Flash | Z.AI | `zai.glm-4.7-flash` | in-region |
-| Z.AI GLM 5.4 | Z.AI | `us.zai.glm-5.4` | US profile |
 | Grok 4.7 | xAI | `us.xai.grok-4.7` | US profile |
 | Grok 4.6 | xAI | `us.xai.grok-4.6` | US profile |
 
 ## ca-central-1
 
-44 models.
+42 models.
 
 | Model | Provider | ID to call | Route |
 |---|---|---|---|
@@ -377,7 +366,6 @@ Generated from [catalog.json](docs/data/catalog.json) at 2026-12-08T06:09:36Z. "
 | Nova Lite | Amazon | `ca.amazon.nova-lite-v1:0` | CA profile |
 | Titan Text Embeddings V2 | Amazon | `amazon.titan-embed-text-v2:0` | in-region |
 | Titan Multimodal Embeddings G1 | Amazon | `amazon.titan-embed-image-v1` | in-region |
-| Amazon Ergo 1.0 | Amazon | `global.amazon.ergo-1.0` | global profile |
 | Claude Fable 5.2 | Anthropic | `us.anthropic.claude-fable-5-2` | US profile |
 | Claude Haiku 5.5 | Anthropic | `us.anthropic.claude-haiku-5-5` | US profile |
 | Claude Sonnet 5.5 | Anthropic | `us.anthropic.claude-sonnet-5-5` | US profile |
@@ -390,7 +378,6 @@ Generated from [catalog.json](docs/data/catalog.json) at 2026-12-08T06:09:36Z. "
 | Claude Opus 4.7 | Anthropic | `us.anthropic.claude-opus-4-7` | US profile |
 | Claude Sonnet 4.6 | Anthropic | `us.anthropic.claude-sonnet-4-6` | US profile |
 | Claude Opus 4.6 | Anthropic | `us.anthropic.claude-opus-4-6-v1` | US profile |
-| Claude Opus 4.5 | Anthropic | `us.anthropic.claude-opus-4-5-20251101-v1:0` | US profile |
 | Claude Haiku 4.5 | Anthropic | `us.anthropic.claude-haiku-4-5-20251001-v1:0` | US profile |
 | Embed v4 | Cohere | `global.cohere.embed-v4:0` | global profile |
 | Embed English | Cohere | `cohere.embed-english-v3` | in-region |
@@ -399,6 +386,7 @@ Generated from [catalog.json](docs/data/catalog.json) at 2026-12-08T06:09:36Z. "
 | Mistral Large (24.02) | Mistral AI | `mistral.mistral-large-2402-v1:0` | in-region |
 | Kimi K3.1 | Moonshot AI | `us.moonshotai.kimi-k3.1` | US profile |
 | Kimi K3 | Moonshot AI | `us.moonshotai.kimi-k3` | US profile |
+| GPT-6.3 Astra | OpenAI | `us.openai.gpt-6.3-astra` | US profile |
 | GPT-6.2 Astra | OpenAI | `us.openai.gpt-6.2-astra` | US profile |
 | GPT-6.2 Sol | OpenAI | `us.openai.gpt-6.2-sol` | US profile |
 | GPT-6.1 Terra | OpenAI | `us.openai.gpt-6.1-terra` | US profile |
@@ -413,19 +401,17 @@ Generated from [catalog.json](docs/data/catalog.json) at 2026-12-08T06:09:36Z. "
 | GPT 5.4 | OpenAI | `us.openai.gpt-5.4` | US profile |
 | Pegasus v1.5 | TwelveLabs | `global.twelvelabs.pegasus-1-5-v1:0` | global profile |
 | GLM 5.3 | Z.AI | `global.zai.glm-5.3` | global profile |
-| Z.AI GLM 5.4 | Z.AI | `global.zai.glm-5.4` | global profile |
 | Grok 4.7 | xAI | `us.xai.grok-4.7` | US profile |
 | Grok 4.6 | xAI | `us.xai.grok-4.6` | US profile |
 
 ## sa-east-1
 
-72 models.
+70 models.
 
 | Model | Provider | ID to call | Route |
 |---|---|---|---|
 | Titan Text Embeddings V2 | Amazon | `amazon.titan-embed-text-v2:0` | in-region |
 | Titan Multimodal Embeddings G1 | Amazon | `amazon.titan-embed-image-v1` | in-region |
-| Amazon Ergo 1.0 | Amazon | `global.amazon.ergo-1.0` | global profile |
 | Claude Fable 5.2 | Anthropic | `global.anthropic.claude-fable-5-2` | global profile |
 | Claude Haiku 5.5 | Anthropic | `global.anthropic.claude-haiku-5-5` | global profile |
 | Claude Sonnet 5.5 | Anthropic | `global.anthropic.claude-sonnet-5-5` | global profile |
@@ -438,7 +424,6 @@ Generated from [catalog.json](docs/data/catalog.json) at 2026-12-08T06:09:36Z. "
 | Claude Opus 4.7 | Anthropic | `global.anthropic.claude-opus-4-7` | global profile |
 | Claude Sonnet 4.6 | Anthropic | `global.anthropic.claude-sonnet-4-6` | global profile |
 | Claude Opus 4.6 | Anthropic | `global.anthropic.claude-opus-4-6-v1` | global profile |
-| Claude Opus 4.5 | Anthropic | `global.anthropic.claude-opus-4-5-20251101-v1:0` | global profile |
 | Claude Haiku 4.5 | Anthropic | `global.anthropic.claude-haiku-4-5-20251001-v1:0` | global profile |
 | Embed v4 | Cohere | `global.cohere.embed-v4:0` | global profile |
 | Embed English | Cohere | `cohere.embed-english-v3` | in-region |
@@ -467,6 +452,7 @@ Generated from [catalog.json](docs/data/catalog.json) at 2026-12-08T06:09:36Z. "
 | Nemotron Nano 3 30B | NVIDIA | `nvidia.nemotron-nano-3-30b` | in-region |
 | NVIDIA Nemotron Nano 12B v2 VL BF16 | NVIDIA | `nvidia.nemotron-nano-12b-v2` | in-region |
 | NVIDIA Nemotron Nano 9B v2 | NVIDIA | `nvidia.nemotron-nano-9b-v2` | in-region |
+| GPT-6.3 Astra | OpenAI | `global.openai.gpt-6.3-astra` | global profile |
 | GPT-6.2 Astra | OpenAI | `global.openai.gpt-6.2-astra` | global profile |
 | GPT-6.2 Sol | OpenAI | `global.openai.gpt-6.2-sol` | global profile |
 | GPT-6.1 Terra | OpenAI | `global.openai.gpt-6.1-terra` | global profile |
@@ -492,13 +478,12 @@ Generated from [catalog.json](docs/data/catalog.json) at 2026-12-08T06:09:36Z. "
 | GLM 5 | Z.AI | `zai.glm-5` | in-region |
 | GLM 4.7 | Z.AI | `zai.glm-4.7` | in-region |
 | GLM 4.7 Flash | Z.AI | `zai.glm-4.7-flash` | in-region |
-| Z.AI GLM 5.4 | Z.AI | `global.zai.glm-5.4` | global profile |
 | Grok 4.7 | xAI | `global.xai.grok-4.7` | global profile |
 | Grok 4.6 | xAI | `global.xai.grok-4.6` | global profile |
 
 ## eu-central-1
 
-57 models.
+55 models.
 
 | Model | Provider | ID to call | Route |
 |---|---|---|---|
@@ -510,7 +495,6 @@ Generated from [catalog.json](docs/data/catalog.json) at 2026-12-08T06:09:36Z. "
 | Nova Pro | Amazon | `eu.amazon.nova-pro-v1:0` | EU profile |
 | Titan Text Embeddings V2 | Amazon | `amazon.titan-embed-text-v2:0` | in-region |
 | Titan Multimodal Embeddings G1 | Amazon | `amazon.titan-embed-image-v1` | in-region |
-| Amazon Ergo 1.0 | Amazon | `global.amazon.ergo-1.0` | global profile |
 | Claude Fable 5.2 | Anthropic | `global.anthropic.claude-fable-5-2` | global profile |
 | Claude Haiku 5.5 | Anthropic | `eu.anthropic.claude-haiku-5-5` | EU profile |
 | Claude Sonnet 5.5 | Anthropic | `eu.anthropic.claude-sonnet-5-5` | EU profile |
@@ -523,7 +507,6 @@ Generated from [catalog.json](docs/data/catalog.json) at 2026-12-08T06:09:36Z. "
 | Claude Opus 4.7 | Anthropic | `eu.anthropic.claude-opus-4-7` | EU profile |
 | Claude Sonnet 4.6 | Anthropic | `eu.anthropic.claude-sonnet-4-6` | EU profile |
 | Claude Opus 4.6 | Anthropic | `eu.anthropic.claude-opus-4-6-v1` | EU profile |
-| Claude Opus 4.5 | Anthropic | `eu.anthropic.claude-opus-4-5-20251101-v1:0` | EU profile |
 | Claude Haiku 4.5 | Anthropic | `eu.anthropic.claude-haiku-4-5-20251001-v1:0` | EU profile |
 | Embed v4 | Cohere | `eu.cohere.embed-v4:0` | EU profile |
 | Embed English | Cohere | `cohere.embed-english-v3` | in-region |
@@ -536,6 +519,7 @@ Generated from [catalog.json](docs/data/catalog.json) at 2026-12-08T06:09:36Z. "
 | Kimi K3.1 | Moonshot AI | `global.moonshotai.kimi-k3.1` | global profile |
 | Kimi K3 | Moonshot AI | `global.moonshotai.kimi-k3` | global profile |
 | NVIDIA Nemotron 3 Super 120B A12B | NVIDIA | `nvidia.nemotron-super-3-120b` | in-region |
+| GPT-6.3 Astra | OpenAI | `global.openai.gpt-6.3-astra` | global profile |
 | GPT-6.2 Astra | OpenAI | `global.openai.gpt-6.2-astra` | global profile |
 | GPT-6.2 Sol | OpenAI | `global.openai.gpt-6.2-sol` | global profile |
 | GPT-6.1 Terra | OpenAI | `global.openai.gpt-6.1-terra` | global profile |
@@ -556,13 +540,12 @@ Generated from [catalog.json](docs/data/catalog.json) at 2026-12-08T06:09:36Z. "
 | Pegasus v1.5 | TwelveLabs | `global.twelvelabs.pegasus-1-5-v1:0` | global profile |
 | GLM 5.3 | Z.AI | `global.zai.glm-5.3` | global profile |
 | GLM 4.7 Flash | Z.AI | `zai.glm-4.7-flash` | in-region |
-| Z.AI GLM 5.4 | Z.AI | `global.zai.glm-5.4` | global profile |
 | Grok 4.7 | xAI | `global.xai.grok-4.7` | global profile |
 | Grok 4.6 | xAI | `global.xai.grok-4.6` | global profile |
 
 ## eu-west-1
 
-73 models.
+71 models.
 
 | Model | Provider | ID to call | Route |
 |---|---|---|---|
@@ -572,7 +555,6 @@ Generated from [catalog.json](docs/data/catalog.json) at 2026-12-08T06:09:36Z. "
 | Nova Pro | Amazon | `eu.amazon.nova-pro-v1:0` | EU profile |
 | Titan Text Embeddings V2 | Amazon | `amazon.titan-embed-text-v2:0` | in-region |
 | Titan Multimodal Embeddings G1 | Amazon | `amazon.titan-embed-image-v1` | in-region |
-| Amazon Ergo 1.0 | Amazon | `global.amazon.ergo-1.0` | global profile |
 | Claude Fable 5.2 | Anthropic | `global.anthropic.claude-fable-5-2` | global profile |
 | Claude Haiku 5.5 | Anthropic | `eu.anthropic.claude-haiku-5-5` | EU profile |
 | Claude Sonnet 5.5 | Anthropic | `eu.anthropic.claude-sonnet-5-5` | EU profile |
@@ -585,7 +567,6 @@ Generated from [catalog.json](docs/data/catalog.json) at 2026-12-08T06:09:36Z. "
 | Claude Opus 4.7 | Anthropic | `eu.anthropic.claude-opus-4-7` | EU profile |
 | Claude Sonnet 4.6 | Anthropic | `eu.anthropic.claude-sonnet-4-6` | EU profile |
 | Claude Opus 4.6 | Anthropic | `eu.anthropic.claude-opus-4-6-v1` | EU profile |
-| Claude Opus 4.5 | Anthropic | `eu.anthropic.claude-opus-4-5-20251101-v1:0` | EU profile |
 | Claude Haiku 4.5 | Anthropic | `eu.anthropic.claude-haiku-4-5-20251001-v1:0` | EU profile |
 | Embed v4 | Cohere | `cohere.embed-v4:0` | in-region |
 | Embed English | Cohere | `cohere.embed-english-v3` | in-region |
@@ -611,6 +592,7 @@ Generated from [catalog.json](docs/data/catalog.json) at 2026-12-08T06:09:36Z. "
 | Nemotron Nano 3 30B | NVIDIA | `nvidia.nemotron-nano-3-30b` | in-region |
 | NVIDIA Nemotron Nano 12B v2 VL BF16 | NVIDIA | `nvidia.nemotron-nano-12b-v2` | in-region |
 | NVIDIA Nemotron Nano 9B v2 | NVIDIA | `nvidia.nemotron-nano-9b-v2` | in-region |
+| GPT-6.3 Astra | OpenAI | `global.openai.gpt-6.3-astra` | global profile |
 | GPT-6.2 Astra | OpenAI | `global.openai.gpt-6.2-astra` | global profile |
 | GPT-6.2 Sol | OpenAI | `global.openai.gpt-6.2-sol` | global profile |
 | GPT-6.1 Terra | OpenAI | `global.openai.gpt-6.1-terra` | global profile |
@@ -636,13 +618,12 @@ Generated from [catalog.json](docs/data/catalog.json) at 2026-12-08T06:09:36Z. "
 | Marengo Embed v2.7 | TwelveLabs | `twelvelabs.marengo-embed-2-7-v1:0` | in-region |
 | GLM 5.3 | Z.AI | `global.zai.glm-5.3` | global profile |
 | GLM 4.7 Flash | Z.AI | `zai.glm-4.7-flash` | in-region |
-| Z.AI GLM 5.4 | Z.AI | `global.zai.glm-5.4` | global profile |
 | Grok 4.7 | xAI | `global.xai.grok-4.7` | global profile |
 | Grok 4.6 | xAI | `global.xai.grok-4.6` | global profile |
 
 ## eu-west-2
 
-78 models.
+76 models.
 
 | Model | Provider | ID to call | Route |
 |---|---|---|---|
@@ -652,7 +633,6 @@ Generated from [catalog.json](docs/data/catalog.json) at 2026-12-08T06:09:36Z. "
 | Nova Pro | Amazon | `amazon.nova-pro-v1:0` | in-region |
 | Titan Text Embeddings V2 | Amazon | `amazon.titan-embed-text-v2:0` | in-region |
 | Titan Multimodal Embeddings G1 | Amazon | `amazon.titan-embed-image-v1` | in-region |
-| Amazon Ergo 1.0 | Amazon | `global.amazon.ergo-1.0` | global profile |
 | Claude Fable 5.2 | Anthropic | `global.anthropic.claude-fable-5-2` | global profile |
 | Claude Haiku 5.5 | Anthropic | `eu.anthropic.claude-haiku-5-5` | EU profile |
 | Claude Sonnet 5.5 | Anthropic | `eu.anthropic.claude-sonnet-5-5` | EU profile |
@@ -665,7 +645,6 @@ Generated from [catalog.json](docs/data/catalog.json) at 2026-12-08T06:09:36Z. "
 | Claude Opus 4.7 | Anthropic | `eu.anthropic.claude-opus-4-7` | EU profile |
 | Claude Sonnet 4.6 | Anthropic | `anthropic.claude-sonnet-4-6` | in-region |
 | Claude Opus 4.6 | Anthropic | `anthropic.claude-opus-4-6-v1` | in-region |
-| Claude Opus 4.5 | Anthropic | `eu.anthropic.claude-opus-4-5-20251101-v1:0` | EU profile |
 | Claude Haiku 4.5 | Anthropic | `eu.anthropic.claude-haiku-4-5-20251001-v1:0` | EU profile |
 | Embed v4 | Cohere | `eu.cohere.embed-v4:0` | EU profile |
 | Embed English | Cohere | `cohere.embed-english-v3` | in-region |
@@ -693,6 +672,7 @@ Generated from [catalog.json](docs/data/catalog.json) at 2026-12-08T06:09:36Z. "
 | Nemotron Nano 3 30B | NVIDIA | `nvidia.nemotron-nano-3-30b` | in-region |
 | NVIDIA Nemotron Nano 12B v2 VL BF16 | NVIDIA | `nvidia.nemotron-nano-12b-v2` | in-region |
 | NVIDIA Nemotron Nano 9B v2 | NVIDIA | `nvidia.nemotron-nano-9b-v2` | in-region |
+| GPT-6.3 Astra | OpenAI | `global.openai.gpt-6.3-astra` | global profile |
 | GPT-6.2 Astra | OpenAI | `global.openai.gpt-6.2-astra` | global profile |
 | GPT-6.2 Sol | OpenAI | `global.openai.gpt-6.2-sol` | global profile |
 | GPT-6.1 Terra | OpenAI | `global.openai.gpt-6.1-terra` | global profile |
@@ -721,13 +701,12 @@ Generated from [catalog.json](docs/data/catalog.json) at 2026-12-08T06:09:36Z. "
 | GLM 5 | Z.AI | `zai.glm-5` | in-region |
 | GLM 4.7 | Z.AI | `zai.glm-4.7` | in-region |
 | GLM 4.7 Flash | Z.AI | `zai.glm-4.7-flash` | in-region |
-| Z.AI GLM 5.4 | Z.AI | `global.zai.glm-5.4` | global profile |
 | Grok 4.7 | xAI | `global.xai.grok-4.7` | global profile |
 | Grok 4.6 | xAI | `global.xai.grok-4.6` | global profile |
 
 ## eu-west-3
 
-45 models.
+43 models.
 
 | Model | Provider | ID to call | Route |
 |---|---|---|---|
@@ -737,7 +716,6 @@ Generated from [catalog.json](docs/data/catalog.json) at 2026-12-08T06:09:36Z. "
 | Nova Pro | Amazon | `eu.amazon.nova-pro-v1:0` | EU profile |
 | Titan Text Embeddings V2 | Amazon | `amazon.titan-embed-text-v2:0` | in-region |
 | Titan Multimodal Embeddings G1 | Amazon | `amazon.titan-embed-image-v1` | in-region |
-| Amazon Ergo 1.0 | Amazon | `global.amazon.ergo-1.0` | global profile |
 | Claude Fable 5.2 | Anthropic | `global.anthropic.claude-fable-5-2` | global profile |
 | Claude Haiku 5.5 | Anthropic | `eu.anthropic.claude-haiku-5-5` | EU profile |
 | Claude Sonnet 5.5 | Anthropic | `eu.anthropic.claude-sonnet-5-5` | EU profile |
@@ -750,7 +728,6 @@ Generated from [catalog.json](docs/data/catalog.json) at 2026-12-08T06:09:36Z. "
 | Claude Opus 4.7 | Anthropic | `eu.anthropic.claude-opus-4-7` | EU profile |
 | Claude Sonnet 4.6 | Anthropic | `eu.anthropic.claude-sonnet-4-6` | EU profile |
 | Claude Opus 4.6 | Anthropic | `eu.anthropic.claude-opus-4-6-v1` | EU profile |
-| Claude Opus 4.5 | Anthropic | `eu.anthropic.claude-opus-4-5-20251101-v1:0` | EU profile |
 | Claude Haiku 4.5 | Anthropic | `eu.anthropic.claude-haiku-4-5-20251001-v1:0` | EU profile |
 | Embed v4 | Cohere | `eu.cohere.embed-v4:0` | EU profile |
 | Embed English | Cohere | `cohere.embed-english-v3` | in-region |
@@ -759,6 +736,7 @@ Generated from [catalog.json](docs/data/catalog.json) at 2026-12-08T06:09:36Z. "
 | Mistral Large (24.02) | Mistral AI | `mistral.mistral-large-2402-v1:0` | in-region |
 | Kimi K3.1 | Moonshot AI | `global.moonshotai.kimi-k3.1` | global profile |
 | Kimi K3 | Moonshot AI | `global.moonshotai.kimi-k3` | global profile |
+| GPT-6.3 Astra | OpenAI | `global.openai.gpt-6.3-astra` | global profile |
 | GPT-6.2 Astra | OpenAI | `global.openai.gpt-6.2-astra` | global profile |
 | GPT-6.2 Sol | OpenAI | `global.openai.gpt-6.2-sol` | global profile |
 | GPT-6.1 Terra | OpenAI | `global.openai.gpt-6.1-terra` | global profile |
@@ -773,13 +751,12 @@ Generated from [catalog.json](docs/data/catalog.json) at 2026-12-08T06:09:36Z. "
 | GPT 5.4 | OpenAI | `global.openai.gpt-5.4` | global profile |
 | Pegasus v1.5 | TwelveLabs | `global.twelvelabs.pegasus-1-5-v1:0` | global profile |
 | GLM 5.3 | Z.AI | `global.zai.glm-5.3` | global profile |
-| Z.AI GLM 5.4 | Z.AI | `global.zai.glm-5.4` | global profile |
 | Grok 4.7 | xAI | `global.xai.grok-4.7` | global profile |
 | Grok 4.6 | xAI | `global.xai.grok-4.6` | global profile |
 
 ## eu-north-1
 
-59 models.
+57 models.
 
 | Model | Provider | ID to call | Route |
 |---|---|---|---|
@@ -790,7 +767,6 @@ Generated from [catalog.json](docs/data/catalog.json) at 2026-12-08T06:09:36Z. "
 | Nova Micro | Amazon | `eu.amazon.nova-micro-v1:0` | EU profile |
 | Nova Pro | Amazon | `eu.amazon.nova-pro-v1:0` | EU profile |
 | Titan Text Embeddings V2 | Amazon | `amazon.titan-embed-text-v2:0` | in-region |
-| Amazon Ergo 1.0 | Amazon | `global.amazon.ergo-1.0` | global profile |
 | Claude Fable 5.2 | Anthropic | `global.anthropic.claude-fable-5-2` | global profile |
 | Claude Haiku 5.5 | Anthropic | `eu.anthropic.claude-haiku-5-5` | EU profile |
 | Claude Sonnet 5.5 | Anthropic | `eu.anthropic.claude-sonnet-5-5` | EU profile |
@@ -803,7 +779,6 @@ Generated from [catalog.json](docs/data/catalog.json) at 2026-12-08T06:09:36Z. "
 | Claude Opus 4.7 | Anthropic | `eu.anthropic.claude-opus-4-7` | EU profile |
 | Claude Sonnet 4.6 | Anthropic | `eu.anthropic.claude-sonnet-4-6` | EU profile |
 | Claude Opus 4.6 | Anthropic | `eu.anthropic.claude-opus-4-6-v1` | EU profile |
-| Claude Opus 4.5 | Anthropic | `eu.anthropic.claude-opus-4-5-20251101-v1:0` | EU profile |
 | Claude Haiku 4.5 | Anthropic | `eu.anthropic.claude-haiku-4-5-20251001-v1:0` | EU profile |
 | Embed v4 | Cohere | `eu.cohere.embed-v4:0` | EU profile |
 | DeepSeek V3.2 | DeepSeek | `deepseek.v3.2` | in-region |
@@ -816,6 +791,7 @@ Generated from [catalog.json](docs/data/catalog.json) at 2026-12-08T06:09:36Z. "
 | Kimi K3 | Moonshot AI | `global.moonshotai.kimi-k3` | global profile |
 | Kimi K2.5 | Moonshot AI | `moonshotai.kimi-k2.5` | in-region |
 | NVIDIA Nemotron 3 Super 120B A12B | NVIDIA | `nvidia.nemotron-super-3-120b` | in-region |
+| GPT-6.3 Astra | OpenAI | `global.openai.gpt-6.3-astra` | global profile |
 | GPT-6.2 Astra | OpenAI | `global.openai.gpt-6.2-astra` | global profile |
 | GPT-6.2 Sol | OpenAI | `global.openai.gpt-6.2-sol` | global profile |
 | GPT-6.1 Terra | OpenAI | `global.openai.gpt-6.1-terra` | global profile |
@@ -839,13 +815,12 @@ Generated from [catalog.json](docs/data/catalog.json) at 2026-12-08T06:09:36Z. "
 | GLM 5 | Z.AI | `zai.glm-5` | in-region |
 | GLM 4.7 | Z.AI | `zai.glm-4.7` | in-region |
 | GLM 4.7 Flash | Z.AI | `zai.glm-4.7-flash` | in-region |
-| Z.AI GLM 5.4 | Z.AI | `global.zai.glm-5.4` | global profile |
 | Grok 4.7 | xAI | `global.xai.grok-4.7` | global profile |
 | Grok 4.6 | xAI | `global.xai.grok-4.6` | global profile |
 
 ## ap-northeast-1
 
-82 models.
+80 models.
 
 | Model | Provider | ID to call | Route |
 |---|---|---|---|
@@ -858,7 +833,6 @@ Generated from [catalog.json](docs/data/catalog.json) at 2026-12-08T06:09:36Z. "
 | Nova Micro | Amazon | `apac.amazon.nova-micro-v1:0` | APAC profile |
 | Nova Pro | Amazon | `apac.amazon.nova-pro-v1:0` | APAC profile |
 | Titan Text Embeddings V2 | Amazon | `amazon.titan-embed-text-v2:0` | in-region |
-| Amazon Ergo 1.0 | Amazon | `global.amazon.ergo-1.0` | global profile |
 | Claude Fable 5.2 | Anthropic | `global.anthropic.claude-fable-5-2` | global profile |
 | Claude Haiku 5.5 | Anthropic | `jp.anthropic.claude-haiku-5-5` | JP profile |
 | Claude Sonnet 5.5 | Anthropic | `jp.anthropic.claude-sonnet-5-5` | JP profile |
@@ -871,7 +845,6 @@ Generated from [catalog.json](docs/data/catalog.json) at 2026-12-08T06:09:36Z. "
 | Claude Opus 4.7 | Anthropic | `jp.anthropic.claude-opus-4-7` | JP profile |
 | Claude Sonnet 4.6 | Anthropic | `jp.anthropic.claude-sonnet-4-6` | JP profile |
 | Claude Opus 4.6 | Anthropic | `global.anthropic.claude-opus-4-6-v1` | global profile |
-| Claude Opus 4.5 | Anthropic | `global.anthropic.claude-opus-4-5-20251101-v1:0` | global profile |
 | Claude Haiku 4.5 | Anthropic | `jp.anthropic.claude-haiku-4-5-20251001-v1:0` | JP profile |
 | Embed v4 | Cohere | `cohere.embed-v4:0` | in-region |
 | Embed English | Cohere | `cohere.embed-english-v3` | in-region |
@@ -901,6 +874,7 @@ Generated from [catalog.json](docs/data/catalog.json) at 2026-12-08T06:09:36Z. "
 | Nemotron Nano 3 30B | NVIDIA | `nvidia.nemotron-nano-3-30b` | in-region |
 | NVIDIA Nemotron Nano 12B v2 VL BF16 | NVIDIA | `nvidia.nemotron-nano-12b-v2` | in-region |
 | NVIDIA Nemotron Nano 9B v2 | NVIDIA | `nvidia.nemotron-nano-9b-v2` | in-region |
+| GPT-6.3 Astra | OpenAI | `global.openai.gpt-6.3-astra` | global profile |
 | GPT-6.2 Astra | OpenAI | `global.openai.gpt-6.2-astra` | global profile |
 | GPT-6.2 Sol | OpenAI | `global.openai.gpt-6.2-sol` | global profile |
 | GPT-6.1 Terra | OpenAI | `global.openai.gpt-6.1-terra` | global profile |
@@ -928,13 +902,12 @@ Generated from [catalog.json](docs/data/catalog.json) at 2026-12-08T06:09:36Z. "
 | GLM 5 | Z.AI | `zai.glm-5` | in-region |
 | GLM 4.7 | Z.AI | `zai.glm-4.7` | in-region |
 | GLM 4.7 Flash | Z.AI | `zai.glm-4.7-flash` | in-region |
-| Z.AI GLM 5.4 | Z.AI | `global.zai.glm-5.4` | global profile |
 | Grok 4.7 | xAI | `global.xai.grok-4.7` | global profile |
 | Grok 4.6 | xAI | `global.xai.grok-4.6` | global profile |
 
 ## ap-northeast-2
 
-42 models.
+40 models.
 
 | Model | Provider | ID to call | Route |
 |---|---|---|---|
@@ -943,7 +916,6 @@ Generated from [catalog.json](docs/data/catalog.json) at 2026-12-08T06:09:36Z. "
 | Nova Micro | Amazon | `apac.amazon.nova-micro-v1:0` | APAC profile |
 | Nova Pro | Amazon | `apac.amazon.nova-pro-v1:0` | APAC profile |
 | Titan Text Embeddings V2 | Amazon | `amazon.titan-embed-text-v2:0` | in-region |
-| Amazon Ergo 1.0 | Amazon | `global.amazon.ergo-1.0` | global profile |
 | Claude Fable 5.2 | Anthropic | `global.anthropic.claude-fable-5-2` | global profile |
 | Claude Haiku 5.5 | Anthropic | `global.anthropic.claude-haiku-5-5` | global profile |
 | Claude Sonnet 5.5 | Anthropic | `global.anthropic.claude-sonnet-5-5` | global profile |
@@ -956,11 +928,11 @@ Generated from [catalog.json](docs/data/catalog.json) at 2026-12-08T06:09:36Z. "
 | Claude Opus 4.7 | Anthropic | `global.anthropic.claude-opus-4-7` | global profile |
 | Claude Sonnet 4.6 | Anthropic | `global.anthropic.claude-sonnet-4-6` | global profile |
 | Claude Opus 4.6 | Anthropic | `global.anthropic.claude-opus-4-6-v1` | global profile |
-| Claude Opus 4.5 | Anthropic | `global.anthropic.claude-opus-4-5-20251101-v1:0` | global profile |
 | Claude Haiku 4.5 | Anthropic | `global.anthropic.claude-haiku-4-5-20251001-v1:0` | global profile |
 | Embed v4 | Cohere | `global.cohere.embed-v4:0` | global profile |
 | Kimi K3.1 | Moonshot AI | `global.moonshotai.kimi-k3.1` | global profile |
 | Kimi K3 | Moonshot AI | `global.moonshotai.kimi-k3` | global profile |
+| GPT-6.3 Astra | OpenAI | `global.openai.gpt-6.3-astra` | global profile |
 | GPT-6.2 Astra | OpenAI | `global.openai.gpt-6.2-astra` | global profile |
 | GPT-6.2 Sol | OpenAI | `global.openai.gpt-6.2-sol` | global profile |
 | GPT-6.1 Terra | OpenAI | `global.openai.gpt-6.1-terra` | global profile |
@@ -977,18 +949,16 @@ Generated from [catalog.json](docs/data/catalog.json) at 2026-12-08T06:09:36Z. "
 | Marengo Embed 3.0 | TwelveLabs | `twelvelabs.marengo-embed-3-0-v1:0` | in-region |
 | Marengo Embed v2.7 | TwelveLabs | `twelvelabs.marengo-embed-2-7-v1:0` | in-region |
 | GLM 5.3 | Z.AI | `global.zai.glm-5.3` | global profile |
-| Z.AI GLM 5.4 | Z.AI | `global.zai.glm-5.4` | global profile |
 | Grok 4.7 | xAI | `global.xai.grok-4.7` | global profile |
 | Grok 4.6 | xAI | `global.xai.grok-4.6` | global profile |
 
 ## ap-northeast-3
 
-36 models.
+34 models.
 
 | Model | Provider | ID to call | Route |
 |---|---|---|---|
 | Titan Text Embeddings V2 | Amazon | `amazon.titan-embed-text-v2:0` | in-region |
-| Amazon Ergo 1.0 | Amazon | `global.amazon.ergo-1.0` | global profile |
 | Claude Fable 5.2 | Anthropic | `global.anthropic.claude-fable-5-2` | global profile |
 | Claude Haiku 5.5 | Anthropic | `jp.anthropic.claude-haiku-5-5` | JP profile |
 | Claude Sonnet 5.5 | Anthropic | `jp.anthropic.claude-sonnet-5-5` | JP profile |
@@ -1001,11 +971,11 @@ Generated from [catalog.json](docs/data/catalog.json) at 2026-12-08T06:09:36Z. "
 | Claude Opus 4.7 | Anthropic | `jp.anthropic.claude-opus-4-7` | JP profile |
 | Claude Sonnet 4.6 | Anthropic | `jp.anthropic.claude-sonnet-4-6` | JP profile |
 | Claude Opus 4.6 | Anthropic | `global.anthropic.claude-opus-4-6-v1` | global profile |
-| Claude Opus 4.5 | Anthropic | `global.anthropic.claude-opus-4-5-20251101-v1:0` | global profile |
 | Claude Haiku 4.5 | Anthropic | `jp.anthropic.claude-haiku-4-5-20251001-v1:0` | JP profile |
 | Embed v4 | Cohere | `global.cohere.embed-v4:0` | global profile |
 | Kimi K3.1 | Moonshot AI | `global.moonshotai.kimi-k3.1` | global profile |
 | Kimi K3 | Moonshot AI | `global.moonshotai.kimi-k3` | global profile |
+| GPT-6.3 Astra | OpenAI | `global.openai.gpt-6.3-astra` | global profile |
 | GPT-6.2 Astra | OpenAI | `global.openai.gpt-6.2-astra` | global profile |
 | GPT-6.2 Sol | OpenAI | `global.openai.gpt-6.2-sol` | global profile |
 | GPT-6.1 Terra | OpenAI | `global.openai.gpt-6.1-terra` | global profile |
@@ -1020,13 +990,12 @@ Generated from [catalog.json](docs/data/catalog.json) at 2026-12-08T06:09:36Z. "
 | GPT 5.4 | OpenAI | `global.openai.gpt-5.4` | global profile |
 | Pegasus v1.5 | TwelveLabs | `global.twelvelabs.pegasus-1-5-v1:0` | global profile |
 | GLM 5.3 | Z.AI | `global.zai.glm-5.3` | global profile |
-| Z.AI GLM 5.4 | Z.AI | `global.zai.glm-5.4` | global profile |
 | Grok 4.7 | xAI | `global.xai.grok-4.7` | global profile |
 | Grok 4.6 | xAI | `global.xai.grok-4.6` | global profile |
 
 ## ap-south-1
 
-79 models.
+77 models.
 
 | Model | Provider | ID to call | Route |
 |---|---|---|---|
@@ -1036,7 +1005,6 @@ Generated from [catalog.json](docs/data/catalog.json) at 2026-12-08T06:09:36Z. "
 | Nova Pro | Amazon | `apac.amazon.nova-pro-v1:0` | APAC profile |
 | Titan Text Embeddings V2 | Amazon | `amazon.titan-embed-text-v2:0` | in-region |
 | Titan Multimodal Embeddings G1 | Amazon | `amazon.titan-embed-image-v1` | in-region |
-| Amazon Ergo 1.0 | Amazon | `global.amazon.ergo-1.0` | global profile |
 | Claude Fable 5.2 | Anthropic | `global.anthropic.claude-fable-5-2` | global profile |
 | Claude Haiku 5.5 | Anthropic | `global.anthropic.claude-haiku-5-5` | global profile |
 | Claude Sonnet 5.5 | Anthropic | `global.anthropic.claude-sonnet-5-5` | global profile |
@@ -1049,7 +1017,6 @@ Generated from [catalog.json](docs/data/catalog.json) at 2026-12-08T06:09:36Z. "
 | Claude Opus 4.7 | Anthropic | `global.anthropic.claude-opus-4-7` | global profile |
 | Claude Sonnet 4.6 | Anthropic | `global.anthropic.claude-sonnet-4-6` | global profile |
 | Claude Opus 4.6 | Anthropic | `global.anthropic.claude-opus-4-6-v1` | global profile |
-| Claude Opus 4.5 | Anthropic | `global.anthropic.claude-opus-4-5-20251101-v1:0` | global profile |
 | Claude Haiku 4.5 | Anthropic | `in.anthropic.claude-haiku-4-5-20251001-v1:0` | IN profile |
 | Embed v4 | Cohere | `global.cohere.embed-v4:0` | global profile |
 | Embed English | Cohere | `cohere.embed-english-v3` | in-region |
@@ -1079,6 +1046,7 @@ Generated from [catalog.json](docs/data/catalog.json) at 2026-12-08T06:09:36Z. "
 | Nemotron Nano 3 30B | NVIDIA | `nvidia.nemotron-nano-3-30b` | in-region |
 | NVIDIA Nemotron Nano 12B v2 VL BF16 | NVIDIA | `nvidia.nemotron-nano-12b-v2` | in-region |
 | NVIDIA Nemotron Nano 9B v2 | NVIDIA | `nvidia.nemotron-nano-9b-v2` | in-region |
+| GPT-6.3 Astra | OpenAI | `global.openai.gpt-6.3-astra` | global profile |
 | GPT-6.2 Astra | OpenAI | `global.openai.gpt-6.2-astra` | global profile |
 | GPT-6.2 Sol | OpenAI | `global.openai.gpt-6.2-sol` | global profile |
 | GPT-6.1 Terra | OpenAI | `global.openai.gpt-6.1-terra` | global profile |
@@ -1106,61 +1074,12 @@ Generated from [catalog.json](docs/data/catalog.json) at 2026-12-08T06:09:36Z. "
 | GLM 5 | Z.AI | `zai.glm-5` | in-region |
 | GLM 4.7 | Z.AI | `zai.glm-4.7` | in-region |
 | GLM 4.7 Flash | Z.AI | `zai.glm-4.7-flash` | in-region |
-| Z.AI GLM 5.4 | Z.AI | `global.zai.glm-5.4` | global profile |
-| Grok 4.7 | xAI | `global.xai.grok-4.7` | global profile |
-| Grok 4.6 | xAI | `global.xai.grok-4.6` | global profile |
-
-## ap-southeast-1
-
-41 models.
-
-| Model | Provider | ID to call | Route |
-|---|---|---|---|
-| Nova 2 Lite | Amazon | `global.amazon.nova-2-lite-v1:0` | global profile |
-| Nova Lite | Amazon | `apac.amazon.nova-lite-v1:0` | APAC profile |
-| Nova Micro | Amazon | `apac.amazon.nova-micro-v1:0` | APAC profile |
-| Nova Pro | Amazon | `apac.amazon.nova-pro-v1:0` | APAC profile |
-| Amazon Ergo 1.0 | Amazon | `global.amazon.ergo-1.0` | global profile |
-| Claude Fable 5.2 | Anthropic | `global.anthropic.claude-fable-5-2` | global profile |
-| Claude Haiku 5.5 | Anthropic | `global.anthropic.claude-haiku-5-5` | global profile |
-| Claude Sonnet 5.5 | Anthropic | `global.anthropic.claude-sonnet-5-5` | global profile |
-| Claude Opus 5.5 | Anthropic | `global.anthropic.claude-opus-5-5` | global profile |
-| Claude Fable 5.1 | Anthropic | `global.anthropic.claude-fable-5-1` | global profile |
-| Claude Opus 5 | Anthropic | `global.anthropic.claude-opus-5` | global profile |
-| Claude Sonnet 5 | Anthropic | `anthropic.claude-sonnet-5` | in-region |
-| Claude Fable 5 | Anthropic | `global.anthropic.claude-fable-5` | global profile |
-| Claude Opus 4.8 | Anthropic | `global.anthropic.claude-opus-4-8` | global profile |
-| Claude Opus 4.7 | Anthropic | `global.anthropic.claude-opus-4-7` | global profile |
-| Claude Sonnet 4.6 | Anthropic | `global.anthropic.claude-sonnet-4-6` | global profile |
-| Claude Opus 4.6 | Anthropic | `global.anthropic.claude-opus-4-6-v1` | global profile |
-| Claude Opus 4.5 | Anthropic | `global.anthropic.claude-opus-4-5-20251101-v1:0` | global profile |
-| Claude Haiku 4.5 | Anthropic | `global.anthropic.claude-haiku-4-5-20251001-v1:0` | global profile |
-| Embed v4 | Cohere | `global.cohere.embed-v4:0` | global profile |
-| Embed English | Cohere | `cohere.embed-english-v3` | in-region |
-| Embed Multilingual | Cohere | `cohere.embed-multilingual-v3` | in-region |
-| Kimi K3.1 | Moonshot AI | `global.moonshotai.kimi-k3.1` | global profile |
-| Kimi K3 | Moonshot AI | `global.moonshotai.kimi-k3` | global profile |
-| GPT-6.2 Astra | OpenAI | `global.openai.gpt-6.2-astra` | global profile |
-| GPT-6.2 Sol | OpenAI | `global.openai.gpt-6.2-sol` | global profile |
-| GPT-6.1 Terra | OpenAI | `global.openai.gpt-6.1-terra` | global profile |
-| GPT-6.1 Sol | OpenAI | `global.openai.gpt-6.1-sol` | global profile |
-| GPT-6 Luna | OpenAI | `global.openai.gpt-6-luna` | global profile |
-| GPT-6 Sol | OpenAI | `global.openai.gpt-6-sol` | global profile |
-| GPT-6 Astra | OpenAI | `global.openai.gpt-6-astra` | global profile |
-| GPT-5.6 Luna | OpenAI | `global.openai.gpt-5.6-luna` | global profile |
-| GPT-5.6 Sol | OpenAI | `global.openai.gpt-5.6-sol` | global profile |
-| GPT-5.6 Terra | OpenAI | `global.openai.gpt-5.6-terra` | global profile |
-| GPT 5.5 | OpenAI | `global.openai.gpt-5.5` | global profile |
-| GPT 5.4 | OpenAI | `global.openai.gpt-5.4` | global profile |
-| Pegasus v1.5 | TwelveLabs | `global.twelvelabs.pegasus-1-5-v1:0` | global profile |
-| GLM 5.3 | Z.AI | `global.zai.glm-5.3` | global profile |
-| Z.AI GLM 5.4 | Z.AI | `global.zai.glm-5.4` | global profile |
 | Grok 4.7 | xAI | `global.xai.grok-4.7` | global profile |
 | Grok 4.6 | xAI | `global.xai.grok-4.6` | global profile |
 
 ## ap-southeast-2
 
-80 models.
+78 models.
 
 | Model | Provider | ID to call | Route |
 |---|---|---|---|
@@ -1170,7 +1089,6 @@ Generated from [catalog.json](docs/data/catalog.json) at 2026-12-08T06:09:36Z. "
 | Nova Pro | Amazon | `amazon.nova-pro-v1:0` | in-region |
 | Titan Text Embeddings V2 | Amazon | `amazon.titan-embed-text-v2:0` | in-region |
 | Titan Multimodal Embeddings G1 | Amazon | `amazon.titan-embed-image-v1` | in-region |
-| Amazon Ergo 1.0 | Amazon | `global.amazon.ergo-1.0` | global profile |
 | Claude Fable 5.2 | Anthropic | `global.anthropic.claude-fable-5-2` | global profile |
 | Claude Haiku 5.5 | Anthropic | `au.anthropic.claude-haiku-5-5` | AU profile |
 | Claude Sonnet 5.5 | Anthropic | `au.anthropic.claude-sonnet-5-5` | AU profile |
@@ -1183,7 +1101,6 @@ Generated from [catalog.json](docs/data/catalog.json) at 2026-12-08T06:09:36Z. "
 | Claude Opus 4.7 | Anthropic | `au.anthropic.claude-opus-4-7` | AU profile |
 | Claude Sonnet 4.6 | Anthropic | `au.anthropic.claude-sonnet-4-6` | AU profile |
 | Claude Opus 4.6 | Anthropic | `au.anthropic.claude-opus-4-6-v1` | AU profile |
-| Claude Opus 4.5 | Anthropic | `global.anthropic.claude-opus-4-5-20251101-v1:0` | global profile |
 | Claude Haiku 4.5 | Anthropic | `au.anthropic.claude-haiku-4-5-20251001-v1:0` | AU profile |
 | Embed v4 | Cohere | `global.cohere.embed-v4:0` | global profile |
 | Embed English | Cohere | `cohere.embed-english-v3` | in-region |
@@ -1213,6 +1130,7 @@ Generated from [catalog.json](docs/data/catalog.json) at 2026-12-08T06:09:36Z. "
 | Nemotron Nano 3 30B | NVIDIA | `nvidia.nemotron-nano-3-30b` | in-region |
 | NVIDIA Nemotron Nano 12B v2 VL BF16 | NVIDIA | `nvidia.nemotron-nano-12b-v2` | in-region |
 | NVIDIA Nemotron Nano 9B v2 | NVIDIA | `nvidia.nemotron-nano-9b-v2` | in-region |
+| GPT-6.3 Astra | OpenAI | `global.openai.gpt-6.3-astra` | global profile |
 | GPT-6.2 Astra | OpenAI | `global.openai.gpt-6.2-astra` | global profile |
 | GPT-6.2 Sol | OpenAI | `global.openai.gpt-6.2-sol` | global profile |
 | GPT-6.1 Terra | OpenAI | `global.openai.gpt-6.1-terra` | global profile |
@@ -1241,6 +1159,5 @@ Generated from [catalog.json](docs/data/catalog.json) at 2026-12-08T06:09:36Z. "
 | GLM 5 | Z.AI | `zai.glm-5` | in-region |
 | GLM 4.7 | Z.AI | `zai.glm-4.7` | in-region |
 | GLM 4.7 Flash | Z.AI | `zai.glm-4.7-flash` | in-region |
-| Z.AI GLM 5.4 | Z.AI | `global.zai.glm-5.4` | global profile |
 | Grok 4.7 | xAI | `global.xai.grok-4.7` | global profile |
 | Grok 4.6 | xAI | `global.xai.grok-4.6` | global profile |
