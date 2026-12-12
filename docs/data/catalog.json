@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T06:35:54Z",
+ "generated_at": "2026-12-12T14:36:16Z",
  "models": {
   "amazon.nova-2-5-sonic": {
    "batch": false,
@@ -103,9 +103,6 @@
      "INFERENCE_PROFILE"
     ],
     "ap-south-1": [
-     "INFERENCE_PROFILE"
-    ],
-    "ap-southeast-1": [
      "INFERENCE_PROFILE"
     ],
     "ap-southeast-2": [
@@ -357,9 +354,6 @@
     "ap-south-1": [
      "INFERENCE_PROFILE"
     ],
-    "ap-southeast-1": [
-     "INFERENCE_PROFILE"
-    ],
     "ap-southeast-2": [
      "INFERENCE_PROFILE",
      "ON_DEMAND"
@@ -533,9 +527,6 @@
     "ap-south-1": [
      "INFERENCE_PROFILE"
     ],
-    "ap-southeast-1": [
-     "INFERENCE_PROFILE"
-    ],
     "ap-southeast-2": [
      "INFERENCE_PROFILE",
      "ON_DEMAND"
@@ -704,9 +695,6 @@
      "INFERENCE_PROFILE"
     ],
     "ap-south-1": [
-     "INFERENCE_PROFILE"
-    ],
-    "ap-southeast-1": [
      "INFERENCE_PROFILE"
     ],
     "ap-southeast-2": [
@@ -1376,9 +1364,6 @@
     "ap-south-1": [
      "INFERENCE_PROFILE"
     ],
-    "ap-southeast-1": [
-     "INFERENCE_PROFILE"
-    ],
     "ap-southeast-2": [
      "INFERENCE_PROFILE"
     ],
@@ -1479,9 +1464,6 @@
      "INFERENCE_PROFILE"
     ],
     "ap-south-1": [
-     "INFERENCE_PROFILE"
-    ],
-    "ap-southeast-1": [
      "INFERENCE_PROFILE"
     ],
     "ap-southeast-2": [
@@ -1586,9 +1568,6 @@
     "ap-south-1": [
      "INFERENCE_PROFILE"
     ],
-    "ap-southeast-1": [
-     "INFERENCE_PROFILE"
-    ],
     "ap-southeast-2": [
      "INFERENCE_PROFILE"
     ],
@@ -1687,9 +1666,6 @@
      "INFERENCE_PROFILE"
     ],
     "ap-south-1": [
-     "INFERENCE_PROFILE"
-    ],
-    "ap-southeast-1": [
      "INFERENCE_PROFILE"
     ],
     "ap-southeast-2": [
@@ -1796,9 +1772,6 @@
      "INFERENCE_PROFILE"
     ],
     "ap-south-1": [
-     "INFERENCE_PROFILE"
-    ],
-    "ap-southeast-1": [
      "INFERENCE_PROFILE"
     ],
     "ap-southeast-2": [
@@ -1954,9 +1927,6 @@
     "ap-south-1": [
      "INFERENCE_PROFILE"
     ],
-    "ap-southeast-1": [
-     "INFERENCE_PROFILE"
-    ],
     "ap-southeast-2": [
      "INFERENCE_PROFILE"
     ],
@@ -2053,9 +2023,6 @@
      "INFERENCE_PROFILE"
     ],
     "ap-south-1": [
-     "INFERENCE_PROFILE"
-    ],
-    "ap-southeast-1": [
      "INFERENCE_PROFILE"
     ],
     "ap-southeast-2": [
@@ -2158,9 +2125,6 @@
     "ap-south-1": [
      "INFERENCE_PROFILE"
     ],
-    "ap-southeast-1": [
-     "INFERENCE_PROFILE"
-    ],
     "ap-southeast-2": [
      "INFERENCE_PROFILE"
     ],
@@ -2258,9 +2222,6 @@
      "INFERENCE_PROFILE"
     ],
     "ap-south-1": [
-     "INFERENCE_PROFILE"
-    ],
-    "ap-southeast-1": [
      "INFERENCE_PROFILE"
     ],
     "ap-southeast-2": [
@@ -2361,9 +2322,6 @@
      "INFERENCE_PROFILE"
     ],
     "ap-south-1": [
-     "INFERENCE_PROFILE"
-    ],
-    "ap-southeast-1": [
      "INFERENCE_PROFILE"
     ],
     "ap-southeast-2": [
@@ -2471,9 +2429,6 @@
     "ap-south-1": [
      "INFERENCE_PROFILE"
     ],
-    "ap-southeast-1": [
-     "INFERENCE_PROFILE"
-    ],
     "ap-southeast-2": [
      "INFERENCE_PROFILE"
     ],
@@ -2574,9 +2529,6 @@
     "ap-south-1": [
      "INFERENCE_PROFILE"
     ],
-    "ap-southeast-1": [
-     "INFERENCE_PROFILE"
-    ],
     "ap-southeast-2": [
      "INFERENCE_PROFILE"
     ],
@@ -2674,9 +2626,6 @@
      "INFERENCE_PROFILE"
     ],
     "ap-south-1": [
-     "INFERENCE_PROFILE"
-    ],
-    "ap-southeast-1": [
      "INFERENCE_PROFILE"
     ],
     "ap-southeast-2": [
@@ -2779,10 +2728,6 @@
     ],
     "ap-south-1": [
      "INFERENCE_PROFILE"
-    ],
-    "ap-southeast-1": [
-     "INFERENCE_PROFILE",
-     "ON_DEMAND"
     ],
     "ap-southeast-2": [
      "INFERENCE_PROFILE"
@@ -2891,9 +2836,6 @@
     "ap-south-1": [
      "INFERENCE_PROFILE"
     ],
-    "ap-southeast-1": [
-     "INFERENCE_PROFILE"
-    ],
     "ap-southeast-2": [
      "INFERENCE_PROFILE"
     ],
@@ -2970,9 +2912,6 @@
      "ON_DEMAND"
     ],
     "ap-south-1": [
-     "ON_DEMAND"
-    ],
-    "ap-southeast-1": [
      "ON_DEMAND"
     ],
     "ap-southeast-2": [
@@ -3093,9 +3032,6 @@
      "ON_DEMAND"
     ],
     "ap-south-1": [
-     "ON_DEMAND"
-    ],
-    "ap-southeast-1": [
      "ON_DEMAND"
     ],
     "ap-southeast-2": [
@@ -3229,9 +3165,6 @@
      "INFERENCE_PROFILE"
     ],
     "ap-south-1": [
-     "INFERENCE_PROFILE"
-    ],
-    "ap-southeast-1": [
      "INFERENCE_PROFILE"
     ],
     "ap-southeast-2": [
@@ -5620,9 +5553,6 @@
     "ap-south-1": [
      "INFERENCE_PROFILE"
     ],
-    "ap-southeast-1": [
-     "INFERENCE_PROFILE"
-    ],
     "ap-southeast-2": [
      "INFERENCE_PROFILE"
     ],
@@ -5721,9 +5651,6 @@
      "INFERENCE_PROFILE"
     ],
     "ap-south-1": [
-     "INFERENCE_PROFILE"
-    ],
-    "ap-southeast-1": [
      "INFERENCE_PROFILE"
     ],
     "ap-southeast-2": [
@@ -6090,9 +6017,6 @@
     "ap-south-1": [
      "INFERENCE_PROFILE"
     ],
-    "ap-southeast-1": [
-     "INFERENCE_PROFILE"
-    ],
     "ap-southeast-2": [
      "INFERENCE_PROFILE"
     ],
@@ -6191,9 +6115,6 @@
      "INFERENCE_PROFILE"
     ],
     "ap-south-1": [
-     "INFERENCE_PROFILE"
-    ],
-    "ap-southeast-1": [
      "INFERENCE_PROFILE"
     ],
     "ap-southeast-2": [
@@ -6298,9 +6219,6 @@
     "ap-south-1": [
      "INFERENCE_PROFILE"
     ],
-    "ap-southeast-1": [
-     "INFERENCE_PROFILE"
-    ],
     "ap-southeast-2": [
      "INFERENCE_PROFILE"
     ],
@@ -6400,9 +6318,6 @@
      "INFERENCE_PROFILE"
     ],
     "ap-south-1": [
-     "INFERENCE_PROFILE"
-    ],
-    "ap-southeast-1": [
      "INFERENCE_PROFILE"
     ],
     "ap-southeast-2": [
@@ -6507,9 +6422,6 @@
     "ap-south-1": [
      "INFERENCE_PROFILE"
     ],
-    "ap-southeast-1": [
-     "INFERENCE_PROFILE"
-    ],
     "ap-southeast-2": [
      "INFERENCE_PROFILE"
     ],
@@ -6608,9 +6520,6 @@
      "INFERENCE_PROFILE"
     ],
     "ap-south-1": [
-     "INFERENCE_PROFILE"
-    ],
-    "ap-southeast-1": [
      "INFERENCE_PROFILE"
     ],
     "ap-southeast-2": [
@@ -6714,9 +6623,6 @@
     "ap-south-1": [
      "INFERENCE_PROFILE"
     ],
-    "ap-southeast-1": [
-     "INFERENCE_PROFILE"
-    ],
     "ap-southeast-2": [
      "INFERENCE_PROFILE"
     ],
@@ -6818,9 +6724,6 @@
     "ap-south-1": [
      "INFERENCE_PROFILE"
     ],
-    "ap-southeast-1": [
-     "INFERENCE_PROFILE"
-    ],
     "ap-southeast-2": [
      "INFERENCE_PROFILE"
     ],
@@ -6919,9 +6822,6 @@
      "INFERENCE_PROFILE"
     ],
     "ap-south-1": [
-     "INFERENCE_PROFILE"
-    ],
-    "ap-southeast-1": [
      "INFERENCE_PROFILE"
     ],
     "ap-southeast-2": [
@@ -7025,9 +6925,6 @@
     "ap-south-1": [
      "INFERENCE_PROFILE"
     ],
-    "ap-southeast-1": [
-     "INFERENCE_PROFILE"
-    ],
     "ap-southeast-2": [
      "INFERENCE_PROFILE"
     ],
@@ -7126,9 +7023,6 @@
      "INFERENCE_PROFILE"
     ],
     "ap-south-1": [
-     "INFERENCE_PROFILE"
-    ],
-    "ap-southeast-1": [
      "INFERENCE_PROFILE"
     ],
     "ap-southeast-2": [
@@ -7231,9 +7125,6 @@
     "ap-south-1": [
      "INFERENCE_PROFILE"
     ],
-    "ap-southeast-1": [
-     "INFERENCE_PROFILE"
-    ],
     "ap-southeast-2": [
      "INFERENCE_PROFILE"
     ],
@@ -7332,9 +7223,6 @@
      "INFERENCE_PROFILE"
     ],
     "ap-south-1": [
-     "INFERENCE_PROFILE"
-    ],
-    "ap-southeast-1": [
      "INFERENCE_PROFILE"
     ],
     "ap-southeast-2": [
@@ -8986,9 +8874,6 @@
     "ap-south-1": [
      "INFERENCE_PROFILE"
     ],
-    "ap-southeast-1": [
-     "INFERENCE_PROFILE"
-    ],
     "ap-southeast-2": [
      "INFERENCE_PROFILE"
     ],
@@ -9077,9 +8962,6 @@
      "INFERENCE_PROFILE"
     ],
     "ap-south-1": [
-     "INFERENCE_PROFILE"
-    ],
-    "ap-southeast-1": [
      "INFERENCE_PROFILE"
     ],
     "ap-southeast-2": [
@@ -9334,9 +9216,6 @@
     "ap-south-1": [
      "INFERENCE_PROFILE"
     ],
-    "ap-southeast-1": [
-     "INFERENCE_PROFILE"
-    ],
     "ap-southeast-2": [
      "INFERENCE_PROFILE"
     ],
@@ -9434,9 +9313,6 @@
      "INFERENCE_PROFILE"
     ],
     "ap-south-1": [
-     "INFERENCE_PROFILE"
-    ],
-    "ap-southeast-1": [
      "INFERENCE_PROFILE"
     ],
     "ap-southeast-2": [
@@ -9729,9 +9605,6 @@
     "ap-south-1": [
      "INFERENCE_PROFILE"
     ],
-    "ap-southeast-1": [
-     "INFERENCE_PROFILE"
-    ],
     "ap-southeast-2": [
      "INFERENCE_PROFILE"
     ],
@@ -9782,7 +9655,6 @@
     "ap-northeast-1",
     "ap-northeast-2",
     "ap-south-1",
-    "ap-southeast-1",
     "ap-southeast-2"
    ],
    "models": [
@@ -9804,7 +9676,6 @@
     "ap-northeast-1",
     "ap-northeast-2",
     "ap-south-1",
-    "ap-southeast-1",
     "ap-southeast-2"
    ],
    "models": [
@@ -9826,7 +9697,6 @@
     "ap-northeast-1",
     "ap-northeast-2",
     "ap-south-1",
-    "ap-southeast-1",
     "ap-southeast-2"
    ],
    "models": [
@@ -10552,7 +10422,6 @@
     "ap-northeast-2",
     "ap-northeast-3",
     "ap-south-1",
-    "ap-southeast-1",
     "ap-southeast-2"
    ],
    "models": [
@@ -10565,7 +10434,6 @@
     "ap-northeast-2",
     "ap-northeast-3",
     "ap-south-1",
-    "ap-southeast-1",
     "ap-southeast-2",
     "ca-central-1",
     "eu-central-1",
@@ -10595,7 +10463,6 @@
     "ap-northeast-1",
     "ap-northeast-2",
     "ap-south-1",
-    "ap-southeast-1",
     "ap-southeast-2"
    ],
    "models": [
@@ -10607,7 +10474,6 @@
     "ap-northeast-1",
     "ap-northeast-2",
     "ap-south-1",
-    "ap-southeast-1",
     "ap-southeast-2",
     "ca-central-1",
     "eu-central-1",
@@ -10638,7 +10504,6 @@
     "ap-northeast-2",
     "ap-northeast-3",
     "ap-south-1",
-    "ap-southeast-1",
     "ap-southeast-2"
    ],
    "models": [
@@ -10651,7 +10516,6 @@
     "ap-northeast-2",
     "ap-northeast-3",
     "ap-south-1",
-    "ap-southeast-1",
     "ap-southeast-2",
     "ca-central-1",
     "eu-central-1",
@@ -10683,7 +10547,6 @@
     "ap-northeast-2",
     "ap-northeast-3",
     "ap-south-1",
-    "ap-southeast-1",
     "ap-southeast-2"
    ],
    "models": [
@@ -10696,7 +10559,6 @@
     "ap-northeast-2",
     "ap-northeast-3",
     "ap-south-1",
-    "ap-southeast-1",
     "ap-southeast-2",
     "ca-central-1",
     "eu-central-1",
@@ -10728,7 +10590,6 @@
     "ap-northeast-2",
     "ap-northeast-3",
     "ap-south-1",
-    "ap-southeast-1",
     "ap-southeast-2"
    ],
    "models": [
@@ -10741,7 +10602,6 @@
     "ap-northeast-2",
     "ap-northeast-3",
     "ap-south-1",
-    "ap-southeast-1",
     "ap-southeast-2",
     "ca-central-1",
     "eu-central-1",
@@ -10773,7 +10633,6 @@
     "ap-northeast-2",
     "ap-northeast-3",
     "ap-south-1",
-    "ap-southeast-1",
     "ap-southeast-2"
    ],
    "models": [
@@ -10786,7 +10645,6 @@
     "ap-northeast-2",
     "ap-northeast-3",
     "ap-south-1",
-    "ap-southeast-1",
     "ap-southeast-2",
     "ca-central-1",
     "eu-central-1",
@@ -10818,7 +10676,6 @@
     "ap-northeast-2",
     "ap-northeast-3",
     "ap-south-1",
-    "ap-southeast-1",
     "ap-southeast-2"
    ],
    "models": [
@@ -10831,7 +10688,6 @@
     "ap-northeast-2",
     "ap-northeast-3",
     "ap-south-1",
-    "ap-southeast-1",
     "ap-southeast-2",
     "ca-central-1",
     "eu-central-1",
@@ -10863,7 +10719,6 @@
     "ap-northeast-2",
     "ap-northeast-3",
     "ap-south-1",
-    "ap-southeast-1",
     "ap-southeast-2"
    ],
    "models": [
@@ -10876,7 +10731,6 @@
     "ap-northeast-2",
     "ap-northeast-3",
     "ap-south-1",
-    "ap-southeast-1",
     "ap-southeast-2",
     "ca-central-1",
     "eu-central-1",
@@ -10908,7 +10762,6 @@
     "ap-northeast-2",
     "ap-northeast-3",
     "ap-south-1",
-    "ap-southeast-1",
     "ap-southeast-2"
    ],
    "models": [
@@ -10921,7 +10774,6 @@
     "ap-northeast-2",
     "ap-northeast-3",
     "ap-south-1",
-    "ap-southeast-1",
     "ap-southeast-2",
     "ca-central-1",
     "eu-central-1",
@@ -10953,7 +10805,6 @@
     "ap-northeast-2",
     "ap-northeast-3",
     "ap-south-1",
-    "ap-southeast-1",
     "ap-southeast-2"
    ],
    "models": [
@@ -10966,7 +10817,6 @@
     "ap-northeast-2",
     "ap-northeast-3",
     "ap-south-1",
-    "ap-southeast-1",
     "ap-southeast-2",
     "ca-central-1",
     "eu-central-1",
@@ -10998,7 +10848,6 @@
     "ap-northeast-2",
     "ap-northeast-3",
     "ap-south-1",
-    "ap-southeast-1",
     "ap-southeast-2"
    ],
    "models": [
@@ -11011,7 +10860,6 @@
     "ap-northeast-2",
     "ap-northeast-3",
     "ap-south-1",
-    "ap-southeast-1",
     "ap-southeast-2",
     "ca-central-1",
     "eu-central-1",
@@ -11043,7 +10891,6 @@
     "ap-northeast-2",
     "ap-northeast-3",
     "ap-south-1",
-    "ap-southeast-1",
     "ap-southeast-2"
    ],
    "models": [
@@ -11056,7 +10903,6 @@
     "ap-northeast-2",
     "ap-northeast-3",
     "ap-south-1",
-    "ap-southeast-1",
     "ap-southeast-2",
     "ca-central-1",
     "eu-central-1",
@@ -11088,7 +10934,6 @@
     "ap-northeast-2",
     "ap-northeast-3",
     "ap-south-1",
-    "ap-southeast-1",
     "ap-southeast-2"
    ],
    "models": [
@@ -11101,7 +10946,6 @@
     "ap-northeast-2",
     "ap-northeast-3",
     "ap-south-1",
-    "ap-southeast-1",
     "ap-southeast-2",
     "ca-central-1",
     "eu-central-1",
@@ -11133,7 +10977,6 @@
     "ap-northeast-2",
     "ap-northeast-3",
     "ap-south-1",
-    "ap-southeast-1",
     "ap-southeast-2"
    ],
    "models": [
@@ -11146,7 +10989,6 @@
     "ap-northeast-2",
     "ap-northeast-3",
     "ap-south-1",
-    "ap-southeast-1",
     "ap-southeast-2",
     "ca-central-1",
     "eu-central-1",
@@ -11178,7 +11020,6 @@
     "ap-northeast-2",
     "ap-northeast-3",
     "ap-south-1",
-    "ap-southeast-1",
     "ap-southeast-2"
    ],
    "models": [
@@ -11191,7 +11032,6 @@
     "ap-northeast-2",
     "ap-northeast-3",
     "ap-south-1",
-    "ap-southeast-1",
     "ap-southeast-2",
     "ca-central-1",
     "eu-central-1",
@@ -11223,7 +11063,6 @@
     "ap-northeast-2",
     "ap-northeast-3",
     "ap-south-1",
-    "ap-southeast-1",
     "ap-southeast-2"
    ],
    "models": [
@@ -11236,7 +11075,6 @@
     "ap-northeast-2",
     "ap-northeast-3",
     "ap-south-1",
-    "ap-southeast-1",
     "ap-southeast-2",
     "ca-central-1",
     "eu-central-1",
@@ -11268,7 +11106,6 @@
     "ap-northeast-2",
     "ap-northeast-3",
     "ap-south-1",
-    "ap-southeast-1",
     "ap-southeast-2"
    ],
    "models": [
@@ -11281,7 +11118,6 @@
     "ap-northeast-2",
     "ap-northeast-3",
     "ap-south-1",
-    "ap-southeast-1",
     "ap-southeast-2",
     "ca-central-1",
     "eu-central-1",
@@ -11313,7 +11149,6 @@
     "ap-northeast-2",
     "ap-northeast-3",
     "ap-south-1",
-    "ap-southeast-1",
     "ap-southeast-2"
    ],
    "models": [
@@ -11326,7 +11161,6 @@
     "ap-northeast-2",
     "ap-northeast-3",
     "ap-south-1",
-    "ap-southeast-1",
     "ap-southeast-2",
     "ca-central-1",
     "eu-central-1",
@@ -11358,7 +11192,6 @@
     "ap-northeast-2",
     "ap-northeast-3",
     "ap-south-1",
-    "ap-southeast-1",
     "ap-southeast-2"
    ],
    "models": [
@@ -11371,7 +11204,6 @@
     "ap-northeast-2",
     "ap-northeast-3",
     "ap-south-1",
-    "ap-southeast-1",
     "ap-southeast-2",
     "ca-central-1",
     "eu-central-1",
@@ -11403,7 +11235,6 @@
     "ap-northeast-2",
     "ap-northeast-3",
     "ap-south-1",
-    "ap-southeast-1",
     "ap-southeast-2"
    ],
    "models": [
@@ -11416,7 +11247,6 @@
     "ap-northeast-2",
     "ap-northeast-3",
     "ap-south-1",
-    "ap-southeast-1",
     "ap-southeast-2",
     "ca-central-1",
     "eu-central-1",
@@ -11448,7 +11278,6 @@
     "ap-northeast-2",
     "ap-northeast-3",
     "ap-south-1",
-    "ap-southeast-1",
     "ap-southeast-2"
    ],
    "models": [
@@ -11461,7 +11290,6 @@
     "ap-northeast-2",
     "ap-northeast-3",
     "ap-south-1",
-    "ap-southeast-1",
     "ap-southeast-2",
     "ca-central-1",
     "eu-central-1",
@@ -11493,7 +11321,6 @@
     "ap-northeast-2",
     "ap-northeast-3",
     "ap-south-1",
-    "ap-southeast-1",
     "ap-southeast-2"
    ],
    "models": [
@@ -11506,7 +11333,6 @@
     "ap-northeast-2",
     "ap-northeast-3",
     "ap-south-1",
-    "ap-southeast-1",
     "ap-southeast-2",
     "ca-central-1",
     "eu-central-1",
@@ -11538,7 +11364,6 @@
     "ap-northeast-2",
     "ap-northeast-3",
     "ap-south-1",
-    "ap-southeast-1",
     "ap-southeast-2"
    ],
    "models": [
@@ -11551,7 +11376,6 @@
     "ap-northeast-2",
     "ap-northeast-3",
     "ap-south-1",
-    "ap-southeast-1",
     "ap-southeast-2",
     "ca-central-1",
     "eu-central-1",
@@ -11583,7 +11407,6 @@
     "ap-northeast-2",
     "ap-northeast-3",
     "ap-south-1",
-    "ap-southeast-1",
     "ap-southeast-2"
    ],
    "models": [
@@ -11596,7 +11419,6 @@
     "ap-northeast-2",
     "ap-northeast-3",
     "ap-south-1",
-    "ap-southeast-1",
     "ap-southeast-2",
     "ca-central-1",
     "eu-central-1",
@@ -11628,7 +11450,6 @@
     "ap-northeast-2",
     "ap-northeast-3",
     "ap-south-1",
-    "ap-southeast-1",
     "ap-southeast-2"
    ],
    "models": [
@@ -11641,7 +11462,6 @@
     "ap-northeast-2",
     "ap-northeast-3",
     "ap-south-1",
-    "ap-southeast-1",
     "ap-southeast-2",
     "ca-central-1",
     "eu-central-1",
@@ -11673,7 +11493,6 @@
     "ap-northeast-2",
     "ap-northeast-3",
     "ap-south-1",
-    "ap-southeast-1",
     "ap-southeast-2"
    ],
    "models": [
@@ -11686,7 +11505,6 @@
     "ap-northeast-2",
     "ap-northeast-3",
     "ap-south-1",
-    "ap-southeast-1",
     "ap-southeast-2",
     "ca-central-1",
     "eu-central-1",
@@ -11718,7 +11536,6 @@
     "ap-northeast-2",
     "ap-northeast-3",
     "ap-south-1",
-    "ap-southeast-1",
     "ap-southeast-2"
    ],
    "models": [
@@ -11731,7 +11548,6 @@
     "ap-northeast-2",
     "ap-northeast-3",
     "ap-south-1",
-    "ap-southeast-1",
     "ap-southeast-2",
     "ca-central-1",
     "eu-central-1",
@@ -11763,7 +11579,6 @@
     "ap-northeast-2",
     "ap-northeast-3",
     "ap-south-1",
-    "ap-southeast-1",
     "ap-southeast-2"
    ],
    "models": [
@@ -11776,7 +11591,6 @@
     "ap-northeast-2",
     "ap-northeast-3",
     "ap-south-1",
-    "ap-southeast-1",
     "ap-southeast-2",
     "ca-central-1",
     "eu-central-1",
@@ -11808,7 +11622,6 @@
     "ap-northeast-2",
     "ap-northeast-3",
     "ap-south-1",
-    "ap-southeast-1",
     "ap-southeast-2"
    ],
    "models": [
@@ -11821,7 +11634,6 @@
     "ap-northeast-2",
     "ap-northeast-3",
     "ap-south-1",
-    "ap-southeast-1",
     "ap-southeast-2",
     "ca-central-1",
     "eu-central-1",
@@ -11853,7 +11665,6 @@
     "ap-northeast-2",
     "ap-northeast-3",
     "ap-south-1",
-    "ap-southeast-1",
     "ap-southeast-2"
    ],
    "models": [
@@ -11866,7 +11677,6 @@
     "ap-northeast-2",
     "ap-northeast-3",
     "ap-south-1",
-    "ap-southeast-1",
     "ap-southeast-2",
     "ca-central-1",
     "eu-central-1",
@@ -11898,7 +11708,6 @@
     "ap-northeast-2",
     "ap-northeast-3",
     "ap-south-1",
-    "ap-southeast-1",
     "ap-southeast-2"
    ],
    "models": [
@@ -11911,7 +11720,6 @@
     "ap-northeast-2",
     "ap-northeast-3",
     "ap-south-1",
-    "ap-southeast-1",
     "ap-southeast-2",
     "ca-central-1",
     "eu-central-1",
@@ -11943,7 +11751,6 @@
     "ap-northeast-2",
     "ap-northeast-3",
     "ap-south-1",
-    "ap-southeast-1",
     "ap-southeast-2"
    ],
    "models": [
@@ -11956,7 +11763,6 @@
     "ap-northeast-2",
     "ap-northeast-3",
     "ap-south-1",
-    "ap-southeast-1",
     "ap-southeast-2",
     "ca-central-1",
     "eu-central-1",
@@ -11988,7 +11794,6 @@
     "ap-northeast-2",
     "ap-northeast-3",
     "ap-south-1",
-    "ap-southeast-1",
     "ap-southeast-2"
    ],
    "models": [
@@ -12001,7 +11806,6 @@
     "ap-northeast-2",
     "ap-northeast-3",
     "ap-south-1",
-    "ap-southeast-1",
     "ap-southeast-2",
     "ca-central-1",
     "eu-central-1",
@@ -12033,7 +11837,6 @@
     "ap-northeast-2",
     "ap-northeast-3",
     "ap-south-1",
-    "ap-southeast-1",
     "ap-southeast-2"
    ],
    "models": [
@@ -12046,7 +11849,6 @@
     "ap-northeast-2",
     "ap-northeast-3",
     "ap-south-1",
-    "ap-southeast-1",
     "ap-southeast-2",
     "ca-central-1",
     "eu-central-1",
@@ -12078,7 +11880,6 @@
     "ap-northeast-2",
     "ap-northeast-3",
     "ap-south-1",
-    "ap-southeast-1",
     "ap-southeast-2"
    ],
    "models": [
@@ -12091,7 +11892,6 @@
     "ap-northeast-2",
     "ap-northeast-3",
     "ap-south-1",
-    "ap-southeast-1",
     "ap-southeast-2",
     "ca-central-1",
     "eu-central-1",
@@ -12123,7 +11923,6 @@
     "ap-northeast-2",
     "ap-northeast-3",
     "ap-south-1",
-    "ap-southeast-1",
     "ap-southeast-2"
    ],
    "models": [
@@ -12136,7 +11935,6 @@
     "ap-northeast-2",
     "ap-northeast-3",
     "ap-south-1",
-    "ap-southeast-1",
     "ap-southeast-2",
     "ca-central-1",
     "eu-central-1",
@@ -12168,7 +11966,6 @@
     "ap-northeast-2",
     "ap-northeast-3",
     "ap-south-1",
-    "ap-southeast-1",
     "ap-southeast-2"
    ],
    "models": [
@@ -12181,7 +11978,6 @@
     "ap-northeast-2",
     "ap-northeast-3",
     "ap-south-1",
-    "ap-southeast-1",
     "ap-southeast-2",
     "ca-central-1",
     "eu-central-1",
@@ -12213,7 +12009,6 @@
     "ap-northeast-2",
     "ap-northeast-3",
     "ap-south-1",
-    "ap-southeast-1",
     "ap-southeast-2"
    ],
    "models": [
@@ -12226,7 +12021,6 @@
     "ap-northeast-2",
     "ap-northeast-3",
     "ap-south-1",
-    "ap-southeast-1",
     "ap-southeast-2",
     "ca-central-1",
     "eu-central-1",
@@ -12258,7 +12052,6 @@
     "ap-northeast-2",
     "ap-northeast-3",
     "ap-south-1",
-    "ap-southeast-1",
     "ap-southeast-2"
    ],
    "models": [
@@ -12271,7 +12064,6 @@
     "ap-northeast-2",
     "ap-northeast-3",
     "ap-south-1",
-    "ap-southeast-1",
     "ap-southeast-2",
     "ca-central-1",
     "eu-central-1",
@@ -13823,12 +13615,12 @@
   "ap-northeast-2",
   "ap-northeast-3",
   "ap-south-1",
-  "ap-southeast-1",
   "ap-southeast-2"
  ],
  "skipped_regions": {
   "ap-east-2": 403,
   "ap-south-2": 403,
+  "ap-southeast-1": "The read operation timed out",
   "ap-southeast-3": 403,
   "ap-southeast-4": 403,
   "ap-southeast-5": 403,
