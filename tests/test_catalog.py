@@ -2,7 +2,7 @@
 import os, sys, unittest, urllib.error
 
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "src"))
-import catalog, lifecycle, regions_md  # noqa: E402
+import catalog, lifecycle, regions_md  # noqa: E402  diff-guard-ok: import must follow the sys.path insert above
 
 ARN = "arn:aws:bedrock:{}::foundation-model/{}"
 
