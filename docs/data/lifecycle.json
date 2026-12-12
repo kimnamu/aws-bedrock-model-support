@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-08T06:19:26Z",
+ "fetched_at": "2026-12-12T21:35:02Z",
  "models": {
   "ai21.jamba-1-5-large-v1:0": [
    {
@@ -895,6 +895,192 @@
      "ap-southeast-3",
      "eu-north-1",
      "eu-west-2",
+     "us-east-2",
+     "us-west-2"
+    ]
+   }
+  ],
+  "stability.sd3-5-large-v1:0": [
+   {
+    "eol": "2027-05-09",
+    "extended": null,
+    "legacy": "2026-11-09",
+    "regions": [
+     "us-west-2"
+    ]
+   }
+  ],
+  "stability.stable-conservative-upscale-v1:0": [
+   {
+    "eol": "2027-05-09",
+    "extended": null,
+    "legacy": "2026-11-09",
+    "regions": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ]
+   }
+  ],
+  "stability.stable-creative-upscale-v1:0": [
+   {
+    "eol": "2027-05-09",
+    "extended": null,
+    "legacy": "2026-11-09",
+    "regions": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ]
+   }
+  ],
+  "stability.stable-fast-upscale-v1:0": [
+   {
+    "eol": "2027-05-09",
+    "extended": null,
+    "legacy": "2026-11-09",
+    "regions": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ]
+   }
+  ],
+  "stability.stable-image-control-sketch-v1:0": [
+   {
+    "eol": "2027-05-09",
+    "extended": null,
+    "legacy": "2026-11-09",
+    "regions": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ]
+   }
+  ],
+  "stability.stable-image-control-structure-v1:0": [
+   {
+    "eol": "2027-05-09",
+    "extended": null,
+    "legacy": "2026-11-09",
+    "regions": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ]
+   }
+  ],
+  "stability.stable-image-core-v1:1": [
+   {
+    "eol": "2027-05-09",
+    "extended": null,
+    "legacy": "2026-11-09",
+    "regions": [
+     "us-west-2"
+    ]
+   }
+  ],
+  "stability.stable-image-erase-object-v1:0": [
+   {
+    "eol": "2027-05-09",
+    "extended": null,
+    "legacy": "2026-11-09",
+    "regions": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ]
+   }
+  ],
+  "stability.stable-image-inpaint-v1:0": [
+   {
+    "eol": "2027-05-09",
+    "extended": null,
+    "legacy": "2026-11-09",
+    "regions": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ]
+   }
+  ],
+  "stability.stable-image-remove-background-v1:0": [
+   {
+    "eol": "2027-05-09",
+    "extended": null,
+    "legacy": "2026-11-09",
+    "regions": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ]
+   }
+  ],
+  "stability.stable-image-search-recolor-v1:0": [
+   {
+    "eol": "2027-05-09",
+    "extended": null,
+    "legacy": "2026-11-09",
+    "regions": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ]
+   }
+  ],
+  "stability.stable-image-search-replace-v1:0": [
+   {
+    "eol": "2027-05-09",
+    "extended": null,
+    "legacy": "2026-11-09",
+    "regions": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ]
+   }
+  ],
+  "stability.stable-image-style-guide-v1:0": [
+   {
+    "eol": "2027-05-09",
+    "extended": null,
+    "legacy": "2026-11-09",
+    "regions": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ]
+   }
+  ],
+  "stability.stable-image-ultra-v1:1": [
+   {
+    "eol": "2027-05-09",
+    "extended": null,
+    "legacy": "2026-11-09",
+    "regions": [
+     "us-west-2"
+    ]
+   }
+  ],
+  "stability.stable-outpaint-v1:0": [
+   {
+    "eol": "2027-05-09",
+    "extended": null,
+    "legacy": "2026-11-09",
+    "regions": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ]
+   }
+  ],
+  "stability.stable-style-transfer-v1:0": [
+   {
+    "eol": "2027-05-09",
+    "extended": null,
+    "legacy": "2026-11-09",
+    "regions": [
+     "us-east-1",
      "us-east-2",
      "us-west-2"
     ]
