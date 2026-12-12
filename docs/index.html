@@ -10,6 +10,11 @@
 <meta property="og:description" content="Every Amazon Bedrock foundation model: where it runs, which model ID or inference profile to call from your region, what it supports, what&#39;s new and what&#39;s going away. Refreshed from the Bedrock APIs.">
 <meta property="og:url" content="https://kimnamu.github.io/aws-bedrock-model-support/">
 <meta property="og:type" content="website">
+<meta property="og:image" content="https://kimnamu.github.io/aws-bedrock-model-support/og.png">
+<meta property="og:image:width" content="1400">
+<meta property="og:image:height" content="900">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 16 16%27%3E%3Crect width=%2716%27 height=%2716%27 rx=%273%27 fill=%27%23257de0%27/%3E%3Cpath d=%27M4 11V5l4 4 4-4v6%27 stroke=%27white%27 stroke-width=%271.6%27 fill=%27none%27/%3E%3C/svg%3E">
 <link rel="stylesheet" href="style.css">
 </head>
 <body class="viz-root">
@@ -18,7 +23,7 @@
     <div class="brand">
       <h1>Bedrock Model Explorer</h1>
       <p class="tag">Which model, which region, which ID to call. Built from the public Bedrock <code>ListFoundationModels</code> and <code>ListInferenceProfiles</code> APIs.</p>
-      <p class="tag"><a href="https://github.com/kimnamu/aws-bedrock-model-support">Source and JSON on GitHub</a></p>
+      <p class="tag"><a href="https://github.com/kimnamu/aws-bedrock-model-support">Star on GitHub</a> · <a href="latency/">Latency by region</a> · <a href="https://github.com/kimnamu/aws-bedrock-model-support/blob/main/REGIONS.md">Model IDs by region (one page)</a></p>
     </div>
     <label class="myregion">My region
       <select id="region" aria-label="My region"></select>
@@ -60,7 +65,7 @@
   <section id="tab-params" class="tab" hidden>
     <div class="filters">
       <select id="p-provider" aria-label="Provider"><option value="">All providers</option></select>
-      <span class="legend"><span class="cell od" aria-hidden="true">✓</span> accepted <span class="cell bad" aria-hidden="true">✕</span> rejected (hover for the error)</span>
+      <span class="legend"><span class="cell od" aria-hidden="true">✓</span> not rejected <span class="cell bad" aria-hidden="true">✕</span> rejected (hover for the error)</span>
     </div>
     <p class="sub" id="p-sub"></p>
     <div class="table-wrap map-wrap"><table class="map params" id="params"></table></div>
@@ -99,7 +104,7 @@
 <footer class="wrap foot">
   <p id="freshness"></p>
   <p>Independent community project, not an official AWS page. Covers regions open to the account that runs the collector; opt-in regions are listed as skipped. Data as JSON:
-    <a href="data/catalog.json">catalog.json</a> · <a href="data/history.json">history.json</a> ·
+    <a href="data/catalog.json">catalog.json</a> · <a href="data/history.json">history.json</a> · <a href="data/lifecycle.json">lifecycle.json</a> (AWS docs lifecycle table) ·
     <a href="https://github.com/kimnamu/aws-bedrock-model-support">GitHub</a> (issues welcome).</p>
 </footer>
 <script src="app.js"></script>

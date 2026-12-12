@@ -22,6 +22,7 @@ REGIONS = [  # commercial regions; opt-in regions that return 403 are skipped an
     "ap-east-2", "ca-west-1", "il-central-1", "me-central-1", "mx-central-1",
 ]
 OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "docs", "data", "catalog.json")
+LIFE = os.path.join(os.path.dirname(OUT), "lifecycle.json")  # AWS docs lifecycle table (src/lifecycle.py), optional
 
 
 def get(region, path):
@@ -82,57 +83,126 @@ def model_facts(m):
     }
 
 
-def build():
-    models, prof, ok, skipped = {}, {}, [], {}
+TRANSIENT = (urllib.error.URLError, TimeoutError, OSError)
+STALE_HOURS = 6  # keep a silent region's last good data this long, then report it as skipped
+retryable = lambda code: code >= 500 or code == 429
+parse_t = lambda s: datetime.datetime.strptime(s, "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=datetime.timezone.utc)
+
+
+def fetch(r):
+    """One region's raw answers. A timeout or 5xx is retried once; 4xx (opt-in region not enabled) is not."""
+    for attempt in (1, 2):
+        try:
+            return get(r, "foundation-models").get("modelSummaries", []), profiles(r)
+        except urllib.error.HTTPError as e:
+            if not retryable(e.code) or attempt == 2:
+                raise
+        except TRANSIENT:
+            if attempt == 2:
+                raise
+
+
+def stub(mid, e, providers, life):
+    """A model that only shows up inside inference profiles (ListFoundationModels lists it nowhere)."""
+    name = re.sub(r"^(US|EU|APAC|JP|AU|IN|CA|Global|GLOBAL|US-GOV)\s+", "", e["name"] or mid)
+    provider = providers.get(mid.split(".")[0], mid.split(".")[0])
+    name = name[len(provider) + 1:] if name.startswith(provider + " ") else name
+    s = {**model_facts({}), "name": name, "provider": provider,
+         "regions": {}, "profile_only": True}
+    docs = (life or {}).get("models", {}).get(mid)
+    if docs:  # AWS lists it as Legacy/EOL: say so instead of presenting it as a current model
+        s.update(status="LEGACY", legacy=min((d["legacy"] for d in docs if d["legacy"]), default=None),
+                 eol=max((d["eol"] for d in docs if d["eol"]), default=None), extended=min((d["extended"] for d in docs if d["extended"]), default=None))
+    return s
+
+
+def build(fetch=fetch, old=None, life=None, now=None):
+    models, prof, ok, skipped, stale, late = {}, {}, [], {}, {}, []
+    old, now = old or {}, now or datetime.datetime.now(datetime.timezone.utc)
+    stamp = now.strftime("%Y-%m-%dT%H:%M:%SZ")
     for r in REGIONS:
         try:
-            fms = get(r, "foundation-models").get("modelSummaries", [])
-            ips = profiles(r)
+            fms, ips = fetch(r)
         except urllib.error.HTTPError as e:
-            skipped[r] = e.code
+            if not retryable(e.code):
+                skipped[r] = e.code
+                continue
+            err = e.code
+        except TRANSIENT as e:
+            err = str(getattr(e, "reason", e))[:40]
+        else:
+            ok.append(r)
+            for m in fms:
+                entry = models.setdefault(m["modelId"], {**model_facts(m), "regions": {}})
+                entry["regions"][r] = sorted(m.get("inferenceTypesSupported") or [])
+            for p in ips:
+                e = prof.setdefault(p["inferenceProfileId"], {"name": p.get("inferenceProfileName"), "from": [], "to": set(), "models": set(), "by": {}})
+                e["from"].append(r)
+                dests = e["by"].setdefault(r, set())
+                for x in p.get("models") or []:
+                    if arn_region(x["modelArn"]):          # global profiles also list a region-less ARN (arn:aws:bedrock:::...) meaning "any region"
+                        dests.add(arn_region(x["modelArn"]))
+                    e["models"].add(x["modelArn"].rsplit("/", 1)[-1])
             continue
-        except (urllib.error.URLError, TimeoutError) as e:
-            skipped[r] = str(getattr(e, "reason", e))[:40]
+        since = (old.get("stale") or {}).get(r) or stamp  # first run this region failed to answer
+        if r not in old.get("regions", []) or now - parse_t(since) > datetime.timedelta(hours=STALE_HOURS):
+            skipped[r] = err
             continue
+        late.append(r)
+        stale[r] = since
+    # transient failure on a region we covered last time: keep its last good data rather than drop it for an hour.
+    # Done after the fresh regions so fresh model facts win.
+    for r in late:
         ok.append(r)
-        for m in fms:
-            entry = models.setdefault(m["modelId"], {**model_facts(m), "regions": {}})
-            entry["regions"][r] = sorted(m.get("inferenceTypesSupported") or [])
-        for p in ips:
-            e = prof.setdefault(p["inferenceProfileId"], {"name": p.get("inferenceProfileName"), "from": [], "to": set(), "models": set()})
-            e["from"].append(r)
-            for x in p.get("models") or []:
-                if arn_region(x["modelArn"]):          # global profiles also list a region-less ARN (arn:aws:bedrock:::...) meaning "any region"
-                    e["to"].add(arn_region(x["modelArn"]))
-                e["models"].add(x["modelArn"].rsplit("/", 1)[-1])
+        for mid, om in old["models"].items():
+            if r in om["regions"]:
+                entry = models.setdefault(mid, {**{k: v for k, v in om.items() if k not in ("regions", "profiles")}, "regions": {}})
+                entry["regions"][r] = om["regions"][r]
+        for pid, op in old["profiles"].items():
+            if r in op["from"]:
+                e = prof.setdefault(pid, {"name": op["name"], "from": [], "to": set(), "models": set(), "by": {}})
+                e["from"].append(r)
+                e["models"].update(op["models"])
+                e["by"][r] = set((op.get("to_by_from") or {}).get(r) or op["to"])
+    ok.sort(key=REGIONS.index)
+    providers = {mid.split(".")[0]: m["provider"] for mid, m in models.items() if not m.get("profile_only")}
     for pid, e in prof.items():
-        e["to"], e["models"] = sorted(e["to"]), sorted(e["models"])
+        by = e.pop("by")
         e["scope"] = pid.split(".", 1)[0]
+        e["from"].sort(key=REGIONS.index)
+        e["to"], e["models"] = sorted(set().union(*by.values())), sorted(e["models"])
+        if e["scope"] != "global":  # what a caller in each source region actually routes to; differs by source for ~40% of geo profiles
+            e["to_by_from"] = {r: sorted(d) for r, d in by.items()}
         for mid in e["models"]:
-            if mid in models:
-                models[mid].setdefault("profiles", []).append(pid)
+            if mid not in models:
+                models[mid] = stub(mid, e, providers, life)
+            models[mid].setdefault("profiles", []).append(pid)
     return {
-        "generated_at": datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
-        "regions": ok, "skipped_regions": skipped, "models": models, "profiles": prof,
+        "generated_at": stamp,
+        "regions": ok, "skipped_regions": skipped, "stale": stale, "models": models, "profiles": prof,
     }
 
 
 def main():
     out = sys.argv[1] if len(sys.argv) > 1 else OUT
-    data = build()
-    text = json.dumps(data, indent=1, sort_keys=True)
-    assert not re.search(r"(?<!\d)\d{12}(?!\d)", text), "12-digit number in output (account ID?) - refusing to write"
     old = None
     if os.path.exists(out):
         with open(out) as f:
             old = json.load(f)
+    life = None
+    if os.path.exists(LIFE):
+        with open(LIFE) as f:
+            life = json.load(f)
+    data = build(fetch, old, life)
+    text = json.dumps(data, indent=1, sort_keys=True)
+    assert not re.search(r"(?<!\d)\d{12}(?!\d)", text), "12-digit number in output (account ID?) - refusing to write"
     if old and {k: v for k, v in old.items() if k != "generated_at"} == {k: v for k, v in data.items() if k != "generated_at"}:
         print("catalog: no change")
         return 0
     with open(out + ".tmp", "w") as f:
         f.write(text + "\n")
     os.replace(out + ".tmp", out)
-    print(f"catalog: {len(data['models'])} models, {len(data['profiles'])} profiles, {len(data['regions'])} regions (skipped {len(data['skipped_regions'])})")
+    print(f"catalog: {len(data['models'])} models, {len(data['profiles'])} profiles, {len(data['regions'])} regions (skipped {len(data['skipped_regions'])}, stale {len(data['stale'])})")
     return 0
 
 

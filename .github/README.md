@@ -2,6 +2,8 @@
 
 Which Bedrock model ID or inference profile to call from your region, what each model accepts on the Converse API, and what is retiring.
 
+[한국어](README.ko.md)
+
 ### [Open the explorer →](https://kimnamu.github.io/aws-bedrock-model-support/)
 
 [![Bedrock Model Explorer](explorer.png)](https://kimnamu.github.io/aws-bedrock-model-support/)
@@ -15,18 +17,19 @@ The data comes from the public `ListFoundationModels` and `ListInferenceProfiles
 | [catalog.json](https://kimnamu.github.io/aws-bedrock-model-support/data/catalog.json) | every model and inference profile, with the ID to call from each region | hourly check, committed on change |
 | [probes.json](https://kimnamu.github.io/aws-bedrock-model-support/data/probes.json) | Converse results for each active text model: system, temperature, top_p, stop_sequences, tool choice (auto and forced), cache point, prefill | daily |
 | [history.json](https://kimnamu.github.io/aws-bedrock-model-support/data/history.json) | region additions and removals since 2026-01-26 | hourly check, committed on change |
-| [availability.json](https://raw.githubusercontent.com/kimnamu/aws-bedrock-model-support/main/docs/data/availability.json) | the raw hourly listing behind the table in the root README | hourly |
+| [lifecycle.json](https://kimnamu.github.io/aws-bedrock-model-support/data/lifecycle.json) | the Legacy and EOL table from the AWS docs, per model and region, so it can be compared with what the API reports | daily |
+| [availability.json](https://raw.githubusercontent.com/kimnamu/aws-bedrock-model-support/main/docs/data/availability.json) | the raw hourly `ListFoundationModels` listing | hourly |
 
 ```sh
 curl -s https://kimnamu.github.io/aws-bedrock-model-support/data/catalog.json \
   | jq '.models["anthropic.claude-opus-5-5"].profiles'
 ```
 
-The hourly table in the [root README](../README.md) is the raw `ListFoundationModels` listing, so a checkmark there can still need an inference profile. The explorer and `catalog.json` show the ID that works from each region.
+[REGIONS.md](../REGIONS.md) lists, for every region, each active model and the ID to call from there (the bare ID when it has on-demand throughput, otherwise the geo or global inference profile). It is rebuilt with the catalog.
 
 ## Latency dashboard
 
-### [Open the latency dashboard →](https://kimnamu.github.io/aws-bedrock-model-support/preview/latency.html)
+### [Open the latency dashboard →](https://kimnamu.github.io/aws-bedrock-model-support/latency/)
 
 TTFT, end-to-end latency, output tokens per second and error rate for 10 popular models, measured from a Lambda in each of 17 regions calling ConverseStream the way a client in that region would (in-region, else a geo inference profile, else a global one). Each model is probed every three hours with a 256-token reply, and the results are compared by region, hour of day and model. Measurements started on 2026-12-08, so the hour-of-day views fill in over the first few days. The raw samples are in [latency.json](https://kimnamu.github.io/aws-bedrock-model-support/data/latency.json). These are single requests from one account, not an SLA.
 

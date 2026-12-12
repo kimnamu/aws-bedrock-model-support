@@ -22,7 +22,13 @@ jobs:
   deploy:
     needs: build
     runs-on: ubuntu-latest
-    environment: {name: github-pages, url: "${{ steps.d.outputs.page_url }}"}
+    environment: {name: github-pages, url: "${{ steps.d.outputs.page_url || steps.d2.outputs.page_url }}"}
     steps:
       - id: d
+        uses: actions/deploy-pages@v5
+        continue-on-error: true
+      - if: steps.d.outcome == 'failure'  # deploy-pages fails now and then on GitHub's side; one retry after a pause
+        run: sleep 60
+      - id: d2
+        if: steps.d.outcome == 'failure'
         uses: actions/deploy-pages@v5

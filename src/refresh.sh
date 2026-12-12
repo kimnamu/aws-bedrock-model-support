@@ -12,14 +12,17 @@ if [ -z "${AWS_BEARER_TOKEN_BEDROCK:-}" ]; then
   export AWS_BEARER_TOKEN_BEDROCK
 fi
 git pull -q --rebase --autostash   # a human editing the clone must not break the hourly job (11-01 10:35 exit 128)
+# AWS docs lifecycle table, once a day; the docs site being down must not stop the catalog
+[ "${1:-}" = probe ] && { python3 src/lifecycle.py || echo "lifecycle skipped" >&2; }
 python3 src/catalog.py
+python3 src/regions_md.py || echo "regions_md skipped" >&2
 python3 src/history.py
 [ "${1:-}" = probe ] && python3 src/probe.py
 # default quotas need IAM credentials (Service Quotas ignores the Bedrock API key); a failure must not stop the catalog push
 [ "${1:-}" = probe ] && { AWS_PROFILE=${QUOTA_PROFILE:-lucasjhk} python3 src/quotas.py || echo "quotas skipped" >&2; }
 # latency also needs IAM credentials (it invokes Lambda); same rule: never block the catalog push
 AWS_PROFILE=${QUOTA_PROFILE:-lucasjhk} python3 src/latency.py || echo "latency skipped" >&2
-git add docs/data/catalog.json docs/data/history.json docs/data/probes.json docs/data/quotas.json docs/data/latency.json 2>/dev/null || true
+git add REGIONS.md docs/data/lifecycle.json docs/data/catalog.json docs/data/history.json docs/data/probes.json docs/data/quotas.json docs/data/latency.json 2>/dev/null || true
 git diff --cached --quiet && exit 0
 git -c user.name="Bedrock Tracker" -c user.email="tracker@example.com" commit -q -m "data: catalog/history/probes/latency $(date -u +%Y-%m-%dT%H:%MZ)"
 git push -q || { git pull -q --rebase --autostash && git push -q; }
