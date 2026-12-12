@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T22:37:01Z",
+ "generated_at": "2026-12-12T06:35:54Z",
  "models": {
   "amazon.nova-2-5-sonic": {
    "batch": false,
@@ -13838,7 +13838,7 @@
   "eu-south-1": 403,
   "eu-south-2": 403,
   "il-central-1": 403,
-  "me-central-1": "timed out",
+  "me-central-1": 500,
   "mx-central-1": 403
  }
 }
