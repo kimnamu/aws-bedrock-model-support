@@ -25,6 +25,16 @@ curl -s https://kimnamu.github.io/aws-bedrock-model-support/data/catalog.json \
   | jq '.models["anthropic.claude-opus-5-5"].profiles'
 ```
 
+## Use it from Claude Code
+
+The repo is also a Claude Code plugin. Its skill fetches the same JSON, so the agent picks the right ID for your region instead of guessing one from memory:
+
+```
+/plugin install bedrock-model-id --marketplace kimnamu/aws-bedrock-model-support
+```
+
+On older Claude Code, run `/plugin marketplace add kimnamu/aws-bedrock-model-support` first, then `/plugin install bedrock-model-id@aws-bedrock-model-support`. Other agents can read [skills/bedrock-model-id/SKILL.md](../skills/bedrock-model-id/SKILL.md) directly.
+
 [REGIONS.md](../REGIONS.md) lists, for every region, each active model and the ID to call from there (the bare ID when it has on-demand throughput, otherwise the geo or global inference profile). It is rebuilt with the catalog.
 
 ## Latency dashboard
