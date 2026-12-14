@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T16:35:01Z",
+ "generated_at": "2026-12-14T23:35:01Z",
  "models": {
   "amazon.ergo-1.0": {
    "batch": false,
@@ -1853,7 +1853,8 @@
      "INFERENCE_PROFILE"
     ],
     "eu-west-2": [
-     "INFERENCE_PROFILE"
+     "INFERENCE_PROFILE",
+     "ON_DEMAND"
     ],
     "eu-west-3": [
      "INFERENCE_PROFILE"
@@ -2946,7 +2947,8 @@
      "INFERENCE_PROFILE"
     ],
     "eu-west-2": [
-     "INFERENCE_PROFILE"
+     "INFERENCE_PROFILE",
+     "ON_DEMAND"
     ],
     "eu-west-3": [
      "INFERENCE_PROFILE"
