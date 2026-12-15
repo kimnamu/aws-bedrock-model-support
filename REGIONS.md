@@ -1,6 +1,6 @@
 # Which Bedrock model ID to call, by region
 
-Generated from [catalog.json](docs/data/catalog.json) at 2026-12-14T23:35:01Z. "in-region" means the bare model ID has on-demand throughput there; otherwise call the inference profile shown. Legacy models are left out. Search and per-model detail: [the site](https://kimnamu.github.io/aws-bedrock-model-support/).
+Generated from [catalog.json](docs/data/catalog.json) at 2026-12-15T21:35:02Z. "in-region" means the bare model ID has on-demand throughput there; otherwise call the inference profile shown. Legacy models are left out. Search and per-model detail: [the site](https://kimnamu.github.io/aws-bedrock-model-support/).
 
 [us-east-1](#us-east-1), [us-east-2](#us-east-2), [us-west-1](#us-west-1), [us-west-2](#us-west-2), [ca-central-1](#ca-central-1), [sa-east-1](#sa-east-1), [eu-central-1](#eu-central-1), [eu-west-1](#eu-west-1), [eu-west-2](#eu-west-2), [eu-west-3](#eu-west-3), [eu-north-1](#eu-north-1), [ap-northeast-1](#ap-northeast-1), [ap-northeast-2](#ap-northeast-2), [ap-northeast-3](#ap-northeast-3), [ap-south-1](#ap-south-1), [ap-southeast-1](#ap-southeast-1), [ap-southeast-2](#ap-southeast-2)
 
@@ -1035,7 +1035,7 @@ Generated from [catalog.json](docs/data/catalog.json) at 2026-12-14T23:35:01Z. "
 | Titan Multimodal Embeddings G1 | Amazon | `amazon.titan-embed-image-v1` | in-region |
 | Ergo 1.0 | Amazon | `global.amazon.ergo-1.0` | global profile |
 | Claude Fable 5.2 | Anthropic | `global.anthropic.claude-fable-5-2` | global profile |
-| Claude Haiku 5.5 | Anthropic | `global.anthropic.claude-haiku-5-5` | global profile |
+| Claude Haiku 5.5 | Anthropic | `in.anthropic.claude-haiku-5-5` | IN profile |
 | Claude Sonnet 5.5 | Anthropic | `global.anthropic.claude-sonnet-5-5` | global profile |
 | Claude Opus 5.5 | Anthropic | `global.anthropic.claude-opus-5-5` | global profile |
 | Claude Fable 5.1 | Anthropic | `global.anthropic.claude-fable-5-1` | global profile |
