@@ -24,7 +24,7 @@ APAC profile의 목적지는 어느 리전에서 부르느냐에 따라 달라�
 
 리전별 지연 시간(첫 토큰까지 걸린 시간, 전체 응답 시간, 초당 출력 토큰)은 [latency 페이지](https://kimnamu.github.io/aws-bedrock-model-support/latency/)에 있습니다. 리전마다 둔 Lambda가 그 리전의 클라이언트처럼 ConverseStream을 부른 결과이고, 한 계정에서 보낸 단건 요청이라 SLA로 읽으면 안 됩니다.
 
-원본 JSON은 그대로 가져다 쓸 수 있습니다.
+원본 JSON은 그대로 가져다 쓸 수 있습니다. 필드 의미와 앞으로도 바뀌지 않을 부분은 [DATA.md](../DATA.md)에 적어 두었습니다.
 
 ```sh
 curl -s https://kimnamu.github.io/aws-bedrock-model-support/data/catalog.json \

@@ -1,5 +1,5 @@
 """Offline checks for src/catalog.py, src/lifecycle.py, src/regions_md.py and src/seo_pages.py. Run: python3 -m unittest discover -s tests -q"""
-import os, sys, unittest, urllib.error
+import json, os, sys, unittest, urllib.error
 
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "src"))
 import catalog, lifecycle, regions_md, seo_pages  # noqa: E402  diff-guard-ok: import must follow the sys.path insert above
@@ -208,6 +208,18 @@ class RegionsMd(unittest.TestCase):
         self.assertIn("<td>temperature</td><td>rejected</td>", a)
         self.assertIn("aws-bedrock-model-support/model/x.b/</loc>", out["sitemap.xml"])
         self.assertEqual(seo_pages.slug("amazon.nova-lite-v1:0"), "amazon.nova-lite-v1-0")
+
+
+
+class DataContract(unittest.TestCase):
+    def test_every_catalog_field_is_documented(self):
+        root = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
+        with open(os.path.join(root, "DATA.md")) as f:
+            doc = f.read()
+        with open(os.path.join(root, "docs", "data", "catalog.json")) as f:
+            cat = json.load(f)
+        keys = set(cat) | {k for m in cat["models"].values() for k in m} | {k for p in cat["profiles"].values() for k in p}
+        self.assertEqual(sorted(k for k in keys if f"`{k}`" not in doc), [], "add these catalog.json fields to DATA.md")
 
 
 if __name__ == "__main__":
