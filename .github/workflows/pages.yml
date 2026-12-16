@@ -5,7 +5,7 @@ name: pages
 on:
   push:
     branches: [main]
-    paths: ["docs/**", "!docs/data/availability.json"]
+    paths: ["docs/**", "!docs/data/availability.json", "src/seo_pages.py", "src/regions_md.py"]
   workflow_dispatch:
 permissions: {contents: read, pages: write, id-token: write}
 # Don't cancel an in-progress deploy (GitHub's starter workflow recommendation); a queued run still replaces older queued ones.
@@ -17,6 +17,8 @@ jobs:
     steps:
       - uses: actions/checkout@v7
       - uses: actions/configure-pages@v6
+      # static per-model and per-region pages plus sitemap.xml, so search engines see more than the JS explorer
+      - run: python3 src/seo_pages.py
       - uses: actions/upload-pages-artifact@v5
         with: {path: docs}
   deploy:

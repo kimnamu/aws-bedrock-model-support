@@ -1,8 +1,8 @@
-"""Offline checks for src/catalog.py, src/lifecycle.py and src/regions_md.py. Run: python3 -m unittest discover -s tests -q"""
+"""Offline checks for src/catalog.py, src/lifecycle.py, src/regions_md.py and src/seo_pages.py. Run: python3 -m unittest discover -s tests -q"""
 import os, sys, unittest, urllib.error
 
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "src"))
-import catalog, lifecycle, regions_md  # noqa: E402  diff-guard-ok: import must follow the sys.path insert above
+import catalog, lifecycle, regions_md, seo_pages  # noqa: E402  diff-guard-ok: import must follow the sys.path insert above
 
 ARN = "arn:aws:bedrock:{}::foundation-model/{}"
 
@@ -191,6 +191,23 @@ class RegionsMd(unittest.TestCase):
         self.assertIn("| A | X | `x.a` | in-region |", us)
         self.assertNotIn("| C |", md)
         self.assertNotIn("| D |", md)
+
+        return cat
+
+    def test_seo_pages(self):
+        cat = self.test_table_has_active_rows_only()
+        cat["models"]["x.a"]["name"] = "A <b>"
+        out = seo_pages.build(cat, {"region": "us-east-1", "measured_at": "t", "models": {
+            "x.a": {"baseline": "", "via": "x.a", "results": {"temperature": [False, "400"]}}}})
+        self.assertEqual(sorted(out), ["model/index.html", "model/x.a/index.html", "model/x.b/index.html", "region/ap-northeast-2/index.html",
+                                       "region/index.html", "region/us-east-1/index.html", "sitemap.xml"])
+        self.assertIn("<code>apac.x.b</code>", out["region/ap-northeast-2/index.html"])
+        self.assertNotIn("x.a", out["region/ap-northeast-2/index.html"])
+        a = out["model/x.a/index.html"]
+        self.assertIn("A &lt;b&gt;", a)
+        self.assertIn("<td>temperature</td><td>rejected</td>", a)
+        self.assertIn("aws-bedrock-model-support/model/x.b/</loc>", out["sitemap.xml"])
+        self.assertEqual(seo_pages.slug("amazon.nova-lite-v1:0"), "amazon.nova-lite-v1-0")
 
 
 if __name__ == "__main__":
