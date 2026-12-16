@@ -1,1 +1,5 @@
 __pycache__/
+# built by src/seo_pages.py in the Pages workflow
+docs/model/
+docs/region/
+docs/sitemap.xml
