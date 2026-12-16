@@ -1,6 +1,6 @@
 {
 "baseline": "2026-01-26T13:20Z",
-"last_commit": "bdea39462dd62a9b0e9aaa21c419be46977605bc",
+"last_commit": "6b205d89aa186454ee8e2e1d64cc22d64c2d8d9b",
 "events": [
 {
 "t": "2026-02-03T03:10Z",
@@ -3457,6 +3457,17 @@
 "provider": "OpenAI",
 "added": [
 "ap-south-1"
+],
+"removed": []
+},
+{
+"t": "2026-12-16T17:11Z",
+"model": "amazon.ergo-1.0",
+"provider": "Amazon",
+"added": [
+"us-east-1",
+"us-east-2",
+"us-west-2"
 ],
 "removed": []
 }
