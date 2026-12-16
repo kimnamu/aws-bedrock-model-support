@@ -45,4 +45,4 @@ TTFT, end-to-end latency, output tokens per second and error rate for 10 popular
 
 A probe result says whether the API accepted or rejected a parameter. It does not show that the parameter changed the output.
 
-Independent community project, not an AWS page. Issues are welcome.
+Independent community project, not an AWS page. Issues are welcome. If this saved you a trip through the console, a star helps other people find it.
