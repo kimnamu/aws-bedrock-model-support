@@ -10,9 +10,9 @@ Bedrock에서 모델을 부를 때 막히는 지점은 대개 모델 ID입니다
 
 ## 서울(ap-northeast-2) 기준으로 보면
 
-2026-12-13 카탈로그로 세어 본 숫자입니다.
+2026-12-16 카탈로그로 세어 본 숫자입니다. 최신 값은 [REGIONS.md의 서울 표](../REGIONS.md#ap-northeast-2)에 있습니다.
 
-서울에서 부를 수 있는 활성 모델은 40개입니다. 이 가운데 서울 안에서 맨 모델 ID로 바로 부를 수 있는 모델은 5개이고, APAC profile로 아시아태평양 안에서만 처리되는 모델은 3개입니다. 나머지 32개는 `global.` profile로만 부를 수 있어서, 요청이 한국 밖의 리전에서 처리될 수 있습니다. 데이터 위치 요건이 있는 서비스라면 모델을 고르기 전에 이 구분부터 확인해야 합니다.
+서울에서 부를 수 있는 모델은 42개입니다. 이 가운데 서울 안에서 맨 모델 ID로 바로 부를 수 있는 모델은 5개이고, APAC profile로 아시아태평양 안에서만 처리되는 모델은 3개입니다. 나머지 34개는 `global.` profile로만 부를 수 있어서, 요청이 한국 밖의 리전에서 처리될 수 있습니다. 데이터 위치 요건이 있는 서비스라면 모델을 고르기 전에 이 구분부터 확인해야 합니다.
 
 AWS 문서의 수명주기 표와 API 응답이 어긋나는 경우도 있습니다. 서울에서 API는 아직 활성이라고 답하지만 AWS 문서는 Legacy로 적어 둔 모델이 2개 있고, 전체 리전으로 넓히면 18개입니다. 사이트는 두 값을 나란히 보여 주고, Retiring 탭에서 종료일 순으로 정리합니다.
 
@@ -41,4 +41,4 @@ curl -s https://kimnamu.github.io/aws-bedrock-model-support/data/catalog.json \
 
 예전 버전이라면 `/plugin marketplace add kimnamu/aws-bedrock-model-support`를 먼저 실행하고 `/plugin install bedrock-model-id@aws-bedrock-model-support`로 설치하면 됩니다. 다른 에이전트는 [skills/bedrock-model-id/SKILL.md](../skills/bedrock-model-id/SKILL.md)를 바로 읽으면 됩니다.
 
-AWS가 만든 페이지가 아니라 개인이 운영하는 커뮤니티 프로젝트입니다. 틀린 값을 발견하면 이슈로 알려 주세요.
+AWS가 만든 페이지가 아니라 개인이 운영하는 커뮤니티 프로젝트입니다. 틀린 값을 발견하면 이슈로 알려 주세요. 찾던 ID를 여기서 찾았다면 스타를 눌러 주세요. 같은 문제를 겪는 사람이 이 저장소를 찾기 쉬워집니다.
