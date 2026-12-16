@@ -1,6 +1,10 @@
 {
-"measured_at": "2026-12-15T21:38Z",
+"measured_at": "2026-12-16T21:38Z",
 "models": {
+"amazon.ergo-1.0": {
+"baseline": "429 Too many tokens, please wait before trying again.",
+"via": "us.amazon.ergo-1.0"
+},
 "amazon.nova-2-lite-v1:0": {
 "baseline": "",
 "results": {
