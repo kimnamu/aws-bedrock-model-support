@@ -20,6 +20,8 @@ The data comes from the public `ListFoundationModels` and `ListInferenceProfiles
 | [lifecycle.json](https://kimnamu.github.io/aws-bedrock-model-support/data/lifecycle.json) | the Legacy and EOL table from the AWS docs, per model and region, so it can be compared with what the API reports | daily |
 | [availability.json](https://raw.githubusercontent.com/kimnamu/aws-bedrock-model-support/main/docs/data/availability.json) | the raw hourly `ListFoundationModels` listing | hourly |
 
+Field meanings, and what stays stable for tools that read these files: [DATA.md](../DATA.md).
+
 ```sh
 curl -s https://kimnamu.github.io/aws-bedrock-model-support/data/catalog.json \
   | jq '.models["anthropic.claude-opus-5-5"].profiles'
