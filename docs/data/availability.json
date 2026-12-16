@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16 16:10:52 UTC",
+  "generated_at": "2026-12-16 17:10:53 UTC",
   "regions": {
     "us-east-1": {
       "name": "us-east-1",
@@ -1027,6 +1027,13 @@
         "regions": [
           "ap-northeast-1",
           "us-east-1",
+          "us-west-2"
+        ]
+      },
+      "amazon.ergo-1.0": {
+        "regions": [
+          "us-east-1",
+          "us-east-2",
           "us-west-2"
         ]
       },
