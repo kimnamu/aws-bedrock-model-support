@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T17:35:02Z",
+ "generated_at": "2026-12-16T18:35:01Z",
  "models": {
   "amazon.ergo-1.0": {
    "batch": true,
@@ -46,7 +46,13 @@
     "ap-northeast-2": [
      "INFERENCE_PROFILE"
     ],
+    "ap-northeast-3": [
+     "INFERENCE_PROFILE"
+    ],
     "ap-south-1": [
+     "INFERENCE_PROFILE"
+    ],
+    "ap-southeast-1": [
      "INFERENCE_PROFILE"
     ],
     "ap-southeast-2": [
@@ -58,10 +64,19 @@
     "eu-central-1": [
      "INFERENCE_PROFILE"
     ],
+    "eu-north-1": [
+     "INFERENCE_PROFILE"
+    ],
     "eu-west-1": [
      "INFERENCE_PROFILE"
     ],
     "eu-west-2": [
+     "INFERENCE_PROFILE"
+    ],
+    "eu-west-3": [
+     "INFERENCE_PROFILE"
+    ],
+    "sa-east-1": [
      "INFERENCE_PROFILE"
     ],
     "us-east-1": [
