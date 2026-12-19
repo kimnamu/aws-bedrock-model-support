@@ -2,7 +2,7 @@
 import json, os, sys, unittest, urllib.error
 
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "src"))
-import catalog, lifecycle, regions_md, seo_pages  # noqa: E402  diff-guard-ok: import must follow the sys.path insert above
+import catalog, lifecycle, readme_md, regions_md, seo_pages  # noqa: E402  diff-guard-ok: import must follow the sys.path insert above
 
 ARN = "arn:aws:bedrock:{}::foundation-model/{}"
 
@@ -209,6 +209,31 @@ class RegionsMd(unittest.TestCase):
         self.assertIn("aws-bedrock-model-support/model/x.b/</loc>", out["sitemap.xml"])
         self.assertEqual(seo_pages.slug("amazon.nova-lite-v1:0"), "amazon.nova-lite-v1-0")
 
+
+
+class ReadmeMd(unittest.TestCase):
+    def test_block(self):
+        cat = {"generated_at": "2026-12-20T00:00:00Z", "regions": ["us-east-1", "ap-northeast-2"], "profiles": {
+            "us.a.opus-2": {"from": ["us-east-1"], "scope": "us", "to": [], "models": ["a.opus-2"]},
+            "global.a.opus-2": {"from": ["us-east-1", "ap-northeast-2"], "scope": "global", "to": [], "models": ["a.opus-2"]}},
+            "models": {
+                "a.opus-1": {"name": "Claude Opus 1", "provider": "A", "status": "ACTIVE", "released": "2026-01-01", "output": ["TEXT"], "converse": True,
+                             "regions": {"us-east-1": ["ON_DEMAND"]}},
+                "a.opus-2": {"name": "Claude Opus 2", "provider": "A", "status": "ACTIVE", "released": "2026-12-01", "output": ["TEXT"], "converse": True,
+                             "regions": {}, "profiles": ["us.a.opus-2", "global.a.opus-2"]},
+                "a.old": {"name": "Old", "provider": "A", "status": "LEGACY", "legacy": "2026-06-01", "eol": "2027-01-01T00:00:00Z", "output": ["TEXT"],
+                          "converse": True, "regions": {}}}}
+        probes = {"region": "us-east-1", "measured_at": "2026-12-19T00:00Z", "models": {
+            "a.opus-2": {"baseline": "", "results": {"temperature": [False, "400"], "top_p": [False, "400"], "tool_forced": [True, ""]}}}}
+        out = readme_md.render(cat, probes, {}, "en")
+        self.assertIn("| Claude Opus 2<br>`a.opus-2` | `us.` | — | — | — | — | `global.` | — | — |", out)  # newest of the family, prefix only
+        self.assertNotIn("Claude Opus 1 |", out.split("### How")[0])
+        self.assertIn("| `temperature`, `topP` | Claude Opus 2 | 1 of 1 |", out)  # identical rejections share a row
+        self.assertIn("| Old | `a.old` | 2026-06-01 | 2027-01-01 | API |", out)
+        self.assertNotIn("generated_at", out)
+        page = "intro\n<!-- generated:start -->\nold\n<!-- generated:end -->\nrest"
+        self.assertEqual(readme_md.splice(page, "X"), "intro\nX\nrest")
+        self.assertEqual(readme_md.family("GPT-6.3 Astra"), "GPT Astra")
 
 
 class DataContract(unittest.TestCase):

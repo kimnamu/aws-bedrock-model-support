@@ -1,44 +1,138 @@
-# Amazon Bedrock 모델, 리전별로 어떤 ID를 불러야 하나 (비공식)
+# Amazon Bedrock 모델, 리전별로 어떤 ID를 불러야 하나
 
-[English](README.md)
+Bedrock 모델을 리전마다 맨 모델 ID로 불러야 하는지, `apac.`나 `global.` 같은 inference profile로 불러야 하는지 매시간 API로 확인해 정리합니다. 모델마다 Converse에서 거부되는 파라미터와 종료 일정도 함께 기록합니다.
 
-Bedrock에서 모델을 부를 때 막히는 지점은 대개 모델 ID입니다. 같은 모델이라도 리전에 따라 맨 모델 ID가 되기도 하고, `apac.` 같은 지역 inference profile이나 `global.` profile을 불러야 하기도 합니다. 이 저장소는 그 답을 리전마다 정리해 두고 매시간 갱신합니다.
+[![refreshed hourly](https://img.shields.io/badge/refreshed-hourly-2a78d6)](../DATA.md) [![regions](https://img.shields.io/badge/regions-17-2a78d6)](../REGIONS.md) [![Claude Code plugin](https://img.shields.io/badge/Claude%20Code-plugin-d97757)](#claude-code에서-쓰기) [![MIT](https://img.shields.io/badge/license-MIT-6b6b6b)](../LICENSE)
 
-### [사이트 열기 →](https://kimnamu.github.io/aws-bedrock-model-support/)
+**[사이트](https://kimnamu.github.io/aws-bedrock-model-support/)** · [리전별](https://kimnamu.github.io/aws-bedrock-model-support/region/) · [모델별](https://kimnamu.github.io/aws-bedrock-model-support/model/) · [지연 시간](https://kimnamu.github.io/aws-bedrock-model-support/latency/) · [JSON](../DATA.md) · [English](README.md)
 
-모델과 리전은 주소에 넣을 수 있습니다. 예를 들어 [서울에서 Claude Opus 5.5 부르기](https://kimnamu.github.io/aws-bedrock-model-support/#model=anthropic.claude-opus-5-5&region=ap-northeast-2)처럼 링크를 공유하면 됩니다. 사이트 없이 표로 보고 싶다면 [REGIONS.md](../REGIONS.md)에서 리전 이름으로 찾으면 됩니다.
+아래 표는 데이터가 바뀔 때마다 다시 만들어집니다. 서울에서 모델을 고를 때는 두 번째 표의 ap-northeast-2 줄부터 보세요. global profile로만 부를 수 있는 모델은 요청이 한국 밖 리전에서 처리될 수 있어서, 데이터 위치 요건이 있다면 먼저 확인해야 합니다.
 
-## 서울(ap-northeast-2) 기준으로 보면
+<!-- generated:start -->
 
-2026-12-16 카탈로그로 세어 본 숫자입니다. 최신 값은 [REGIONS.md의 서울 표](../REGIONS.md#ap-northeast-2)에 있습니다.
+### 어떤 ID를 불러야 하나
 
-서울에서 부를 수 있는 모델은 42개입니다. 이 가운데 서울 안에서 맨 모델 ID로 바로 부를 수 있는 모델은 5개이고, APAC profile로 아시아태평양 안에서만 처리되는 모델은 3개입니다. 나머지 34개는 `global.` profile로만 부를 수 있어서, 요청이 한국 밖의 리전에서 처리될 수 있습니다. 데이터 위치 요건이 있는 서비스라면 모델을 고르기 전에 이 구분부터 확인해야 합니다.
+`bare`는 모델 ID를 그대로 부르면 된다는 뜻입니다. `us.`, `eu.`, `jp.`, `apac.`, `global.` 같은 접두어는 그 접두어를 모델 ID 앞에 붙인 inference profile을 부르라는 뜻입니다. `global.`은 모든 상용 리전에서 처리될 수 있습니다. 모델 계열마다 최신 모델만 보여 줍니다. 전체는 [REGIONS.md](../REGIONS.md)나 [리전 페이지](https://kimnamu.github.io/aws-bedrock-model-support/region/)에 있습니다.
 
-AWS 문서의 수명주기 표와 API 응답이 어긋나는 경우도 있습니다. 서울에서 API는 아직 활성이라고 답하지만 AWS 문서는 Legacy로 적어 둔 모델이 2개 있고, 전체 리전으로 넓히면 18개입니다. 사이트는 두 값을 나란히 보여 주고, Retiring 탭에서 종료일 순으로 정리합니다.
+| 모델 | [us‑east‑1](https://kimnamu.github.io/aws-bedrock-model-support/region/us-east-1/) | [us‑west‑2](https://kimnamu.github.io/aws-bedrock-model-support/region/us-west-2/) | [eu‑central‑1](https://kimnamu.github.io/aws-bedrock-model-support/region/eu-central-1/) | [eu‑west‑1](https://kimnamu.github.io/aws-bedrock-model-support/region/eu-west-1/) | [ap‑northeast‑1](https://kimnamu.github.io/aws-bedrock-model-support/region/ap-northeast-1/) | [ap‑northeast‑2](https://kimnamu.github.io/aws-bedrock-model-support/region/ap-northeast-2/) | [ap‑southeast‑1](https://kimnamu.github.io/aws-bedrock-model-support/region/ap-southeast-1/) | [ap‑south‑1](https://kimnamu.github.io/aws-bedrock-model-support/region/ap-south-1/) |
+|---|---|---|---|---|---|---|---|---|
+| Claude Opus 5.5<br>`anthropic.claude-opus-5-5` | `us.` | `us.` | `eu.` | `eu.` | `jp.` | bare | `global.` | `global.` |
+| Claude Sonnet 5.5<br>`anthropic.claude-sonnet-5-5` | `us.` | `us.` | `eu.` | `eu.` | `jp.` | `global.` | `global.` | `global.` |
+| Claude Haiku 5.5<br>`anthropic.claude-haiku-5-5` | `us.` | `us.` | `eu.` | `eu.` | `jp.` | `global.` | `global.` | `in.` |
+| Claude Fable 5.2<br>`anthropic.claude-fable-5-2` | `us.` | `us.` | `global.` | `global.` | `global.` | `global.` | `global.` | `global.` |
+| GPT-6.3 Astra<br>`openai.gpt-6.3-astra` | `us.` | `us.` | `global.` | `global.` | `global.` | `global.` | `global.` | `global.` |
+| GPT-6.2 Sol<br>`openai.gpt-6.2-sol` | `us.` | `us.` | `global.` | `global.` | `global.` | `global.` | `global.` | `global.` |
+| Nova Pro<br>`amazon.nova-pro-v1:0` | bare | `us.` | `eu.` | `eu.` | `apac.` | `apac.` | `apac.` | `apac.` |
+| Nova 2 Lite<br>`amazon.nova-2-lite-v1:0` | `us.` | `us.` | `eu.` | `eu.` | `jp.` | `global.` | `global.` | `global.` |
+| Mistral Large 3<br>`mistral.mistral-large-3-675b-instruct` | bare | bare | — | — | bare | — | — | bare |
+| DeepSeek V3.2<br>`deepseek.v3.2` | bare | bare | — | — | bare | — | — | bare |
+| Qwen3 Coder Next<br>`qwen.qwen3-coder-next` | bare | — | — | — | — | — | — | — |
+| Kimi K3.1<br>`moonshotai.kimi-k3.1` | `us.` | `us.` | `global.` | `global.` | `global.` | `global.` | `global.` | `in.` |
+| GLM 5.3<br>`zai.glm-5.3` | `us.` | `us.` | `global.` | `global.` | `global.` | `global.` | `global.` | `global.` |
+| Grok 4.7<br>`xai.grok-4.7` | `us.` | `us.` | `global.` | `global.` | `global.` | `global.` | `global.` | `global.` |
+| MiniMax M2.5<br>`minimax.minimax-m2.5` | bare | bare | bare | bare | bare | — | — | bare |
 
-APAC profile의 목적지는 어느 리전에서 부르느냐에 따라 달라집니다. 사이트는 고른 리전에서 실제로 라우팅되는 리전만 보여 줍니다.
+### 리전별로 모델에 닿는 경로
 
-## 데이터는 어디서 오나
+각 리전에서 부를 수 있는 활성 모델을 위 표와 같은 규칙으로 나눴습니다.
 
-`ListFoundationModels`와 `ListInferenceProfiles` API를 17개 리전에서 매시간 부르고, us-east-1에서는 활성 텍스트 모델마다 Converse 요청을 파라미터별로 하루 한 번 보냅니다. temperature, top_p, tool choice, cache point, prefill 같은 값이 거부되는지는 이 측정에서 나옵니다. 거부되지 않았다는 것은 오류가 없었다는 뜻일 뿐이고, 그 값이 출력에 반영됐다는 뜻은 아닙니다.
+| 리전 | 모델 | 맨 ID | 지역 profile | global profile만 |
+|---|---|---|---|---|
+| [us-east-1](https://kimnamu.github.io/aws-bedrock-model-support/region/us-east-1/) | 100 | 52 | 48 | 0 |
+| [us-east-2](https://kimnamu.github.io/aws-bedrock-model-support/region/us-east-2/) | 89 | 38 | 51 | 0 |
+| [us-west-1](https://kimnamu.github.io/aws-bedrock-model-support/region/us-west-1/) | 37 | 0 | 37 | 0 |
+| [us-west-2](https://kimnamu.github.io/aws-bedrock-model-support/region/us-west-2/) | 101 | 50 | 51 | 0 |
+| [ca-central-1](https://kimnamu.github.io/aws-bedrock-model-support/region/ca-central-1/) | 43 | 7 | 32 | 4 |
+| [sa-east-1](https://kimnamu.github.io/aws-bedrock-model-support/region/sa-east-1/) | 71 | 37 | 0 | 34 |
+| [eu-central-1](https://kimnamu.github.io/aws-bedrock-model-support/region/eu-central-1/) | 56 | 17 | 16 | 23 |
+| [eu-west-1](https://kimnamu.github.io/aws-bedrock-model-support/region/eu-west-1/) | 72 | 33 | 16 | 23 |
+| [eu-west-2](https://kimnamu.github.io/aws-bedrock-model-support/region/eu-west-2/) | 77 | 48 | 5 | 24 |
+| [eu-west-3](https://kimnamu.github.io/aws-bedrock-model-support/region/eu-west-3/) | 44 | 5 | 16 | 23 |
+| [eu-north-1](https://kimnamu.github.io/aws-bedrock-model-support/region/eu-north-1/) | 58 | 20 | 15 | 23 |
+| [ap-northeast-1](https://kimnamu.github.io/aws-bedrock-model-support/region/ap-northeast-1/) | 81 | 45 | 10 | 26 |
+| [ap-northeast-2](https://kimnamu.github.io/aws-bedrock-model-support/region/ap-northeast-2/) | 41 | 6 | 3 | 32 |
+| [ap-northeast-3](https://kimnamu.github.io/aws-bedrock-model-support/region/ap-northeast-3/) | 35 | 1 | 7 | 27 |
+| [ap-south-1](https://kimnamu.github.io/aws-bedrock-model-support/region/ap-south-1/) | 78 | 40 | 11 | 27 |
+| [ap-southeast-1](https://kimnamu.github.io/aws-bedrock-model-support/region/ap-southeast-1/) | 40 | 3 | 3 | 34 |
+| [ap-southeast-2](https://kimnamu.github.io/aws-bedrock-model-support/region/ap-southeast-2/) | 79 | 44 | 10 | 25 |
 
-리전별 지연 시간(첫 토큰까지 걸린 시간, 전체 응답 시간, 초당 출력 토큰)은 [latency 페이지](https://kimnamu.github.io/aws-bedrock-model-support/latency/)에 있습니다. 리전마다 둔 Lambda가 그 리전의 클라이언트처럼 ConverseStream을 부른 결과이고, 한 계정에서 보낸 단건 요청이라 SLA로 읽으면 안 됩니다.
+### Converse에서 거부되는 파라미터
 
-원본 JSON은 그대로 가져다 쓸 수 있습니다. 필드 의미와 앞으로도 바뀌지 않을 부분은 [DATA.md](../DATA.md)에 적어 두었습니다.
+us-east-1에서 파라미터마다 Converse 요청을 하나씩 보낸 결과입니다(2026-12-19). 거부되지 않았다는 것은 오류가 없었다는 뜻일 뿐입니다. 모델별 결과는 [probes.json](https://kimnamu.github.io/aws-bedrock-model-support/data/probes.json)이나 모델 페이지에 있습니다.
 
-```sh
-curl -s https://kimnamu.github.io/aws-bedrock-model-support/data/catalog.json \
-  | jq '.models["anthropic.claude-opus-5-5"].profiles'
+| 파라미터 | 거부한 모델 | 수 |
+|---|---|---|
+| `temperature`, `topP` | Claude Haiku 5.5, Claude Opus 4.7, Claude Opus 4.8, Claude Opus 5, Claude Opus 5.5, Claude Sonnet 5, Claude Sonnet 5.5, GPT 5.4, GPT 5.5, GPT-5.6 Luna, GPT-5.6 Sol, GPT-5.6 Terra, GPT-6 Astra, GPT-6 Luna, GPT-6 Sol, GPT-6.1 Sol, GPT-6.1 Terra, GPT-6.2 Astra, GPT-6.2 Sol, Grok 4.6, Grok 4.7 | 65개 중 21개 |
+| forced `toolChoice` | Claude Opus 5.5, Claude Sonnet 5.5, Writer Palmyra Vision 7B | 65개 중 3개 |
+| assistant prefill | Claude Haiku 5.5, Claude Opus 4.6, Claude Opus 4.7, Claude Opus 4.8, Claude Opus 5, Claude Opus 5.5, Claude Sonnet 4.6, Claude Sonnet 5, Claude Sonnet 5.5, Devstral 2 123B, Magistral Small 2509, Ministral 14B 3.0, Ministral 3 8B, Ministral 3B, Mistral Large (24.02), Mistral Large 3, Mistral Small (24.02), Pixtral Large (25.02), Voxtral Mini 3B 2507, Voxtral Small 24B 2507 | 65개 중 20개 |
+| `cachePoint` | — | 65개 중 41개 |
+| `stopSequences` | — | 65개 중 48개 |
+
+### 종료 예정
+
+종료일이 가까운 12개입니다. API 날짜를 쓰고, API는 아직 활성이라는데 AWS 문서 수명주기 표에 올라 있으면 문서 날짜를 씁니다. 전체 목록은 사이트의 [Retiring 탭](https://kimnamu.github.io/aws-bedrock-model-support/#tab=lifecycle)에 있습니다.
+
+| 모델 | ID | Legacy 시작 | 종료일 | 출처 |
+|---|---|---|---|---|
+| Claude Opus 4.1 | `anthropic.claude-opus-4-1-20250805-v1:0` | 2026-07-08 | 2027-01-08 | API |
+| Palmyra X4 | `writer.palmyra-x4-v1:0` | 2026-09-09 | 2027-03-09 | API |
+| Palmyra X5 | `writer.palmyra-x5-v1:0` | 2026-09-21 | 2027-03-21 | API |
+| Marengo Embed 3.0 | `twelvelabs.marengo-embed-3-0-v1:0` | 2026-09-22 | 2027-03-22 | AWS 문서 |
+| Pegasus v1.2 | `twelvelabs.pegasus-1-2-v1:0` | 2026-09-22 | 2027-03-22 | API |
+| DeepSeek-R1 | `deepseek.r1-v1:0` | 2026-09-30 | 2027-03-30 | API |
+| DeepSeek-V3.1 | `deepseek.v3-v1:0` | 2026-09-30 | 2027-03-30 | AWS 문서 |
+| Devstral 2 123B | `mistral.devstral-2-123b` | 2026-09-30 | 2027-03-30 | AWS 문서 |
+| GLM 4.7 | `zai.glm-4.7` | 2026-09-30 | 2027-03-30 | AWS 문서 |
+| GLM 4.7 Flash | `zai.glm-4.7-flash` | 2026-09-30 | 2027-03-30 | AWS 문서 |
+| Gemma 3 12B IT | `google.gemma-3-12b-it` | 2026-09-30 | 2027-03-30 | AWS 문서 |
+| Gemma 3 27B PT | `google.gemma-3-27b-it` | 2026-09-30 | 2027-03-30 | AWS 문서 |
+
+### 최근 45일 사이 새 모델
+
+| 모델 | ID | 출시일 | 리전 수 |
+|---|---|---|---|
+| GPT-6.3 Astra | `openai.gpt-6.3-astra` | 2026-12-10 | 17 |
+| Ergo 1.0 | `amazon.ergo-1.0` | 2026-12-01 | 17 |
+| GPT-6.2 Astra | `openai.gpt-6.2-astra` | 2026-11-16 | 17 |
+| GPT-6.2 Sol | `openai.gpt-6.2-sol` | 2026-11-16 | 17 |
+| Claude Fable 5.2 | `anthropic.claude-fable-5-2` | 2026-11-09 | 17 |
+| Kimi K3.1 | `moonshotai.kimi-k3.1` | 2026-11-06 | 17 |
+
+<!-- generated:end -->
+
+## 코드에서 쓰기
+
+JSON은 공개되어 있고 AWS 자격 증명이 필요 없습니다. Python 표준 라이브러리만으로 이렇게 씁니다.
+
+```python
+import json, urllib.request
+
+cat = json.load(urllib.request.urlopen("https://kimnamu.github.io/aws-bedrock-model-support/data/catalog.json"))
+
+def model_id(model, region):
+    m = cat["models"][model]
+    if "ON_DEMAND" in m["regions"].get(region, []):
+        return model  # 그 리전에서 맨 ID로 처리
+    ps = [p for p in m.get("profiles", []) if region in cat["profiles"][p]["from"]]
+    return min(ps, key=lambda p: cat["profiles"][p]["scope"] == "global", default=None)  # 지역 profile 먼저, 없으면 global
+
+model_id("anthropic.claude-opus-5-5", "eu-central-1")  # 'eu.anthropic.claude-opus-5-5'
 ```
+
+필드 의미와 앞으로도 바뀌지 않을 부분은 [DATA.md](../DATA.md)에 적어 두었습니다.
 
 ## Claude Code에서 쓰기
 
-이 저장소는 Claude Code 플러그인이기도 합니다. 플러그인의 스킬이 같은 JSON을 읽어 오기 때문에, 에이전트가 기억에 의존해 ID를 짐작하지 않고 리전에 맞는 ID를 골라 줍니다.
+이 저장소는 Claude Code 플러그인이기도 합니다. 플러그인의 스킬이 같은 JSON을 읽어서, 에이전트가 기억에 기대지 않고 리전에 맞는 ID를 고릅니다.
 
 ```
 /plugin install bedrock-model-id --marketplace kimnamu/aws-bedrock-model-support
 ```
 
-예전 버전이라면 `/plugin marketplace add kimnamu/aws-bedrock-model-support`를 먼저 실행하고 `/plugin install bedrock-model-id@aws-bedrock-model-support`로 설치하면 됩니다. 다른 에이전트는 [skills/bedrock-model-id/SKILL.md](../skills/bedrock-model-id/SKILL.md)를 바로 읽으면 됩니다.
+예전 버전이라면 `/plugin marketplace add kimnamu/aws-bedrock-model-support`를 먼저 실행하고 `/plugin install bedrock-model-id@aws-bedrock-model-support`로 설치합니다. 다른 에이전트는 [skills/bedrock-model-id/SKILL.md](../skills/bedrock-model-id/SKILL.md)를 바로 읽으면 됩니다.
 
-AWS가 만든 페이지가 아니라 개인이 운영하는 커뮤니티 프로젝트입니다. 틀린 값을 발견하면 이슈로 알려 주세요. 찾던 ID를 여기서 찾았다면 스타를 눌러 주세요. 같은 문제를 겪는 사람이 이 저장소를 찾기 쉬워집니다.
+## 데이터는 어디서 오나
+
+17개 리전에서 `ListFoundationModels`와 `ListInferenceProfiles`를 매시간 부릅니다. us-east-1에서는 활성 텍스트 모델마다 Converse 요청을 파라미터별로 하루 한 번 보내고, AWS 문서의 수명주기 표도 하루 한 번 읽어 API 값과 비교합니다. 리전별 지연 시간은 리전마다 둔 Lambda가 ConverseStream을 부른 단건 측정이라 SLA로 읽으면 안 됩니다.
+
+AWS가 만든 페이지가 아니라 개인이 운영하는 커뮤니티 프로젝트입니다. 틀린 값을 발견하면 [이슈](https://github.com/kimnamu/aws-bedrock-model-support/issues)로 알려 주세요. 찾던 ID를 여기서 찾았다면 스타를 눌러 주세요. 같은 문제를 겪는 사람이 이 저장소를 찾기 쉬워집니다.
