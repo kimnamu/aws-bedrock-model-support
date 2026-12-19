@@ -1,5 +1,5 @@
 {
-"measured_at": "2026-12-18T21:38Z",
+"measured_at": "2026-12-19T21:38Z",
 "models": {
 "amazon.ergo-1.0": {
 "baseline": "429 Too many tokens, please wait before trying again.",
@@ -1888,7 +1888,41 @@ false,
 "via": "us.openai.gpt-6.2-astra"
 },
 "openai.gpt-6.2-sol": {
-"baseline": "network The read operation timed out",
+"baseline": "",
+"results": {
+"cache_point": [
+true,
+""
+],
+"prefill": [
+true,
+""
+],
+"stop_sequences": [
+false,
+"400 This model doesn't support the stopSequences field. Remove stopSequences and try again."
+],
+"system": [
+true,
+""
+],
+"temperature": [
+false,
+"400 This model doesn't support the temperature field. Remove temperature and try again."
+],
+"tool_auto": [
+true,
+""
+],
+"tool_forced": [
+true,
+""
+],
+"top_p": [
+false,
+"400 This model doesn't support the topP field. Remove topP and try again."
+]
+},
 "via": "us.openai.gpt-6.2-sol"
 },
 "openai.gpt-6.3-astra": {
