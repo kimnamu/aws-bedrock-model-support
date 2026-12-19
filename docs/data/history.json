@@ -1,6 +1,6 @@
 {
 "baseline": "2026-01-26T13:20Z",
-"last_commit": "72cb4fd8c515c0de1b80f9b683aee9ddde36547d",
+"last_commit": "00e7818e0104c87ab8f3020ba0f23f7de933ad82",
 "events": [
 {
 "t": "2026-02-03T03:10Z",
@@ -3490,5 +3490,6 @@
 ],
 "removed": []
 }
-]
+],
+"source": "docs/data/catalog.json"
 }
