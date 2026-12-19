@@ -75,9 +75,9 @@ curl -s https://kimnamu.github.io/aws-bedrock-model-support/data/catalog.json | 
 | File | What it holds | Refreshed |
 |---|---|---|
 | `probes.json` | `measured_at`, `region` (us-east-1), `probes` (parameter names), and per model `via` (ID called), `baseline` (empty when a plain request worked, else the error) and `results`: parameter → `[accepted, error message]`. Accepted only means no error | daily |
-| `history.json` | `events`: `t`, `model`, `provider`, `added` and `removed` regions, since `baseline` (2026-01-26) | on change |
+| `history.json` | `events`: `t`, `model`, `provider`, `added` and `removed` regions, since `baseline` (2026-01-26). Replayed from `catalog.json` commits since 2026-12-20 (17 regions), from `availability.json` before that (14 regions) | on change |
 | `lifecycle.json` | the Legacy/EOL table from the AWS docs: model → list of `legacy`, `extended`, `eol`, `regions` | daily, on change |
 | `latency.json` | model → calling region → `path` (`in`, `geo`, `global`), `via` (ID called) and `s`: samples `[unix time, TTFT ms, total ms, output tokens/s]`, or `[unix time, null, null, null, error]`. Kept `keep_days` days. Single ConverseStream requests from a Lambda in each region, not an SLA | every 3 hours per model |
-| `availability.json` | raw hourly `ListFoundationModels` listing (read it from raw.githubusercontent.com; the Pages copy is not rebuilt hourly) | hourly |
+| `availability.json` | deprecated: raw hourly `ListFoundationModels` listing from an older collector, 14 regions. Use `catalog.json`; nothing in this repo reads it any more. Removal is announced in a `data-contract` issue | hourly, until removed |
 
 Found a wrong value or need a field? Open an issue.

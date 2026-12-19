@@ -1,9 +1,7 @@
 /* Bedrock Model Explorer. Plain JS, no build step.
-   Data: data/catalog.json (Bedrock control-plane snapshot), data/history.json (region changes
-   replayed from the hourly tracker commits), data/notes.json (measured behaviour), and the
-   hourly availability.json straight from GitHub so a brand-new model shows up before the
-   catalog is rebuilt. */
-const LIVE = 'https://raw.githubusercontent.com/kimnamu/aws-bedrock-model-support/main/docs/data/availability.json';
+   Data: data/catalog.json (Bedrock control-plane snapshot, rebuilt hourly), data/history.json
+   (region changes replayed from the data commits), data/notes.json (measured behaviour),
+   data/probes.json and data/lifecycle.json. */
 const $ = s => document.querySelector(s);
 const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;'}[c]));
 const DAY = 864e5, NOW = Date.now();
@@ -86,7 +84,7 @@ print(resp["output"]["message"]["content"][0]["text"])`;
 
 /* ---------- views ---------- */
 function tiles() {
-  const ms = Object.values(C.models), act = ms.filter(m => m.status !== 'LEGACY' && (m.pending || callableFrom(m).length));
+  const ms = Object.values(C.models), act = ms.filter(m => m.status !== 'LEGACY' && callableFrom(m).length);
   const fresh = act.filter(m => m.released && NOW - Date.parse(m.released) < 30 * DAY).sort((a, b) => b.released.localeCompare(a.released));
   const ending = ms.filter(m => m.eol && daysTo(m.eol) >= 0 && daysTo(m.eol) <= 90);
   const mine = act.filter(m => avail(m, S.region) !== 'no');
@@ -161,9 +159,9 @@ function modelsTab() {
   const tests = CHIPS.filter(c => S.chips.has(c[0])).map(c => c[2]);
   let ms = Object.values(C.models).filter(m =>
     (!q || (m.name + ' ' + m.id).toLowerCase().includes(q)) && (!prov || m.provider === prov)
-    && tests.every(t => t(m)) && (S.chips.has('legacy') || m.status !== 'LEGACY') && (m.pending || callableFrom(m).length));
+    && tests.every(t => t(m)) && (S.chips.has('legacy') || m.status !== 'LEGACY') && callableFrom(m).length);
   ms.sort((a, b) => (b.released || '').localeCompare(a.released || '') || a.name.localeCompare(b.name));
-  const hidden = Object.values(C.models).filter(m => !m.pending && !callableFrom(m).length).length;
+  const hidden = Object.values(C.models).filter(m => !callableFrom(m).length).length;
   $('#count').textContent = `${ms.length} models · availability shown for ${S.region} · ${hidden} variants with no on-demand or profile access (provisioned throughput only) are hidden`;
   $('#models').innerHTML = `<thead><tr><th>Model</th><th>Provider</th><th>Released</th><th>${S.region}</th><th class="num">Max output</th><th>Supports</th></tr></thead><tbody>`
     + ms.map(m => `<tr data-model="${esc(m.id)}"><td><b>${esc(m.name)}</b>${m.status === 'LEGACY' ? ' <span class="pill legacy">Legacy</span>' : m.released && NOW - Date.parse(m.released) < 30 * DAY ? ' <span class="pill new">New</span>' : ''}<span class="mono">${esc(m.id)}</span></td>
@@ -304,7 +302,7 @@ function readHash() {
 
 async function main() {
   const get = u => fetch(u).then(r => r.ok ? r.json() : null).catch(() => null);
-  const [cat, hist, notes, probes, life, live] = await Promise.all([get('data/catalog.json'), get('data/history.json'), get('data/notes.json'), get('data/probes.json'), get('data/lifecycle.json'), get(LIVE)]);
+  const [cat, hist, notes, probes, life] = await Promise.all([get('data/catalog.json'), get('data/history.json'), get('data/notes.json'), get('data/probes.json'), get('data/lifecycle.json')]);
   if (!cat) { document.querySelector('main').innerHTML = '<p>Could not load data/catalog.json.</p>'; return; }
   C = cat; H = hist || {events: []}; N = notes || {}; P = probes; L = (life || {}).models || {};
   for (const [id, m] of Object.entries(C.models)) {
@@ -312,17 +310,9 @@ async function main() {
     const v = id.match(/:(\d+k|\d+m|mm)$/i);  // context-length / provisioned variants share the display name
     if (v) m.name += ` (${v[1]})`;
   }
-  let pending = 0;
-  if (live) for (const [prov, ms] of Object.entries(live.providers || {}))  // newer than the catalog: show what we know
-    for (const [id, v] of Object.entries(ms)) if (!C.models[id]) {
-      pending++;
-      C.models[id] = {id, name: id + ' (details pending)', provider: prov, input: [], output: [], images: [], documents: [], videos: [], customization: [], reasoning_levels: [],
-        status: 'ACTIVE', released: null, pending: true, regions: Object.fromEntries((v.regions || []).filter(r => C.regions.includes(r)).map(r => [r, ['INFERENCE_PROFILE']])), profiles: []};
-    }
   const nSkip = Object.keys(C.skipped_regions || {}).length, stale = Object.keys(C.stale || {});
-  $('#freshness').textContent = `Catalog rebuilt ${C.generated_at.replace('T', ' ').replace('Z', ' UTC')} from ${C.regions.length} of ${C.regions.length + nSkip} tracked regions` +
+  $('#freshness').textContent = `Checked hourly; last change ${C.generated_at.replace('T', ' ').replace('Z', ' UTC')}, from ${C.regions.length} of ${C.regions.length + nSkip} tracked regions` +
     (stale.length ? ` · ${stale.join(', ')} did not answer, showing the last good data` : '') +
-    (live ? ` · region list checked ${live.generated_at}` : '') + (pending ? ` · ${pending} model(s) seen since the last rebuild, details pending` : '') +
     (Object.keys(C.skipped_regions || {}).length ? ` · not covered: ${Object.keys(C.skipped_regions).join(', ')}` : '');
 
   const saved = localStorage.getItem('bedrock-region');
