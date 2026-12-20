@@ -24,7 +24,10 @@ python3 src/history.py
 AWS_PROFILE=${QUOTA_PROFILE:-lucasjhk} python3 src/latency.py || echo "latency skipped" >&2
 # README tables (.github/README*.md generated block) from the data above; no timestamp inside, so it only commits on change
 python3 src/readme_md.py || echo "readme_md skipped" >&2
-git add .github/README.md .github/README.ko.md REGIONS.md docs/data/lifecycle.json docs/data/catalog.json docs/data/history.json docs/data/probes.json docs/data/quotas.json docs/data/latency.json 2>/dev/null || true
+FILES=".github/README.md .github/README.ko.md REGIONS.md docs/data/lifecycle.json docs/data/catalog.json docs/data/history.json docs/data/probes.json docs/data/quotas.json docs/data/latency.json"
+git add $FILES 2>/dev/null || true
 git diff --cached --quiet && exit 0
-git -c user.name="Bedrock Tracker" -c user.email="tracker@example.com" commit -q -m "data: catalog/history/probes/latency $(date -u +%Y-%m-%dT%H:%MZ)"
-git push -q || { git pull -q --rebase --autostash && git push -q; }
+MSG="data: catalog/history/probes/latency $(date -u +%Y-%m-%dT%H:%MZ)"
+# main accepts only signed commits (that keeps the retired outside collector from pushing); GitHub signs commits made through its API
+python3 src/push_signed.py "$MSG" || { git pull -q --rebase --autostash; git add $FILES 2>/dev/null || true; python3 src/push_signed.py "$MSG"; }
+git pull -q --rebase --autostash   # bring the API commit down; the working tree already matches it
