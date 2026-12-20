@@ -58,7 +58,7 @@ Bedrock 모델을 리전마다 맨 모델 ID로 불러야 하는지, `apac.`나 
 
 ### Converse에서 거부되는 파라미터
 
-us-east-1에서 파라미터마다 Converse 요청을 하나씩 보낸 결과입니다(2026-12-19). 거부되지 않았다는 것은 오류가 없었다는 뜻일 뿐입니다. 모델별 결과는 [probes.json](https://kimnamu.github.io/aws-bedrock-model-support/data/probes.json)이나 모델 페이지에 있습니다.
+us-east-1에서 파라미터마다 Converse 요청을 하나씩 보낸 결과입니다(2026-12-20). 거부되지 않았다는 것은 오류가 없었다는 뜻일 뿐입니다. 모델별 결과는 [probes.json](https://kimnamu.github.io/aws-bedrock-model-support/data/probes.json)이나 모델 페이지에 있습니다.
 
 | 파라미터 | 거부한 모델 | 수 |
 |---|---|---|
