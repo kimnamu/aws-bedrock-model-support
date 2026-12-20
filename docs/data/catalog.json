@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T21:35:02Z",
+ "generated_at": "2026-12-20T00:35:02Z",
  "models": {
   "amazon.ergo-1.0": {
    "batch": true,
@@ -1552,8 +1552,8 @@
     "TEXT"
    ],
    "profiles": [
-    "us.anthropic.claude-fable-5-1",
-    "global.anthropic.claude-fable-5-1"
+    "global.anthropic.claude-fable-5-1",
+    "us.anthropic.claude-fable-5-1"
    ],
    "prompt_caching": true,
    "provider": "Anthropic",
