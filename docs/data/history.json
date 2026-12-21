@@ -1,6 +1,6 @@
 {
 "baseline": "2026-01-26T13:20Z",
-"last_commit": "00e7818e0104c87ab8f3020ba0f23f7de933ad82",
+"last_commit": "802af8f4f35c69257c5e83aceaf518a0da90aab8",
 "events": [
 {
 "t": "2026-02-03T03:10Z",
@@ -3487,6 +3487,56 @@
 "eu-west-2",
 "eu-west-3",
 "sa-east-1"
+],
+"removed": []
+},
+{
+"t": "2026-12-21T19:36Z",
+"model": "anthropic.claude-opus-5-6",
+"provider": "Anthropic",
+"added": [
+"ap-northeast-1",
+"ap-northeast-2",
+"ap-northeast-3",
+"ap-south-1",
+"ap-southeast-1",
+"ap-southeast-2",
+"ca-central-1",
+"eu-central-1",
+"eu-north-1",
+"eu-west-1",
+"eu-west-2",
+"eu-west-3",
+"sa-east-1",
+"us-east-1",
+"us-east-2",
+"us-west-1",
+"us-west-2"
+],
+"removed": []
+},
+{
+"t": "2026-12-21T19:36Z",
+"model": "anthropic.claude-sonnet-5-6",
+"provider": "Anthropic",
+"added": [
+"ap-northeast-1",
+"ap-northeast-2",
+"ap-northeast-3",
+"ap-south-1",
+"ap-southeast-1",
+"ap-southeast-2",
+"ca-central-1",
+"eu-central-1",
+"eu-north-1",
+"eu-west-1",
+"eu-west-2",
+"eu-west-3",
+"sa-east-1",
+"us-east-1",
+"us-east-2",
+"us-west-1",
+"us-west-2"
 ],
 "removed": []
 }
