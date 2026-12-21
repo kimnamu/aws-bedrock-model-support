@@ -58,15 +58,15 @@ Active models callable from each region, by the route the table above would pick
 
 ### Converse parameters that get rejected
 
-One Converse request per parameter from us-east-1, 2026-12-20. Accepted only means the API returned no error. Per model: [probes.json](https://kimnamu.github.io/aws-bedrock-model-support/data/probes.json) or the model pages.
+One Converse request per parameter from us-east-1, 2026-12-21. Accepted only means the API returned no error. Per model: [probes.json](https://kimnamu.github.io/aws-bedrock-model-support/data/probes.json) or the model pages.
 
 | Parameter | Rejected by | Models |
 |---|---|---|
-| `temperature`, `topP` | Claude Haiku 5.5, Claude Opus 4.7, Claude Opus 4.8, Claude Opus 5, Claude Opus 5.5, Claude Sonnet 5, Claude Sonnet 5.5, GPT 5.4, GPT 5.5, GPT-5.6 Luna, GPT-5.6 Sol, GPT-5.6 Terra, GPT-6 Astra, GPT-6 Luna, GPT-6 Sol, GPT-6.1 Sol, GPT-6.1 Terra, GPT-6.2 Astra, GPT-6.2 Sol, Grok 4.6, Grok 4.7 | 21 of 65 |
-| forced `toolChoice` | Claude Opus 5.5, Claude Sonnet 5.5, Writer Palmyra Vision 7B | 3 of 65 |
-| assistant prefill | Claude Haiku 5.5, Claude Opus 4.6, Claude Opus 4.7, Claude Opus 4.8, Claude Opus 5, Claude Opus 5.5, Claude Sonnet 4.6, Claude Sonnet 5, Claude Sonnet 5.5, Devstral 2 123B, Magistral Small 2509, Ministral 14B 3.0, Ministral 3 8B, Ministral 3B, Mistral Large (24.02), Mistral Large 3, Mistral Small (24.02), Pixtral Large (25.02), Voxtral Mini 3B 2507, Voxtral Small 24B 2507 | 20 of 65 |
-| `cachePoint` | — | 41 of 65 |
-| `stopSequences` | — | 48 of 65 |
+| `temperature`, `topP` | Claude Haiku 5.5, Claude Opus 4.7, Claude Opus 4.8, Claude Opus 5, Claude Opus 5.5, Claude Sonnet 5, Claude Sonnet 5.5, Claude Sonnet 5.6, GPT 5.4, GPT 5.5, GPT-5.6 Luna, GPT-5.6 Sol, GPT-5.6 Terra, GPT-6 Astra, GPT-6 Luna, GPT-6 Sol, GPT-6.1 Sol, GPT-6.1 Terra, GPT-6.2 Astra, GPT-6.2 Sol, Grok 4.6, Grok 4.7 | 22 of 66 |
+| forced `toolChoice` | Claude Opus 5.5, Claude Sonnet 5.5, Claude Sonnet 5.6, Writer Palmyra Vision 7B | 4 of 66 |
+| assistant prefill | Claude Haiku 5.5, Claude Opus 4.6, Claude Opus 4.7, Claude Opus 4.8, Claude Opus 5, Claude Opus 5.5, Claude Sonnet 4.6, Claude Sonnet 5, Claude Sonnet 5.5, Claude Sonnet 5.6, Devstral 2 123B, Magistral Small 2509, Ministral 14B 3.0, Ministral 3 8B, Ministral 3B, Mistral Large (24.02), Mistral Large 3, Mistral Small (24.02), Pixtral Large (25.02), Voxtral Mini 3B 2507, Voxtral Small 24B 2507 | 21 of 66 |
+| `cachePoint` | — | 41 of 66 |
+| `stopSequences` | — | 48 of 66 |
 
 ### Retiring
 

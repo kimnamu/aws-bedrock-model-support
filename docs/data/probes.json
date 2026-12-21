@@ -1,5 +1,5 @@
 {
-"measured_at": "2026-12-20T21:38Z",
+"measured_at": "2026-12-21T21:38Z",
 "models": {
 "amazon.ergo-1.0": {
 "baseline": "429 Too many tokens, please wait before trying again.",
@@ -435,6 +435,10 @@ false,
 },
 "via": "us.anthropic.claude-opus-5-5"
 },
+"anthropic.claude-opus-5-6": {
+"baseline": "400 The model returned the following errors: The provided request is not valid",
+"via": "us.anthropic.claude-opus-5-6"
+},
 "anthropic.claude-sonnet-4-6": {
 "baseline": "",
 "results": {
@@ -548,6 +552,44 @@ false,
 ]
 },
 "via": "us.anthropic.claude-sonnet-5-5"
+},
+"anthropic.claude-sonnet-5-6": {
+"baseline": "",
+"results": {
+"cache_point": [
+true,
+""
+],
+"prefill": [
+false,
+"400 The model returned the following errors: The provided request is not valid"
+],
+"stop_sequences": [
+true,
+""
+],
+"system": [
+true,
+""
+],
+"temperature": [
+false,
+"400 The model returned the following errors: The provided request is not valid"
+],
+"tool_auto": [
+true,
+""
+],
+"tool_forced": [
+false,
+"400 The model returned the following errors: The provided request is not valid"
+],
+"top_p": [
+false,
+"400 The model returned the following errors: The provided request is not valid"
+]
+},
+"via": "us.anthropic.claude-sonnet-5-6"
 },
 "deepseek.v3.2": {
 "baseline": "",
