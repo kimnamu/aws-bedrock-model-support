@@ -1,12 +1,12 @@
 # Which Bedrock model ID to call, by region
 
-Generated from [catalog.json](docs/data/catalog.json) at 2026-12-20T00:37:35Z. "in-region" means the bare model ID has on-demand throughput there; otherwise call the inference profile shown. Legacy models are left out. Search and per-model detail: [the site](https://kimnamu.github.io/aws-bedrock-model-support/).
+Generated from [catalog.json](docs/data/catalog.json) at 2026-12-21T19:35:01Z. "in-region" means the bare model ID has on-demand throughput there; otherwise call the inference profile shown. Legacy models are left out. Search and per-model detail: [the site](https://kimnamu.github.io/aws-bedrock-model-support/).
 
 [us-east-1](#us-east-1), [us-east-2](#us-east-2), [us-west-1](#us-west-1), [us-west-2](#us-west-2), [ca-central-1](#ca-central-1), [sa-east-1](#sa-east-1), [eu-central-1](#eu-central-1), [eu-west-1](#eu-west-1), [eu-west-2](#eu-west-2), [eu-west-3](#eu-west-3), [eu-north-1](#eu-north-1), [ap-northeast-1](#ap-northeast-1), [ap-northeast-2](#ap-northeast-2), [ap-northeast-3](#ap-northeast-3), [ap-south-1](#ap-south-1), [ap-southeast-1](#ap-southeast-1), [ap-southeast-2](#ap-southeast-2)
 
 ## us-east-1
 
-101 models.
+103 models.
 
 | Model | Provider | ID to call | Route |
 |---|---|---|---|
@@ -22,6 +22,8 @@ Generated from [catalog.json](docs/data/catalog.json) at 2026-12-20T00:37:35Z. "
 | Titan Text Embeddings V2 | Amazon | `amazon.titan-embed-text-v2:0` | in-region |
 | Titan Multimodal Embeddings G1 | Amazon | `amazon.titan-embed-image-v1` | in-region |
 | Titan Text Embeddings v2 | Amazon | `amazon.titan-embed-g1-text-02` | in-region |
+| Claude Opus 5.6 | Anthropic | `us.anthropic.claude-opus-5-6` | US profile |
+| Claude Sonnet 5.6 | Anthropic | `us.anthropic.claude-sonnet-5-6` | US profile |
 | Claude Fable 5.2 | Anthropic | `us.anthropic.claude-fable-5-2` | US profile |
 | Claude Haiku 5.5 | Anthropic | `us.anthropic.claude-haiku-5-5` | US profile |
 | Claude Sonnet 5.5 | Anthropic | `us.anthropic.claude-sonnet-5-5` | US profile |
@@ -114,7 +116,7 @@ Generated from [catalog.json](docs/data/catalog.json) at 2026-12-20T00:37:35Z. "
 
 ## us-east-2
 
-90 models.
+92 models.
 
 | Model | Provider | ID to call | Route |
 |---|---|---|---|
@@ -124,6 +126,8 @@ Generated from [catalog.json](docs/data/catalog.json) at 2026-12-20T00:37:35Z. "
 | Nova Micro | Amazon | `us.amazon.nova-micro-v1:0` | US profile |
 | Nova Pro | Amazon | `us.amazon.nova-pro-v1:0` | US profile |
 | Titan Text Embeddings V2 | Amazon | `amazon.titan-embed-text-v2:0` | in-region |
+| Claude Opus 5.6 | Anthropic | `us.anthropic.claude-opus-5-6` | US profile |
+| Claude Sonnet 5.6 | Anthropic | `us.anthropic.claude-sonnet-5-6` | US profile |
 | Claude Fable 5.2 | Anthropic | `us.anthropic.claude-fable-5-2` | US profile |
 | Claude Haiku 5.5 | Anthropic | `us.anthropic.claude-haiku-5-5` | US profile |
 | Claude Sonnet 5.5 | Anthropic | `us.anthropic.claude-sonnet-5-5` | US profile |
@@ -211,7 +215,7 @@ Generated from [catalog.json](docs/data/catalog.json) at 2026-12-20T00:37:35Z. "
 
 ## us-west-1
 
-38 models.
+40 models.
 
 | Model | Provider | ID to call | Route |
 |---|---|---|---|
@@ -219,6 +223,8 @@ Generated from [catalog.json](docs/data/catalog.json) at 2026-12-20T00:37:35Z. "
 | Nova 2 Lite | Amazon | `us.amazon.nova-2-lite-v1:0` | US profile |
 | Nova Lite | Amazon | `us.amazon.nova-lite-v1:0` | US profile |
 | Nova Pro | Amazon | `us.amazon.nova-pro-v1:0` | US profile |
+| Claude Opus 5.6 | Anthropic | `us.anthropic.claude-opus-5-6` | US profile |
+| Claude Sonnet 5.6 | Anthropic | `us.anthropic.claude-sonnet-5-6` | US profile |
 | Claude Fable 5.2 | Anthropic | `us.anthropic.claude-fable-5-2` | US profile |
 | Claude Haiku 5.5 | Anthropic | `us.anthropic.claude-haiku-5-5` | US profile |
 | Claude Sonnet 5.5 | Anthropic | `us.anthropic.claude-sonnet-5-5` | US profile |
@@ -256,7 +262,7 @@ Generated from [catalog.json](docs/data/catalog.json) at 2026-12-20T00:37:35Z. "
 
 ## us-west-2
 
-102 models.
+104 models.
 
 | Model | Provider | ID to call | Route |
 |---|---|---|---|
@@ -272,6 +278,8 @@ Generated from [catalog.json](docs/data/catalog.json) at 2026-12-20T00:37:35Z. "
 | Titan Text Embeddings V2 | Amazon | `amazon.titan-embed-text-v2:0` | in-region |
 | Titan Multimodal Embeddings G1 | Amazon | `amazon.titan-embed-image-v1` | in-region |
 | Titan Text Embeddings v2 | Amazon | `amazon.titan-embed-g1-text-02` | in-region |
+| Claude Opus 5.6 | Anthropic | `us.anthropic.claude-opus-5-6` | US profile |
+| Claude Sonnet 5.6 | Anthropic | `us.anthropic.claude-sonnet-5-6` | US profile |
 | Claude Fable 5.2 | Anthropic | `us.anthropic.claude-fable-5-2` | US profile |
 | Claude Haiku 5.5 | Anthropic | `us.anthropic.claude-haiku-5-5` | US profile |
 | Claude Sonnet 5.5 | Anthropic | `us.anthropic.claude-sonnet-5-5` | US profile |
@@ -365,7 +373,7 @@ Generated from [catalog.json](docs/data/catalog.json) at 2026-12-20T00:37:35Z. "
 
 ## ca-central-1
 
-44 models.
+46 models.
 
 | Model | Provider | ID to call | Route |
 |---|---|---|---|
@@ -375,6 +383,8 @@ Generated from [catalog.json](docs/data/catalog.json) at 2026-12-20T00:37:35Z. "
 | Nova Lite | Amazon | `ca.amazon.nova-lite-v1:0` | CA profile |
 | Titan Text Embeddings V2 | Amazon | `amazon.titan-embed-text-v2:0` | in-region |
 | Titan Multimodal Embeddings G1 | Amazon | `amazon.titan-embed-image-v1` | in-region |
+| Claude Opus 5.6 | Anthropic | `us.anthropic.claude-opus-5-6` | US profile |
+| Claude Sonnet 5.6 | Anthropic | `us.anthropic.claude-sonnet-5-6` | US profile |
 | Claude Fable 5.2 | Anthropic | `us.anthropic.claude-fable-5-2` | US profile |
 | Claude Haiku 5.5 | Anthropic | `us.anthropic.claude-haiku-5-5` | US profile |
 | Claude Sonnet 5.5 | Anthropic | `us.anthropic.claude-sonnet-5-5` | US profile |
@@ -416,13 +426,15 @@ Generated from [catalog.json](docs/data/catalog.json) at 2026-12-20T00:37:35Z. "
 
 ## sa-east-1
 
-72 models.
+74 models.
 
 | Model | Provider | ID to call | Route |
 |---|---|---|---|
 | Ergo 1.0 | Amazon | `global.amazon.ergo-1.0` | global profile |
 | Titan Text Embeddings V2 | Amazon | `amazon.titan-embed-text-v2:0` | in-region |
 | Titan Multimodal Embeddings G1 | Amazon | `amazon.titan-embed-image-v1` | in-region |
+| Claude Opus 5.6 | Anthropic | `global.anthropic.claude-opus-5-6` | global profile |
+| Claude Sonnet 5.6 | Anthropic | `global.anthropic.claude-sonnet-5-6` | global profile |
 | Claude Fable 5.2 | Anthropic | `global.anthropic.claude-fable-5-2` | global profile |
 | Claude Haiku 5.5 | Anthropic | `global.anthropic.claude-haiku-5-5` | global profile |
 | Claude Sonnet 5.5 | Anthropic | `global.anthropic.claude-sonnet-5-5` | global profile |
@@ -495,7 +507,7 @@ Generated from [catalog.json](docs/data/catalog.json) at 2026-12-20T00:37:35Z. "
 
 ## eu-central-1
 
-57 models.
+59 models.
 
 | Model | Provider | ID to call | Route |
 |---|---|---|---|
@@ -508,6 +520,8 @@ Generated from [catalog.json](docs/data/catalog.json) at 2026-12-20T00:37:35Z. "
 | Nova Pro | Amazon | `eu.amazon.nova-pro-v1:0` | EU profile |
 | Titan Text Embeddings V2 | Amazon | `amazon.titan-embed-text-v2:0` | in-region |
 | Titan Multimodal Embeddings G1 | Amazon | `amazon.titan-embed-image-v1` | in-region |
+| Claude Opus 5.6 | Anthropic | `global.anthropic.claude-opus-5-6` | global profile |
+| Claude Sonnet 5.6 | Anthropic | `global.anthropic.claude-sonnet-5-6` | global profile |
 | Claude Fable 5.2 | Anthropic | `global.anthropic.claude-fable-5-2` | global profile |
 | Claude Haiku 5.5 | Anthropic | `eu.anthropic.claude-haiku-5-5` | EU profile |
 | Claude Sonnet 5.5 | Anthropic | `eu.anthropic.claude-sonnet-5-5` | EU profile |
@@ -559,7 +573,7 @@ Generated from [catalog.json](docs/data/catalog.json) at 2026-12-20T00:37:35Z. "
 
 ## eu-west-1
 
-73 models.
+75 models.
 
 | Model | Provider | ID to call | Route |
 |---|---|---|---|
@@ -570,6 +584,8 @@ Generated from [catalog.json](docs/data/catalog.json) at 2026-12-20T00:37:35Z. "
 | Nova Pro | Amazon | `eu.amazon.nova-pro-v1:0` | EU profile |
 | Titan Text Embeddings V2 | Amazon | `amazon.titan-embed-text-v2:0` | in-region |
 | Titan Multimodal Embeddings G1 | Amazon | `amazon.titan-embed-image-v1` | in-region |
+| Claude Opus 5.6 | Anthropic | `global.anthropic.claude-opus-5-6` | global profile |
+| Claude Sonnet 5.6 | Anthropic | `global.anthropic.claude-sonnet-5-6` | global profile |
 | Claude Fable 5.2 | Anthropic | `global.anthropic.claude-fable-5-2` | global profile |
 | Claude Haiku 5.5 | Anthropic | `eu.anthropic.claude-haiku-5-5` | EU profile |
 | Claude Sonnet 5.5 | Anthropic | `eu.anthropic.claude-sonnet-5-5` | EU profile |
@@ -639,7 +655,7 @@ Generated from [catalog.json](docs/data/catalog.json) at 2026-12-20T00:37:35Z. "
 
 ## eu-west-2
 
-78 models.
+80 models.
 
 | Model | Provider | ID to call | Route |
 |---|---|---|---|
@@ -650,6 +666,8 @@ Generated from [catalog.json](docs/data/catalog.json) at 2026-12-20T00:37:35Z. "
 | Nova Pro | Amazon | `amazon.nova-pro-v1:0` | in-region |
 | Titan Text Embeddings V2 | Amazon | `amazon.titan-embed-text-v2:0` | in-region |
 | Titan Multimodal Embeddings G1 | Amazon | `amazon.titan-embed-image-v1` | in-region |
+| Claude Opus 5.6 | Anthropic | `global.anthropic.claude-opus-5-6` | global profile |
+| Claude Sonnet 5.6 | Anthropic | `global.anthropic.claude-sonnet-5-6` | global profile |
 | Claude Fable 5.2 | Anthropic | `global.anthropic.claude-fable-5-2` | global profile |
 | Claude Haiku 5.5 | Anthropic | `anthropic.claude-haiku-5-5` | in-region |
 | Claude Sonnet 5.5 | Anthropic | `anthropic.claude-sonnet-5-5` | in-region |
@@ -724,7 +742,7 @@ Generated from [catalog.json](docs/data/catalog.json) at 2026-12-20T00:37:35Z. "
 
 ## eu-west-3
 
-45 models.
+47 models.
 
 | Model | Provider | ID to call | Route |
 |---|---|---|---|
@@ -735,6 +753,8 @@ Generated from [catalog.json](docs/data/catalog.json) at 2026-12-20T00:37:35Z. "
 | Nova Pro | Amazon | `eu.amazon.nova-pro-v1:0` | EU profile |
 | Titan Text Embeddings V2 | Amazon | `amazon.titan-embed-text-v2:0` | in-region |
 | Titan Multimodal Embeddings G1 | Amazon | `amazon.titan-embed-image-v1` | in-region |
+| Claude Opus 5.6 | Anthropic | `global.anthropic.claude-opus-5-6` | global profile |
+| Claude Sonnet 5.6 | Anthropic | `global.anthropic.claude-sonnet-5-6` | global profile |
 | Claude Fable 5.2 | Anthropic | `global.anthropic.claude-fable-5-2` | global profile |
 | Claude Haiku 5.5 | Anthropic | `eu.anthropic.claude-haiku-5-5` | EU profile |
 | Claude Sonnet 5.5 | Anthropic | `eu.anthropic.claude-sonnet-5-5` | EU profile |
@@ -776,7 +796,7 @@ Generated from [catalog.json](docs/data/catalog.json) at 2026-12-20T00:37:35Z. "
 
 ## eu-north-1
 
-59 models.
+61 models.
 
 | Model | Provider | ID to call | Route |
 |---|---|---|---|
@@ -788,6 +808,8 @@ Generated from [catalog.json](docs/data/catalog.json) at 2026-12-20T00:37:35Z. "
 | Nova Micro | Amazon | `eu.amazon.nova-micro-v1:0` | EU profile |
 | Nova Pro | Amazon | `eu.amazon.nova-pro-v1:0` | EU profile |
 | Titan Text Embeddings V2 | Amazon | `amazon.titan-embed-text-v2:0` | in-region |
+| Claude Opus 5.6 | Anthropic | `global.anthropic.claude-opus-5-6` | global profile |
+| Claude Sonnet 5.6 | Anthropic | `global.anthropic.claude-sonnet-5-6` | global profile |
 | Claude Fable 5.2 | Anthropic | `global.anthropic.claude-fable-5-2` | global profile |
 | Claude Haiku 5.5 | Anthropic | `eu.anthropic.claude-haiku-5-5` | EU profile |
 | Claude Sonnet 5.5 | Anthropic | `eu.anthropic.claude-sonnet-5-5` | EU profile |
@@ -842,7 +864,7 @@ Generated from [catalog.json](docs/data/catalog.json) at 2026-12-20T00:37:35Z. "
 
 ## ap-northeast-1
 
-82 models.
+84 models.
 
 | Model | Provider | ID to call | Route |
 |---|---|---|---|
@@ -856,6 +878,8 @@ Generated from [catalog.json](docs/data/catalog.json) at 2026-12-20T00:37:35Z. "
 | Nova Micro | Amazon | `apac.amazon.nova-micro-v1:0` | APAC profile |
 | Nova Pro | Amazon | `apac.amazon.nova-pro-v1:0` | APAC profile |
 | Titan Text Embeddings V2 | Amazon | `amazon.titan-embed-text-v2:0` | in-region |
+| Claude Opus 5.6 | Anthropic | `global.anthropic.claude-opus-5-6` | global profile |
+| Claude Sonnet 5.6 | Anthropic | `global.anthropic.claude-sonnet-5-6` | global profile |
 | Claude Fable 5.2 | Anthropic | `global.anthropic.claude-fable-5-2` | global profile |
 | Claude Haiku 5.5 | Anthropic | `jp.anthropic.claude-haiku-5-5` | JP profile |
 | Claude Sonnet 5.5 | Anthropic | `jp.anthropic.claude-sonnet-5-5` | JP profile |
@@ -931,7 +955,7 @@ Generated from [catalog.json](docs/data/catalog.json) at 2026-12-20T00:37:35Z. "
 
 ## ap-northeast-2
 
-42 models.
+44 models.
 
 | Model | Provider | ID to call | Route |
 |---|---|---|---|
@@ -941,6 +965,8 @@ Generated from [catalog.json](docs/data/catalog.json) at 2026-12-20T00:37:35Z. "
 | Nova Micro | Amazon | `apac.amazon.nova-micro-v1:0` | APAC profile |
 | Nova Pro | Amazon | `apac.amazon.nova-pro-v1:0` | APAC profile |
 | Titan Text Embeddings V2 | Amazon | `amazon.titan-embed-text-v2:0` | in-region |
+| Claude Opus 5.6 | Anthropic | `global.anthropic.claude-opus-5-6` | global profile |
+| Claude Sonnet 5.6 | Anthropic | `global.anthropic.claude-sonnet-5-6` | global profile |
 | Claude Fable 5.2 | Anthropic | `global.anthropic.claude-fable-5-2` | global profile |
 | Claude Haiku 5.5 | Anthropic | `global.anthropic.claude-haiku-5-5` | global profile |
 | Claude Sonnet 5.5 | Anthropic | `global.anthropic.claude-sonnet-5-5` | global profile |
@@ -980,12 +1006,14 @@ Generated from [catalog.json](docs/data/catalog.json) at 2026-12-20T00:37:35Z. "
 
 ## ap-northeast-3
 
-36 models.
+38 models.
 
 | Model | Provider | ID to call | Route |
 |---|---|---|---|
 | Ergo 1.0 | Amazon | `global.amazon.ergo-1.0` | global profile |
 | Titan Text Embeddings V2 | Amazon | `amazon.titan-embed-text-v2:0` | in-region |
+| Claude Opus 5.6 | Anthropic | `global.anthropic.claude-opus-5-6` | global profile |
+| Claude Sonnet 5.6 | Anthropic | `global.anthropic.claude-sonnet-5-6` | global profile |
 | Claude Fable 5.2 | Anthropic | `global.anthropic.claude-fable-5-2` | global profile |
 | Claude Haiku 5.5 | Anthropic | `jp.anthropic.claude-haiku-5-5` | JP profile |
 | Claude Sonnet 5.5 | Anthropic | `jp.anthropic.claude-sonnet-5-5` | JP profile |
@@ -1023,7 +1051,7 @@ Generated from [catalog.json](docs/data/catalog.json) at 2026-12-20T00:37:35Z. "
 
 ## ap-south-1
 
-79 models.
+81 models.
 
 | Model | Provider | ID to call | Route |
 |---|---|---|---|
@@ -1034,6 +1062,8 @@ Generated from [catalog.json](docs/data/catalog.json) at 2026-12-20T00:37:35Z. "
 | Nova Pro | Amazon | `apac.amazon.nova-pro-v1:0` | APAC profile |
 | Titan Text Embeddings V2 | Amazon | `amazon.titan-embed-text-v2:0` | in-region |
 | Titan Multimodal Embeddings G1 | Amazon | `amazon.titan-embed-image-v1` | in-region |
+| Claude Opus 5.6 | Anthropic | `global.anthropic.claude-opus-5-6` | global profile |
+| Claude Sonnet 5.6 | Anthropic | `in.anthropic.claude-sonnet-5-6` | IN profile |
 | Claude Fable 5.2 | Anthropic | `global.anthropic.claude-fable-5-2` | global profile |
 | Claude Haiku 5.5 | Anthropic | `in.anthropic.claude-haiku-5-5` | IN profile |
 | Claude Sonnet 5.5 | Anthropic | `global.anthropic.claude-sonnet-5-5` | global profile |
@@ -1109,7 +1139,7 @@ Generated from [catalog.json](docs/data/catalog.json) at 2026-12-20T00:37:35Z. "
 
 ## ap-southeast-1
 
-41 models.
+43 models.
 
 | Model | Provider | ID to call | Route |
 |---|---|---|---|
@@ -1118,6 +1148,8 @@ Generated from [catalog.json](docs/data/catalog.json) at 2026-12-20T00:37:35Z. "
 | Nova Lite | Amazon | `apac.amazon.nova-lite-v1:0` | APAC profile |
 | Nova Micro | Amazon | `apac.amazon.nova-micro-v1:0` | APAC profile |
 | Nova Pro | Amazon | `apac.amazon.nova-pro-v1:0` | APAC profile |
+| Claude Opus 5.6 | Anthropic | `global.anthropic.claude-opus-5-6` | global profile |
+| Claude Sonnet 5.6 | Anthropic | `global.anthropic.claude-sonnet-5-6` | global profile |
 | Claude Fable 5.2 | Anthropic | `global.anthropic.claude-fable-5-2` | global profile |
 | Claude Haiku 5.5 | Anthropic | `global.anthropic.claude-haiku-5-5` | global profile |
 | Claude Sonnet 5.5 | Anthropic | `global.anthropic.claude-sonnet-5-5` | global profile |
@@ -1157,7 +1189,7 @@ Generated from [catalog.json](docs/data/catalog.json) at 2026-12-20T00:37:35Z. "
 
 ## ap-southeast-2
 
-80 models.
+82 models.
 
 | Model | Provider | ID to call | Route |
 |---|---|---|---|
@@ -1168,6 +1200,8 @@ Generated from [catalog.json](docs/data/catalog.json) at 2026-12-20T00:37:35Z. "
 | Nova Pro | Amazon | `amazon.nova-pro-v1:0` | in-region |
 | Titan Text Embeddings V2 | Amazon | `amazon.titan-embed-text-v2:0` | in-region |
 | Titan Multimodal Embeddings G1 | Amazon | `amazon.titan-embed-image-v1` | in-region |
+| Claude Opus 5.6 | Anthropic | `global.anthropic.claude-opus-5-6` | global profile |
+| Claude Sonnet 5.6 | Anthropic | `global.anthropic.claude-sonnet-5-6` | global profile |
 | Claude Fable 5.2 | Anthropic | `global.anthropic.claude-fable-5-2` | global profile |
 | Claude Haiku 5.5 | Anthropic | `au.anthropic.claude-haiku-5-5` | AU profile |
 | Claude Sonnet 5.5 | Anthropic | `au.anthropic.claude-sonnet-5-5` | AU profile |

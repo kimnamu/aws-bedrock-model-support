@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T00:37:35Z",
+ "generated_at": "2026-12-21T19:35:01Z",
  "models": {
   "amazon.ergo-1.0": {
    "batch": true,
@@ -2618,6 +2618,111 @@
    "system_role": true,
    "videos": []
   },
+  "anthropic.claude-opus-5-6": {
+   "batch": true,
+   "converse": true,
+   "count_tokens": false,
+   "customization": [],
+   "default_max_tokens": 4096,
+   "documents": [
+    "pdf"
+   ],
+   "eol": null,
+   "extended": null,
+   "family": "Opus",
+   "guardrails": true,
+   "images": [
+    "jpeg",
+    "png",
+    "gif",
+    "webp"
+   ],
+   "input": [
+    "TEXT",
+    "IMAGE"
+   ],
+   "legacy": null,
+   "max_tokens": 128000,
+   "name": "Claude Opus 5.6",
+   "no_sampling": true,
+   "openai_chat": false,
+   "openai_responses": false,
+   "output": [
+    "TEXT"
+   ],
+   "profiles": [
+    "global.anthropic.claude-opus-5-6",
+    "us.anthropic.claude-opus-5-6"
+   ],
+   "prompt_caching": true,
+   "provider": "Anthropic",
+   "reasoning_field": "output_config.effort",
+   "reasoning_levels": [
+    "low",
+    "medium",
+    "high",
+    "xhigh",
+    "max"
+   ],
+   "regions": {
+    "ap-northeast-1": [
+     "INFERENCE_PROFILE"
+    ],
+    "ap-northeast-2": [
+     "INFERENCE_PROFILE"
+    ],
+    "ap-northeast-3": [
+     "INFERENCE_PROFILE"
+    ],
+    "ap-south-1": [
+     "INFERENCE_PROFILE"
+    ],
+    "ap-southeast-1": [
+     "INFERENCE_PROFILE"
+    ],
+    "ap-southeast-2": [
+     "INFERENCE_PROFILE"
+    ],
+    "ca-central-1": [
+     "INFERENCE_PROFILE"
+    ],
+    "eu-central-1": [
+     "INFERENCE_PROFILE"
+    ],
+    "eu-north-1": [
+     "INFERENCE_PROFILE"
+    ],
+    "eu-west-1": [
+     "INFERENCE_PROFILE"
+    ],
+    "eu-west-2": [
+     "INFERENCE_PROFILE"
+    ],
+    "eu-west-3": [
+     "INFERENCE_PROFILE"
+    ],
+    "sa-east-1": [
+     "INFERENCE_PROFILE"
+    ],
+    "us-east-1": [
+     "INFERENCE_PROFILE"
+    ],
+    "us-east-2": [
+     "INFERENCE_PROFILE"
+    ],
+    "us-west-1": [
+     "INFERENCE_PROFILE"
+    ],
+    "us-west-2": [
+     "INFERENCE_PROFILE"
+    ]
+   },
+   "released": "2026-12-21T10:00:00Z",
+   "status": "ACTIVE",
+   "streaming": true,
+   "system_role": true,
+   "videos": []
+  },
   "anthropic.claude-sonnet-4-5-20250929-v1:0": {
    "batch": true,
    "converse": true,
@@ -3033,6 +3138,112 @@
     ]
    },
    "released": "2026-09-28T10:00:00Z",
+   "status": "ACTIVE",
+   "streaming": true,
+   "system_role": true,
+   "videos": []
+  },
+  "anthropic.claude-sonnet-5-6": {
+   "batch": true,
+   "converse": true,
+   "count_tokens": false,
+   "customization": [],
+   "default_max_tokens": 4096,
+   "documents": [
+    "pdf"
+   ],
+   "eol": null,
+   "extended": null,
+   "family": "Sonnet",
+   "guardrails": true,
+   "images": [
+    "jpeg",
+    "png",
+    "gif",
+    "webp"
+   ],
+   "input": [
+    "TEXT",
+    "IMAGE"
+   ],
+   "legacy": null,
+   "max_tokens": 128000,
+   "name": "Claude Sonnet 5.6",
+   "no_sampling": true,
+   "openai_chat": false,
+   "openai_responses": false,
+   "output": [
+    "TEXT"
+   ],
+   "profiles": [
+    "global.anthropic.claude-sonnet-5-6",
+    "us.anthropic.claude-sonnet-5-6",
+    "in.anthropic.claude-sonnet-5-6"
+   ],
+   "prompt_caching": true,
+   "provider": "Anthropic",
+   "reasoning_field": "output_config.effort",
+   "reasoning_levels": [
+    "low",
+    "medium",
+    "high",
+    "xhigh",
+    "max"
+   ],
+   "regions": {
+    "ap-northeast-1": [
+     "INFERENCE_PROFILE"
+    ],
+    "ap-northeast-2": [
+     "INFERENCE_PROFILE"
+    ],
+    "ap-northeast-3": [
+     "INFERENCE_PROFILE"
+    ],
+    "ap-south-1": [
+     "INFERENCE_PROFILE"
+    ],
+    "ap-southeast-1": [
+     "INFERENCE_PROFILE"
+    ],
+    "ap-southeast-2": [
+     "INFERENCE_PROFILE"
+    ],
+    "ca-central-1": [
+     "INFERENCE_PROFILE"
+    ],
+    "eu-central-1": [
+     "INFERENCE_PROFILE"
+    ],
+    "eu-north-1": [
+     "INFERENCE_PROFILE"
+    ],
+    "eu-west-1": [
+     "INFERENCE_PROFILE"
+    ],
+    "eu-west-2": [
+     "INFERENCE_PROFILE"
+    ],
+    "eu-west-3": [
+     "INFERENCE_PROFILE"
+    ],
+    "sa-east-1": [
+     "INFERENCE_PROFILE"
+    ],
+    "us-east-1": [
+     "INFERENCE_PROFILE"
+    ],
+    "us-east-2": [
+     "INFERENCE_PROFILE"
+    ],
+    "us-west-1": [
+     "INFERENCE_PROFILE"
+    ],
+    "us-west-2": [
+     "INFERENCE_PROFILE"
+    ]
+   },
+   "released": "2026-12-21T10:00:00Z",
    "status": "ACTIVE",
    "streaming": true,
    "system_role": true,
@@ -12248,6 +12459,51 @@
     "us-west-2"
    ]
   },
+  "global.anthropic.claude-opus-5-6": {
+   "from": [
+    "us-east-1",
+    "us-east-2",
+    "us-west-1",
+    "us-west-2",
+    "ca-central-1",
+    "sa-east-1",
+    "eu-central-1",
+    "eu-west-1",
+    "eu-west-2",
+    "eu-west-3",
+    "eu-north-1",
+    "ap-northeast-1",
+    "ap-northeast-2",
+    "ap-northeast-3",
+    "ap-south-1",
+    "ap-southeast-1",
+    "ap-southeast-2"
+   ],
+   "models": [
+    "anthropic.claude-opus-5-6"
+   ],
+   "name": "Global Anthropic Claude Opus 5.6",
+   "scope": "global",
+   "to": [
+    "ap-northeast-1",
+    "ap-northeast-2",
+    "ap-northeast-3",
+    "ap-south-1",
+    "ap-southeast-1",
+    "ap-southeast-2",
+    "ca-central-1",
+    "eu-central-1",
+    "eu-north-1",
+    "eu-west-1",
+    "eu-west-2",
+    "eu-west-3",
+    "sa-east-1",
+    "us-east-1",
+    "us-east-2",
+    "us-west-1",
+    "us-west-2"
+   ]
+  },
   "global.anthropic.claude-sonnet-4-5-20250929-v1:0": {
    "from": [
     "us-east-1",
@@ -12407,6 +12663,51 @@
     "anthropic.claude-sonnet-5-5"
    ],
    "name": "Global Anthropic Claude Sonnet 5.5",
+   "scope": "global",
+   "to": [
+    "ap-northeast-1",
+    "ap-northeast-2",
+    "ap-northeast-3",
+    "ap-south-1",
+    "ap-southeast-1",
+    "ap-southeast-2",
+    "ca-central-1",
+    "eu-central-1",
+    "eu-north-1",
+    "eu-west-1",
+    "eu-west-2",
+    "eu-west-3",
+    "sa-east-1",
+    "us-east-1",
+    "us-east-2",
+    "us-west-1",
+    "us-west-2"
+   ]
+  },
+  "global.anthropic.claude-sonnet-5-6": {
+   "from": [
+    "us-east-1",
+    "us-east-2",
+    "us-west-1",
+    "us-west-2",
+    "ca-central-1",
+    "sa-east-1",
+    "eu-central-1",
+    "eu-west-1",
+    "eu-west-2",
+    "eu-west-3",
+    "eu-north-1",
+    "ap-northeast-1",
+    "ap-northeast-2",
+    "ap-northeast-3",
+    "ap-south-1",
+    "ap-southeast-1",
+    "ap-southeast-2"
+   ],
+   "models": [
+    "anthropic.claude-sonnet-5-6"
+   ],
+   "name": "Global Anthropic Claude Sonnet 5.6",
    "scope": "global",
    "to": [
     "ap-northeast-1",
@@ -13486,6 +13787,26 @@
     "anthropic.claude-sonnet-5"
    ],
    "name": "IN Anthropic Claude Sonnet 5",
+   "scope": "in",
+   "to": [
+    "ap-south-1",
+    "ap-south-2"
+   ],
+   "to_by_from": {
+    "ap-south-1": [
+     "ap-south-1",
+     "ap-south-2"
+    ]
+   }
+  },
+  "in.anthropic.claude-sonnet-5-6": {
+   "from": [
+    "ap-south-1"
+   ],
+   "models": [
+    "anthropic.claude-sonnet-5-6"
+   ],
+   "name": "IN Anthropic Claude Sonnet 5.6",
    "scope": "in",
    "to": [
     "ap-south-1",
@@ -14595,6 +14916,56 @@
     ]
    }
   },
+  "us.anthropic.claude-opus-5-6": {
+   "from": [
+    "us-east-1",
+    "us-east-2",
+    "us-west-1",
+    "us-west-2",
+    "ca-central-1"
+   ],
+   "models": [
+    "anthropic.claude-opus-5-6"
+   ],
+   "name": "US Anthropic Claude Opus 5.6",
+   "scope": "us",
+   "to": [
+    "ca-central-1",
+    "us-east-1",
+    "us-east-2",
+    "us-west-1",
+    "us-west-2"
+   ],
+   "to_by_from": {
+    "ca-central-1": [
+     "ca-central-1",
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ],
+    "us-east-1": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ],
+    "us-east-2": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ],
+    "us-west-1": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-1",
+     "us-west-2"
+    ],
+    "us-west-2": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ]
+   }
+  },
   "us.anthropic.claude-sonnet-4-5-20250929-v1:0": {
    "from": [
     "us-east-1",
@@ -14757,6 +15128,56 @@
     "anthropic.claude-sonnet-5-5"
    ],
    "name": "US Anthropic Claude Sonnet 5.5",
+   "scope": "us",
+   "to": [
+    "ca-central-1",
+    "us-east-1",
+    "us-east-2",
+    "us-west-1",
+    "us-west-2"
+   ],
+   "to_by_from": {
+    "ca-central-1": [
+     "ca-central-1",
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ],
+    "us-east-1": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ],
+    "us-east-2": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ],
+    "us-west-1": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-1",
+     "us-west-2"
+    ],
+    "us-west-2": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ]
+   }
+  },
+  "us.anthropic.claude-sonnet-5-6": {
+   "from": [
+    "us-east-1",
+    "us-east-2",
+    "us-west-1",
+    "us-west-2",
+    "ca-central-1"
+   ],
+   "models": [
+    "anthropic.claude-sonnet-5-6"
+   ],
+   "name": "US Anthropic Claude Sonnet 5.6",
    "scope": "us",
    "to": [
     "ca-central-1",

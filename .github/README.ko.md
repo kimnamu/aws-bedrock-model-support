@@ -16,8 +16,8 @@ Bedrock 모델을 리전마다 맨 모델 ID로 불러야 하는지, `apac.`나 
 
 | 모델 | [us‑east‑1](https://kimnamu.github.io/aws-bedrock-model-support/region/us-east-1/) | [us‑west‑2](https://kimnamu.github.io/aws-bedrock-model-support/region/us-west-2/) | [eu‑central‑1](https://kimnamu.github.io/aws-bedrock-model-support/region/eu-central-1/) | [eu‑west‑1](https://kimnamu.github.io/aws-bedrock-model-support/region/eu-west-1/) | [ap‑northeast‑1](https://kimnamu.github.io/aws-bedrock-model-support/region/ap-northeast-1/) | [ap‑northeast‑2](https://kimnamu.github.io/aws-bedrock-model-support/region/ap-northeast-2/) | [ap‑southeast‑1](https://kimnamu.github.io/aws-bedrock-model-support/region/ap-southeast-1/) | [ap‑south‑1](https://kimnamu.github.io/aws-bedrock-model-support/region/ap-south-1/) |
 |---|---|---|---|---|---|---|---|---|
-| Claude Opus 5.5<br>`anthropic.claude-opus-5-5` | `us.` | `us.` | `eu.` | `eu.` | `jp.` | bare | `global.` | `global.` |
-| Claude Sonnet 5.5<br>`anthropic.claude-sonnet-5-5` | `us.` | `us.` | `eu.` | `eu.` | `jp.` | `global.` | `global.` | `global.` |
+| Claude Opus 5.6<br>`anthropic.claude-opus-5-6` | `us.` | `us.` | `global.` | `global.` | `global.` | `global.` | `global.` | `global.` |
+| Claude Sonnet 5.6<br>`anthropic.claude-sonnet-5-6` | `us.` | `us.` | `global.` | `global.` | `global.` | `global.` | `global.` | `in.` |
 | Claude Haiku 5.5<br>`anthropic.claude-haiku-5-5` | `us.` | `us.` | `eu.` | `eu.` | `jp.` | `global.` | `global.` | `in.` |
 | Claude Fable 5.2<br>`anthropic.claude-fable-5-2` | `us.` | `us.` | `global.` | `global.` | `global.` | `global.` | `global.` | `global.` |
 | GPT-6.3 Astra<br>`openai.gpt-6.3-astra` | `us.` | `us.` | `global.` | `global.` | `global.` | `global.` | `global.` | `global.` |
@@ -38,23 +38,23 @@ Bedrock 모델을 리전마다 맨 모델 ID로 불러야 하는지, `apac.`나 
 
 | 리전 | 모델 | 맨 ID | 지역 profile | global profile만 |
 |---|---|---|---|---|
-| [us-east-1](https://kimnamu.github.io/aws-bedrock-model-support/region/us-east-1/) | 100 | 52 | 48 | 0 |
-| [us-east-2](https://kimnamu.github.io/aws-bedrock-model-support/region/us-east-2/) | 89 | 38 | 51 | 0 |
-| [us-west-1](https://kimnamu.github.io/aws-bedrock-model-support/region/us-west-1/) | 37 | 0 | 37 | 0 |
-| [us-west-2](https://kimnamu.github.io/aws-bedrock-model-support/region/us-west-2/) | 101 | 50 | 51 | 0 |
-| [ca-central-1](https://kimnamu.github.io/aws-bedrock-model-support/region/ca-central-1/) | 43 | 7 | 32 | 4 |
-| [sa-east-1](https://kimnamu.github.io/aws-bedrock-model-support/region/sa-east-1/) | 71 | 37 | 0 | 34 |
-| [eu-central-1](https://kimnamu.github.io/aws-bedrock-model-support/region/eu-central-1/) | 56 | 17 | 16 | 23 |
-| [eu-west-1](https://kimnamu.github.io/aws-bedrock-model-support/region/eu-west-1/) | 72 | 33 | 16 | 23 |
-| [eu-west-2](https://kimnamu.github.io/aws-bedrock-model-support/region/eu-west-2/) | 77 | 48 | 5 | 24 |
-| [eu-west-3](https://kimnamu.github.io/aws-bedrock-model-support/region/eu-west-3/) | 44 | 5 | 16 | 23 |
-| [eu-north-1](https://kimnamu.github.io/aws-bedrock-model-support/region/eu-north-1/) | 58 | 20 | 15 | 23 |
-| [ap-northeast-1](https://kimnamu.github.io/aws-bedrock-model-support/region/ap-northeast-1/) | 81 | 45 | 10 | 26 |
-| [ap-northeast-2](https://kimnamu.github.io/aws-bedrock-model-support/region/ap-northeast-2/) | 41 | 6 | 3 | 32 |
-| [ap-northeast-3](https://kimnamu.github.io/aws-bedrock-model-support/region/ap-northeast-3/) | 35 | 1 | 7 | 27 |
-| [ap-south-1](https://kimnamu.github.io/aws-bedrock-model-support/region/ap-south-1/) | 78 | 40 | 11 | 27 |
-| [ap-southeast-1](https://kimnamu.github.io/aws-bedrock-model-support/region/ap-southeast-1/) | 40 | 3 | 3 | 34 |
-| [ap-southeast-2](https://kimnamu.github.io/aws-bedrock-model-support/region/ap-southeast-2/) | 79 | 44 | 10 | 25 |
+| [us-east-1](https://kimnamu.github.io/aws-bedrock-model-support/region/us-east-1/) | 102 | 52 | 50 | 0 |
+| [us-east-2](https://kimnamu.github.io/aws-bedrock-model-support/region/us-east-2/) | 91 | 38 | 53 | 0 |
+| [us-west-1](https://kimnamu.github.io/aws-bedrock-model-support/region/us-west-1/) | 39 | 0 | 39 | 0 |
+| [us-west-2](https://kimnamu.github.io/aws-bedrock-model-support/region/us-west-2/) | 103 | 50 | 53 | 0 |
+| [ca-central-1](https://kimnamu.github.io/aws-bedrock-model-support/region/ca-central-1/) | 45 | 7 | 34 | 4 |
+| [sa-east-1](https://kimnamu.github.io/aws-bedrock-model-support/region/sa-east-1/) | 73 | 37 | 0 | 36 |
+| [eu-central-1](https://kimnamu.github.io/aws-bedrock-model-support/region/eu-central-1/) | 58 | 17 | 16 | 25 |
+| [eu-west-1](https://kimnamu.github.io/aws-bedrock-model-support/region/eu-west-1/) | 74 | 33 | 16 | 25 |
+| [eu-west-2](https://kimnamu.github.io/aws-bedrock-model-support/region/eu-west-2/) | 79 | 48 | 5 | 26 |
+| [eu-west-3](https://kimnamu.github.io/aws-bedrock-model-support/region/eu-west-3/) | 46 | 5 | 16 | 25 |
+| [eu-north-1](https://kimnamu.github.io/aws-bedrock-model-support/region/eu-north-1/) | 60 | 20 | 15 | 25 |
+| [ap-northeast-1](https://kimnamu.github.io/aws-bedrock-model-support/region/ap-northeast-1/) | 83 | 45 | 10 | 28 |
+| [ap-northeast-2](https://kimnamu.github.io/aws-bedrock-model-support/region/ap-northeast-2/) | 43 | 6 | 3 | 34 |
+| [ap-northeast-3](https://kimnamu.github.io/aws-bedrock-model-support/region/ap-northeast-3/) | 37 | 1 | 7 | 29 |
+| [ap-south-1](https://kimnamu.github.io/aws-bedrock-model-support/region/ap-south-1/) | 80 | 40 | 12 | 28 |
+| [ap-southeast-1](https://kimnamu.github.io/aws-bedrock-model-support/region/ap-southeast-1/) | 42 | 3 | 3 | 36 |
+| [ap-southeast-2](https://kimnamu.github.io/aws-bedrock-model-support/region/ap-southeast-2/) | 81 | 44 | 10 | 27 |
 
 ### Converse에서 거부되는 파라미터
 
@@ -91,6 +91,8 @@ us-east-1에서 파라미터마다 Converse 요청을 하나씩 보낸 결과입
 
 | 모델 | ID | 출시일 | 리전 수 |
 |---|---|---|---|
+| Claude Opus 5.6 | `anthropic.claude-opus-5-6` | 2026-12-21 | 17 |
+| Claude Sonnet 5.6 | `anthropic.claude-sonnet-5-6` | 2026-12-21 | 17 |
 | GPT-6.3 Astra | `openai.gpt-6.3-astra` | 2026-12-10 | 17 |
 | Ergo 1.0 | `amazon.ergo-1.0` | 2026-12-01 | 17 |
 | GPT-6.2 Astra | `openai.gpt-6.2-astra` | 2026-11-16 | 17 |
