@@ -58,7 +58,7 @@ Active models callable from each region, by the route the table above would pick
 
 ### Converse parameters that get rejected
 
-One Converse request per parameter from us-east-1, 2026-12-21. Accepted only means the API returned no error. Per model: [probes.json](https://kimnamu.github.io/aws-bedrock-model-support/data/probes.json) or the model pages.
+One Converse request per parameter from us-east-1, 2026-12-22. Accepted only means the API returned no error. Per model: [probes.json](https://kimnamu.github.io/aws-bedrock-model-support/data/probes.json) or the model pages.
 
 | Parameter | Rejected by | Models |
 |---|---|---|
