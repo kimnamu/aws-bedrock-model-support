@@ -77,6 +77,6 @@ curl -s https://kimnamu.github.io/aws-bedrock-model-support/data/catalog.json | 
 | `probes.json` | `measured_at`, `region` (us-east-1), `probes` (parameter names), and per model `via` (ID called), `baseline` (empty when a plain request worked, else the error) and `results`: parameter → `[accepted, error message]`. Accepted only means no error | daily |
 | `history.json` | `events`: `t`, `model`, `provider`, `added` and `removed` regions, since `baseline` (2026-01-26). Replayed from `catalog.json` commits since 2026-12-20 (17 regions), from `availability.json` before that (14 regions) | on change |
 | `lifecycle.json` | the Legacy/EOL table from the AWS docs: model → list of `legacy`, `extended`, `eol`, `regions` | daily, on change |
-| `latency.json` | model → calling region → `path` (`in`, `geo`, `global`), `via` (ID called) and `s`: samples `[unix time, TTFT ms, total ms, output tokens/s]`, or `[unix time, null, null, null, error]`. Kept `keep_days` days. Single ConverseStream requests from a Lambda in each region, not an SLA | every 3 hours per model |
+| `latency.json` | model → calling region → `path` (`in`, `geo`, `global`), `via` (ID called) and `s`: samples `[unix time, TTFT ms, total ms, output tokens/s]`, or `[unix time, null, null, null, error]`. Kept `keep_days` days. Single ConverseStream requests from a Lambda in each region, not an SLA. Samples from 2026-12-23 15:00 UTC on use a Bedrock API key instead of SigV4, which adds about 130 ms to TTFT | every 3 hours per model |
 
 Found a wrong value or need a field? Open an issue.

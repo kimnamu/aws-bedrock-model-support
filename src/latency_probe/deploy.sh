@@ -19,16 +19,16 @@ if ! ROLE=$(aws iam get-role --role-name $NAME --query Role.Arn --output text 2>
   aws iam attach-role-policy --role-name $NAME --policy-arn arn:aws:iam::aws:policy/service-role/AWSLambdaBasicExecutionRole
   sleep 10  # a new role takes a few seconds before Lambda can assume it
 fi
-# Marketplace actions: newer third-party and Anthropic models check the subscription on first call
-aws iam put-role-policy --role-name $NAME --policy-name bedrock --policy-document \
-  '{"Version":"2012-10-17","Statement":[{"Effect":"Allow","Action":["bedrock:InvokeModel","bedrock:InvokeModelWithResponseStream","aws-marketplace:ViewSubscriptions","aws-marketplace:Subscribe"],"Resource":"*"}]}'
 ZIP=$(mktemp -d)/probe.zip
 zip -qj "$ZIP" handler.py
-for r in $REGIONS; do
+for r in $REGIONS; do (
   if aws lambda get-function --region "$r" --function-name $NAME >/dev/null 2>&1; then
     aws lambda update-function-code --region "$r" --function-name $NAME --zip-file "fileb://$ZIP" >/dev/null && echo "updated $r"
   else
     aws lambda create-function --region "$r" --function-name $NAME --runtime python3.13 --architectures arm64 \
       --handler handler.handler --role "$ROLE" --zip-file "fileb://$ZIP" --memory-size 256 --timeout 300 >/dev/null && echo "created $r"
   fi
-done
+) & done
+wait
+# model calls use the Bedrock API key sent by latency.py, so the role keeps no Bedrock access
+aws iam delete-role-policy --role-name $NAME --policy-name bedrock 2>/dev/null || true

@@ -7,7 +7,8 @@ Each region calls the model the way a client there would on the "Auto" path:
 in-region on-demand first, then a geo inference profile, then a global one.
 Samples older than 30 days are dropped.
 
-usage: AWS_PROFILE=... python3 src/latency.py [--all]    (--all measures every model now)
+usage: AWS_PROFILE=... AWS_BEARER_TOKEN_BEDROCK=... python3 src/latency.py [--all]    (--all measures every model now)
+The profile only invokes the Lambdas. The model calls inside them use the Bedrock API key, passed in the payload.
 needs: src/latency_probe/deploy.sh run once with the same profile
 """
 import concurrent.futures as cf, datetime, json, os, subprocess, sys, tempfile, time
@@ -41,10 +42,12 @@ def auto_path(cat, mid, region):
 
 
 def invoke(region, calls):
-    with tempfile.NamedTemporaryFile(suffix=".json") as f:
+    with tempfile.NamedTemporaryFile(suffix=".json") as f, tempfile.NamedTemporaryFile("w", suffix=".json") as p:
+        json.dump({"token": os.environ["AWS_BEARER_TOKEN_BEDROCK"], "calls": calls}, p)  # a file (mode 600), so the key stays out of argv
+        p.flush()
         r = subprocess.run(["aws", "lambda", "invoke", "--region", region, "--function-name", "bedrock-latency-probe",
                             "--cli-binary-format", "raw-in-base64-out", "--cli-read-timeout", "320",
-                            "--payload", json.dumps({"calls": calls}), "--query", "FunctionError", "--output", "text", f.name],
+                            "--payload", "file://" + p.name, "--query", "FunctionError", "--output", "text", f.name],
                            capture_output=True, text=True)
         out = open(f.name).read()
     if r.returncode or r.stdout.strip() not in ("", "None"):
