@@ -58,15 +58,15 @@ Bedrock 모델을 리전마다 맨 모델 ID로 불러야 하는지, `apac.`나 
 
 ### Converse에서 거부되는 파라미터
 
-us-east-1에서 파라미터마다 Converse 요청을 하나씩 보낸 결과입니다(2026-12-22). 거부되지 않았다는 것은 오류가 없었다는 뜻일 뿐입니다. 모델별 결과는 [probes.json](https://kimnamu.github.io/aws-bedrock-model-support/data/probes.json)이나 모델 페이지에 있습니다.
+us-east-1에서 파라미터마다 Converse 요청을 하나씩 보낸 결과입니다(2026-12-23). 거부되지 않았다는 것은 오류가 없었다는 뜻일 뿐입니다. 모델별 결과는 [probes.json](https://kimnamu.github.io/aws-bedrock-model-support/data/probes.json)이나 모델 페이지에 있습니다.
 
 | 파라미터 | 거부한 모델 | 수 |
 |---|---|---|
-| `temperature`, `topP` | Claude Haiku 5.5, Claude Opus 4.7, Claude Opus 4.8, Claude Opus 5, Claude Opus 5.5, Claude Sonnet 5, Claude Sonnet 5.5, Claude Sonnet 5.6, GPT 5.4, GPT 5.5, GPT-5.6 Luna, GPT-5.6 Sol, GPT-5.6 Terra, GPT-6 Astra, GPT-6 Luna, GPT-6 Sol, GPT-6.1 Sol, GPT-6.1 Terra, GPT-6.2 Astra, GPT-6.2 Sol, Grok 4.6, Grok 4.7 | 66개 중 22개 |
-| forced `toolChoice` | Claude Opus 5.5, Claude Sonnet 5.5, Claude Sonnet 5.6, Writer Palmyra Vision 7B | 66개 중 4개 |
-| assistant prefill | Claude Haiku 5.5, Claude Opus 4.6, Claude Opus 4.7, Claude Opus 4.8, Claude Opus 5, Claude Opus 5.5, Claude Sonnet 4.6, Claude Sonnet 5, Claude Sonnet 5.5, Claude Sonnet 5.6, Devstral 2 123B, Magistral Small 2509, Ministral 14B 3.0, Ministral 3 8B, Ministral 3B, Mistral Large (24.02), Mistral Large 3, Mistral Small (24.02), Pixtral Large (25.02), Voxtral Mini 3B 2507, Voxtral Small 24B 2507 | 66개 중 21개 |
-| `cachePoint` | — | 66개 중 41개 |
-| `stopSequences` | — | 66개 중 48개 |
+| `temperature`, `topP` | — | 70개 중 26개 |
+| forced `toolChoice` | Claude Fable 5.1, Claude Fable 5.2, Claude Opus 5.5, Claude Opus 5.6, Claude Sonnet 5.5, Claude Sonnet 5.6, Writer Palmyra Vision 7B | 70개 중 7개 |
+| assistant prefill | Claude Fable 5, Claude Fable 5.1, Claude Fable 5.2, Claude Haiku 5.5, Claude Opus 4.6, Claude Opus 4.7, Claude Opus 4.8, Claude Opus 5, Claude Opus 5.5, Claude Opus 5.6, Claude Sonnet 4.6, Claude Sonnet 5, Claude Sonnet 5.5, Claude Sonnet 5.6, Devstral 2 123B, Magistral Small 2509, Ministral 14B 3.0, Ministral 3 8B, Ministral 3B, Mistral Large (24.02), Mistral Large 3, Mistral Small (24.02), Pixtral Large (25.02), Voxtral Mini 3B 2507, Voxtral Small 24B 2507 | 70개 중 25개 |
+| `cachePoint` | — | 70개 중 41개 |
+| `stopSequences` | — | 70개 중 48개 |
 
 ### 종료 예정
 
