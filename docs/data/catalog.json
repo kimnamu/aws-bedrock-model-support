@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T19:35:01Z",
+ "generated_at": "2026-12-23T23:35:01Z",
  "models": {
   "amazon.ergo-1.0": {
    "batch": true,
@@ -1658,7 +1658,8 @@
    ],
    "profiles": [
     "us.anthropic.claude-fable-5-2",
-    "global.anthropic.claude-fable-5-2"
+    "global.anthropic.claude-fable-5-2",
+    "eu.anthropic.claude-fable-5-2"
    ],
    "prompt_caching": true,
    "provider": "Anthropic",
@@ -10848,6 +10849,72 @@
     "eu-west-3": [
      "eu-central-1",
      "eu-north-1",
+     "eu-west-1",
+     "eu-west-3"
+    ]
+   }
+  },
+  "eu.anthropic.claude-fable-5-2": {
+   "from": [
+    "eu-central-1",
+    "eu-west-1",
+    "eu-west-2",
+    "eu-west-3",
+    "eu-north-1"
+   ],
+   "models": [
+    "anthropic.claude-fable-5-2"
+   ],
+   "name": "EU Anthropic Claude Fable 5.2",
+   "scope": "eu",
+   "to": [
+    "eu-central-1",
+    "eu-north-1",
+    "eu-south-1",
+    "eu-south-2",
+    "eu-west-1",
+    "eu-west-2",
+    "eu-west-3"
+   ],
+   "to_by_from": {
+    "eu-central-1": [
+     "eu-central-1",
+     "eu-north-1",
+     "eu-south-1",
+     "eu-south-2",
+     "eu-west-1",
+     "eu-west-3"
+    ],
+    "eu-north-1": [
+     "eu-central-1",
+     "eu-north-1",
+     "eu-south-1",
+     "eu-south-2",
+     "eu-west-1",
+     "eu-west-3"
+    ],
+    "eu-west-1": [
+     "eu-central-1",
+     "eu-north-1",
+     "eu-south-1",
+     "eu-south-2",
+     "eu-west-1",
+     "eu-west-3"
+    ],
+    "eu-west-2": [
+     "eu-central-1",
+     "eu-north-1",
+     "eu-south-1",
+     "eu-south-2",
+     "eu-west-1",
+     "eu-west-2",
+     "eu-west-3"
+    ],
+    "eu-west-3": [
+     "eu-central-1",
+     "eu-north-1",
+     "eu-south-1",
+     "eu-south-2",
      "eu-west-1",
      "eu-west-3"
     ]
