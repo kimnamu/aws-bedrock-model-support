@@ -1,6 +1,6 @@
 {
 "baseline": "2026-01-26T13:20Z",
-"last_commit": "ad67b02dd7ee3ea22e4d217e32c67b444c4eb471",
+"last_commit": "6d35cc5b079e86e6934994d1fec2571050ddd09b",
 "events": [
 {
 "t": "2026-02-03T03:10Z",
@@ -3547,6 +3547,15 @@
 "added": [],
 "removed": [
 "eu-west-1"
+]
+},
+{
+"t": "2026-12-24T11:36Z",
+"model": "twelvelabs.marengo-embed-2-7-v1:0",
+"provider": "TwelveLabs",
+"added": [],
+"removed": [
+"ap-northeast-2"
 ]
 }
 ],
