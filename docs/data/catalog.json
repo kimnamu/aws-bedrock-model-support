@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T14:35:01Z",
+ "generated_at": "2026-12-24T15:35:01Z",
  "models": {
   "amazon.ergo-1.0": {
    "batch": true,
@@ -9144,43 +9144,6 @@
    "system_role": null,
    "videos": []
   },
-  "twelvelabs.marengo-embed-2-7-v1:0": {
-   "batch": false,
-   "converse": false,
-   "count_tokens": false,
-   "customization": [],
-   "default_max_tokens": null,
-   "documents": [],
-   "eol": "2026-11-30",
-   "extended": "2026-08-29",
-   "family": null,
-   "guardrails": false,
-   "images": [],
-   "input": [],
-   "legacy": "2026-05-29",
-   "max_tokens": null,
-   "name": "Marengo Embed v2.7",
-   "no_sampling": false,
-   "openai_chat": false,
-   "openai_responses": false,
-   "output": [],
-   "profile_only": true,
-   "profiles": [
-    "us.twelvelabs.marengo-embed-2-7-v1:0",
-    "eu.twelvelabs.marengo-embed-2-7-v1:0",
-    "apac.twelvelabs.marengo-embed-2-7-v1:0"
-   ],
-   "prompt_caching": false,
-   "provider": "TwelveLabs",
-   "reasoning_field": null,
-   "reasoning_levels": [],
-   "regions": {},
-   "released": null,
-   "status": "LEGACY",
-   "streaming": false,
-   "system_role": null,
-   "videos": []
-  },
   "twelvelabs.marengo-embed-3-0-v1:0": {
    "batch": false,
    "converse": false,
@@ -10299,40 +10262,6 @@
      "ap-south-1",
      "ap-southeast-1",
      "ap-southeast-2"
-    ]
-   }
-  },
-  "apac.twelvelabs.marengo-embed-2-7-v1:0": {
-   "from": [
-    "ap-northeast-2"
-   ],
-   "models": [
-    "twelvelabs.marengo-embed-2-7-v1:0"
-   ],
-   "name": "APAC TwelveLabs Marengo Embed v2.7",
-   "scope": "apac",
-   "to": [
-    "ap-northeast-1",
-    "ap-northeast-2",
-    "ap-northeast-3",
-    "ap-south-1",
-    "ap-south-2",
-    "ap-southeast-1",
-    "ap-southeast-2",
-    "ap-southeast-3",
-    "ap-southeast-4"
-   ],
-   "to_by_from": {
-    "ap-northeast-2": [
-     "ap-northeast-1",
-     "ap-northeast-2",
-     "ap-northeast-3",
-     "ap-south-1",
-     "ap-south-2",
-     "ap-southeast-1",
-     "ap-southeast-2",
-     "ap-southeast-3",
-     "ap-southeast-4"
     ]
    }
   },
@@ -11802,34 +11731,6 @@
     "eu-west-3": [
      "eu-central-1",
      "eu-north-1",
-     "eu-west-1",
-     "eu-west-3"
-    ]
-   }
-  },
-  "eu.twelvelabs.marengo-embed-2-7-v1:0": {
-   "from": [
-    "eu-west-1"
-   ],
-   "models": [
-    "twelvelabs.marengo-embed-2-7-v1:0"
-   ],
-   "name": "EU TwelveLabs Marengo Embed v2.7",
-   "scope": "eu",
-   "to": [
-    "eu-central-1",
-    "eu-north-1",
-    "eu-south-1",
-    "eu-south-2",
-    "eu-west-1",
-    "eu-west-3"
-   ],
-   "to_by_from": {
-    "eu-west-1": [
-     "eu-central-1",
-     "eu-north-1",
-     "eu-south-1",
-     "eu-south-2",
      "eu-west-1",
      "eu-west-3"
     ]
@@ -16736,30 +16637,6 @@
     "us-west-2": [
      "us-east-1",
      "us-east-2",
-     "us-west-2"
-    ]
-   }
-  },
-  "us.twelvelabs.marengo-embed-2-7-v1:0": {
-   "from": [
-    "us-east-1"
-   ],
-   "models": [
-    "twelvelabs.marengo-embed-2-7-v1:0"
-   ],
-   "name": "US TwelveLabs Marengo Embed v2.7",
-   "scope": "us",
-   "to": [
-    "us-east-1",
-    "us-east-2",
-    "us-west-1",
-    "us-west-2"
-   ],
-   "to_by_from": {
-    "us-east-1": [
-     "us-east-1",
-     "us-east-2",
-     "us-west-1",
      "us-west-2"
     ]
    }
