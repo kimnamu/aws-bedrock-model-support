@@ -45,7 +45,7 @@ Bedrock 모델을 리전마다 맨 모델 ID로 불러야 하는지, `apac.`나 
 | [ca-central-1](https://kimnamu.github.io/aws-bedrock-model-support/region/ca-central-1/) | 45 | 7 | 34 | 4 |
 | [sa-east-1](https://kimnamu.github.io/aws-bedrock-model-support/region/sa-east-1/) | 73 | 37 | 0 | 36 |
 | [eu-central-1](https://kimnamu.github.io/aws-bedrock-model-support/region/eu-central-1/) | 58 | 17 | 17 | 24 |
-| [eu-west-1](https://kimnamu.github.io/aws-bedrock-model-support/region/eu-west-1/) | 74 | 33 | 17 | 24 |
+| [eu-west-1](https://kimnamu.github.io/aws-bedrock-model-support/region/eu-west-1/) | 74 | 32 | 18 | 24 |
 | [eu-west-2](https://kimnamu.github.io/aws-bedrock-model-support/region/eu-west-2/) | 79 | 48 | 6 | 25 |
 | [eu-west-3](https://kimnamu.github.io/aws-bedrock-model-support/region/eu-west-3/) | 46 | 5 | 17 | 24 |
 | [eu-north-1](https://kimnamu.github.io/aws-bedrock-model-support/region/eu-north-1/) | 60 | 20 | 16 | 24 |
