@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T06:35:01Z",
+ "generated_at": "2026-12-24T11:35:01Z",
  "models": {
   "amazon.ergo-1.0": {
    "batch": true,
@@ -9181,9 +9181,6 @@
    "reasoning_field": null,
    "reasoning_levels": [],
    "regions": {
-    "ap-northeast-2": [
-     "ON_DEMAND"
-    ],
     "us-east-1": [
      "ON_DEMAND"
     ]
