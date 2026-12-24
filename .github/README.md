@@ -38,19 +38,19 @@ Active models callable from each region, by the route the table above would pick
 
 | Region | Models | Bare ID | Geo profile | Global profile only |
 |---|---|---|---|---|
-| [us-east-1](https://kimnamu.github.io/aws-bedrock-model-support/region/us-east-1/) | 102 | 52 | 50 | 0 |
+| [us-east-1](https://kimnamu.github.io/aws-bedrock-model-support/region/us-east-1/) | 101 | 51 | 50 | 0 |
 | [us-east-2](https://kimnamu.github.io/aws-bedrock-model-support/region/us-east-2/) | 91 | 38 | 53 | 0 |
 | [us-west-1](https://kimnamu.github.io/aws-bedrock-model-support/region/us-west-1/) | 39 | 0 | 39 | 0 |
 | [us-west-2](https://kimnamu.github.io/aws-bedrock-model-support/region/us-west-2/) | 103 | 50 | 53 | 0 |
 | [ca-central-1](https://kimnamu.github.io/aws-bedrock-model-support/region/ca-central-1/) | 45 | 7 | 34 | 4 |
 | [sa-east-1](https://kimnamu.github.io/aws-bedrock-model-support/region/sa-east-1/) | 73 | 37 | 0 | 36 |
 | [eu-central-1](https://kimnamu.github.io/aws-bedrock-model-support/region/eu-central-1/) | 58 | 17 | 17 | 24 |
-| [eu-west-1](https://kimnamu.github.io/aws-bedrock-model-support/region/eu-west-1/) | 74 | 32 | 18 | 24 |
+| [eu-west-1](https://kimnamu.github.io/aws-bedrock-model-support/region/eu-west-1/) | 73 | 32 | 17 | 24 |
 | [eu-west-2](https://kimnamu.github.io/aws-bedrock-model-support/region/eu-west-2/) | 79 | 48 | 6 | 25 |
 | [eu-west-3](https://kimnamu.github.io/aws-bedrock-model-support/region/eu-west-3/) | 46 | 5 | 17 | 24 |
 | [eu-north-1](https://kimnamu.github.io/aws-bedrock-model-support/region/eu-north-1/) | 60 | 20 | 16 | 24 |
 | [ap-northeast-1](https://kimnamu.github.io/aws-bedrock-model-support/region/ap-northeast-1/) | 83 | 45 | 10 | 28 |
-| [ap-northeast-2](https://kimnamu.github.io/aws-bedrock-model-support/region/ap-northeast-2/) | 43 | 5 | 4 | 34 |
+| [ap-northeast-2](https://kimnamu.github.io/aws-bedrock-model-support/region/ap-northeast-2/) | 42 | 5 | 3 | 34 |
 | [ap-northeast-3](https://kimnamu.github.io/aws-bedrock-model-support/region/ap-northeast-3/) | 37 | 1 | 7 | 29 |
 | [ap-south-1](https://kimnamu.github.io/aws-bedrock-model-support/region/ap-south-1/) | 80 | 40 | 12 | 28 |
 | [ap-southeast-1](https://kimnamu.github.io/aws-bedrock-model-support/region/ap-southeast-1/) | 42 | 3 | 3 | 36 |

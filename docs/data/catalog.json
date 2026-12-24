@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T11:35:01Z",
+ "generated_at": "2026-12-24T14:35:01Z",
  "models": {
   "amazon.ergo-1.0": {
    "batch": true,
@@ -9151,26 +9151,20 @@
    "customization": [],
    "default_max_tokens": null,
    "documents": [],
-   "eol": null,
-   "extended": null,
+   "eol": "2026-11-30",
+   "extended": "2026-08-29",
    "family": null,
    "guardrails": false,
    "images": [],
-   "input": [
-    "TEXT",
-    "IMAGE",
-    "SPEECH",
-    "VIDEO"
-   ],
-   "legacy": null,
+   "input": [],
+   "legacy": "2026-05-29",
    "max_tokens": null,
    "name": "Marengo Embed v2.7",
    "no_sampling": false,
    "openai_chat": false,
    "openai_responses": false,
-   "output": [
-    "EMBEDDING"
-   ],
+   "output": [],
+   "profile_only": true,
    "profiles": [
     "us.twelvelabs.marengo-embed-2-7-v1:0",
     "eu.twelvelabs.marengo-embed-2-7-v1:0",
@@ -9180,13 +9174,9 @@
    "provider": "TwelveLabs",
    "reasoning_field": null,
    "reasoning_levels": [],
-   "regions": {
-    "us-east-1": [
-     "ON_DEMAND"
-    ]
-   },
-   "released": "2025-07-15T08:00:00Z",
-   "status": "ACTIVE",
+   "regions": {},
+   "released": null,
+   "status": "LEGACY",
    "streaming": false,
    "system_role": null,
    "videos": []

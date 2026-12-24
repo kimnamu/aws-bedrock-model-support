@@ -1,12 +1,12 @@
 # Which Bedrock model ID to call, by region
 
-Generated from [catalog.json](docs/data/catalog.json) at 2026-12-24T11:35:01Z. "in-region" means the bare model ID has on-demand throughput there; otherwise call the inference profile shown. Legacy models are left out. Search and per-model detail: [the site](https://kimnamu.github.io/aws-bedrock-model-support/).
+Generated from [catalog.json](docs/data/catalog.json) at 2026-12-24T14:35:01Z. "in-region" means the bare model ID has on-demand throughput there; otherwise call the inference profile shown. Legacy models are left out. Search and per-model detail: [the site](https://kimnamu.github.io/aws-bedrock-model-support/).
 
 [us-east-1](#us-east-1), [us-east-2](#us-east-2), [us-west-1](#us-west-1), [us-west-2](#us-west-2), [ca-central-1](#ca-central-1), [sa-east-1](#sa-east-1), [eu-central-1](#eu-central-1), [eu-west-1](#eu-west-1), [eu-west-2](#eu-west-2), [eu-west-3](#eu-west-3), [eu-north-1](#eu-north-1), [ap-northeast-1](#ap-northeast-1), [ap-northeast-2](#ap-northeast-2), [ap-northeast-3](#ap-northeast-3), [ap-south-1](#ap-south-1), [ap-southeast-1](#ap-southeast-1), [ap-southeast-2](#ap-southeast-2)
 
 ## us-east-1
 
-103 models.
+102 models.
 
 | Model | Provider | ID to call | Route |
 |---|---|---|---|
@@ -104,7 +104,6 @@ Generated from [catalog.json](docs/data/catalog.json) at 2026-12-24T11:35:01Z. "
 | Stable Image Style Transfer | Stability AI | `us.stability.stable-style-transfer-v1:0` | US profile |
 | Pegasus v1.5 | TwelveLabs | `us.twelvelabs.pegasus-1-5-v1:0` | US profile |
 | Marengo Embed 3.0 | TwelveLabs | `twelvelabs.marengo-embed-3-0-v1:0` | in-region |
-| Marengo Embed v2.7 | TwelveLabs | `twelvelabs.marengo-embed-2-7-v1:0` | in-region |
 | Writer Palmyra Vision 7B | Writer | `writer.palmyra-vision-7b` | in-region |
 | GLM 5.3 | Z.AI | `us.zai.glm-5.3` | US profile |
 | GLM 5 | Z.AI | `zai.glm-5` | in-region |
@@ -573,7 +572,7 @@ Generated from [catalog.json](docs/data/catalog.json) at 2026-12-24T11:35:01Z. "
 
 ## eu-west-1
 
-75 models.
+74 models.
 
 | Model | Provider | ID to call | Route |
 |---|---|---|---|
@@ -646,7 +645,6 @@ Generated from [catalog.json](docs/data/catalog.json) at 2026-12-24T11:35:01Z. "
 | Qwen3-Coder-30B-A3B-Instruct | Qwen | `qwen.qwen3-coder-30b-a3b-v1:0` | in-region |
 | Pegasus v1.5 | TwelveLabs | `global.twelvelabs.pegasus-1-5-v1:0` | global profile |
 | Marengo Embed 3.0 | TwelveLabs | `eu.twelvelabs.marengo-embed-3-0-v1:0` | EU profile |
-| Marengo Embed v2.7 | TwelveLabs | `eu.twelvelabs.marengo-embed-2-7-v1:0` | EU profile |
 | GLM 5.3 | Z.AI | `global.zai.glm-5.3` | global profile |
 | GLM 4.7 Flash | Z.AI | `zai.glm-4.7-flash` | in-region |
 | GLM 5.4 | Z.AI | `global.zai.glm-5.4` | global profile |
@@ -955,7 +953,7 @@ Generated from [catalog.json](docs/data/catalog.json) at 2026-12-24T11:35:01Z. "
 
 ## ap-northeast-2
 
-44 models.
+43 models.
 
 | Model | Provider | ID to call | Route |
 |---|---|---|---|
@@ -998,7 +996,6 @@ Generated from [catalog.json](docs/data/catalog.json) at 2026-12-24T11:35:01Z. "
 | GPT 5.4 | OpenAI | `global.openai.gpt-5.4` | global profile |
 | Pegasus v1.5 | TwelveLabs | `global.twelvelabs.pegasus-1-5-v1:0` | global profile |
 | Marengo Embed 3.0 | TwelveLabs | `twelvelabs.marengo-embed-3-0-v1:0` | in-region |
-| Marengo Embed v2.7 | TwelveLabs | `apac.twelvelabs.marengo-embed-2-7-v1:0` | APAC profile |
 | GLM 5.3 | Z.AI | `global.zai.glm-5.3` | global profile |
 | GLM 5.4 | Z.AI | `global.zai.glm-5.4` | global profile |
 | Grok 4.7 | xAI | `global.xai.grok-4.7` | global profile |
