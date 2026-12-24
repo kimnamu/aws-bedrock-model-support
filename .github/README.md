@@ -58,15 +58,15 @@ Active models callable from each region, by the route the table above would pick
 
 ### Converse parameters that get rejected
 
-One Converse request per parameter from us-east-1, 2026-12-23. Accepted only means the API returned no error. Per model: [probes.json](https://kimnamu.github.io/aws-bedrock-model-support/data/probes.json) or the model pages.
+One Converse request per parameter from us-east-1, 2026-12-24. Accepted only means the API returned no error. Per model: [probes.json](https://kimnamu.github.io/aws-bedrock-model-support/data/probes.json) or the model pages.
 
 | Parameter | Rejected by | Models |
 |---|---|---|
-| `temperature`, `topP` | — | 26 of 70 |
-| forced `toolChoice` | Claude Fable 5.1, Claude Fable 5.2, Claude Opus 5.5, Claude Opus 5.6, Claude Sonnet 5.5, Claude Sonnet 5.6, Writer Palmyra Vision 7B | 7 of 70 |
-| assistant prefill | Claude Fable 5, Claude Fable 5.1, Claude Fable 5.2, Claude Haiku 5.5, Claude Opus 4.6, Claude Opus 4.7, Claude Opus 4.8, Claude Opus 5, Claude Opus 5.5, Claude Opus 5.6, Claude Sonnet 4.6, Claude Sonnet 5, Claude Sonnet 5.5, Claude Sonnet 5.6, Devstral 2 123B, Magistral Small 2509, Ministral 14B 3.0, Ministral 3 8B, Ministral 3B, Mistral Large (24.02), Mistral Large 3, Mistral Small (24.02), Pixtral Large (25.02), Voxtral Mini 3B 2507, Voxtral Small 24B 2507 | 25 of 70 |
-| `cachePoint` | — | 41 of 70 |
-| `stopSequences` | — | 48 of 70 |
+| `temperature`, `topP` | — | 26 of 69 |
+| forced `toolChoice` | Claude Fable 5.1, Claude Fable 5.2, Claude Opus 5.5, Claude Opus 5.6, Claude Sonnet 5.5, Claude Sonnet 5.6, Writer Palmyra Vision 7B | 7 of 69 |
+| assistant prefill | Claude Fable 5, Claude Fable 5.1, Claude Fable 5.2, Claude Haiku 5.5, Claude Opus 4.6, Claude Opus 4.7, Claude Opus 4.8, Claude Opus 5, Claude Opus 5.5, Claude Opus 5.6, Claude Sonnet 4.6, Claude Sonnet 5, Claude Sonnet 5.5, Claude Sonnet 5.6, Devstral 2 123B, Magistral Small 2509, Ministral 14B 3.0, Ministral 3 8B, Ministral 3B, Mistral Large (24.02), Mistral Large 3, Mistral Small (24.02), Pixtral Large (25.02), Voxtral Mini 3B 2507, Voxtral Small 24B 2507 | 25 of 69 |
+| `cachePoint` | — | 40 of 69 |
+| `stopSequences` | — | 47 of 69 |
 
 ### Retiring
 

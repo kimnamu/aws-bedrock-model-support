@@ -1,5 +1,5 @@
 {
-"measured_at": "2026-12-23T21:45Z",
+"measured_at": "2026-12-24T21:38Z",
 "models": {
 "amazon.ergo-1.0": {
 "baseline": "429 Too many tokens, please wait before trying again.",
@@ -956,41 +956,7 @@ true,
 "via": "minimax.minimax-m2.1"
 },
 "minimax.minimax-m2.5": {
-"baseline": "",
-"results": {
-"cache_point": [
-false,
-"403 You invoked an unsupported model or your request did not allow prompt caching. See the documentation for more information."
-],
-"prefill": [
-true,
-""
-],
-"stop_sequences": [
-false,
-"400 This model doesn't support the stopSequences field. Remove stopSequences and try again."
-],
-"system": [
-true,
-""
-],
-"temperature": [
-true,
-""
-],
-"tool_auto": [
-true,
-""
-],
-"tool_forced": [
-true,
-""
-],
-"top_p": [
-true,
-""
-]
-},
+"baseline": "network The read operation timed out",
 "via": "minimax.minimax-m2.5"
 },
 "mistral.devstral-2-123b": {
