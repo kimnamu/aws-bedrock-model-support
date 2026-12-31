@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T08:35:01Z",
+ "generated_at": "2026-12-31T19:35:01Z",
  "models": {
   "amazon.ergo-1.0": {
    "batch": true,
@@ -6077,6 +6077,57 @@
     ]
    },
    "released": "2026-11-06T23:59:59Z",
+   "status": "ACTIVE",
+   "streaming": true,
+   "system_role": true,
+   "videos": []
+  },
+  "moonshotai.kimi-k3.2-flash": {
+   "batch": false,
+   "converse": true,
+   "count_tokens": false,
+   "customization": [],
+   "default_max_tokens": null,
+   "documents": [],
+   "eol": null,
+   "extended": null,
+   "family": "Kimi",
+   "guardrails": true,
+   "images": [
+    "jpeg",
+    "png",
+    "gif",
+    "webp"
+   ],
+   "input": [
+    "TEXT",
+    "IMAGE"
+   ],
+   "legacy": null,
+   "max_tokens": 1048576,
+   "name": "Kimi K3.2 Flash",
+   "no_sampling": false,
+   "openai_chat": true,
+   "openai_responses": true,
+   "output": [
+    "TEXT"
+   ],
+   "prompt_caching": true,
+   "provider": "Moonshot AI",
+   "reasoning_field": "reasoning_config",
+   "reasoning_levels": [
+    "low",
+    "medium",
+    "high",
+    "xhigh",
+    "max"
+   ],
+   "regions": {
+    "us-west-2": [
+     "INFERENCE_PROFILE"
+    ]
+   },
+   "released": "2026-12-30T10:00:00Z",
    "status": "ACTIVE",
    "streaming": true,
    "system_role": true,
