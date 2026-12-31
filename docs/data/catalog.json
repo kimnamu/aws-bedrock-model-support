@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T19:35:01Z",
+ "generated_at": "2026-12-31T20:35:01Z",
  "models": {
   "amazon.ergo-1.0": {
    "batch": true,
@@ -6112,6 +6112,10 @@
    "output": [
     "TEXT"
    ],
+   "profiles": [
+    "global.moonshotai.kimi-k3.2-flash",
+    "us.moonshotai.kimi-k3.2-flash"
+   ],
    "prompt_caching": true,
    "provider": "Moonshot AI",
    "reasoning_field": "reasoning_config",
@@ -6123,6 +6127,54 @@
     "max"
    ],
    "regions": {
+    "ap-northeast-1": [
+     "INFERENCE_PROFILE"
+    ],
+    "ap-northeast-2": [
+     "INFERENCE_PROFILE"
+    ],
+    "ap-northeast-3": [
+     "INFERENCE_PROFILE"
+    ],
+    "ap-south-1": [
+     "INFERENCE_PROFILE"
+    ],
+    "ap-southeast-1": [
+     "INFERENCE_PROFILE"
+    ],
+    "ap-southeast-2": [
+     "INFERENCE_PROFILE"
+    ],
+    "ca-central-1": [
+     "INFERENCE_PROFILE"
+    ],
+    "eu-central-1": [
+     "INFERENCE_PROFILE"
+    ],
+    "eu-north-1": [
+     "INFERENCE_PROFILE"
+    ],
+    "eu-west-1": [
+     "INFERENCE_PROFILE"
+    ],
+    "eu-west-2": [
+     "INFERENCE_PROFILE"
+    ],
+    "eu-west-3": [
+     "INFERENCE_PROFILE"
+    ],
+    "sa-east-1": [
+     "INFERENCE_PROFILE"
+    ],
+    "us-east-1": [
+     "INFERENCE_PROFILE"
+    ],
+    "us-east-2": [
+     "INFERENCE_PROFILE"
+    ],
+    "us-west-1": [
+     "INFERENCE_PROFILE"
+    ],
     "us-west-2": [
      "INFERENCE_PROFILE"
     ]
@@ -12867,6 +12919,51 @@
     "us-west-2"
    ]
   },
+  "global.moonshotai.kimi-k3.2-flash": {
+   "from": [
+    "us-east-1",
+    "us-east-2",
+    "us-west-1",
+    "us-west-2",
+    "ca-central-1",
+    "sa-east-1",
+    "eu-central-1",
+    "eu-west-1",
+    "eu-west-2",
+    "eu-west-3",
+    "eu-north-1",
+    "ap-northeast-1",
+    "ap-northeast-2",
+    "ap-northeast-3",
+    "ap-south-1",
+    "ap-southeast-1",
+    "ap-southeast-2"
+   ],
+   "models": [
+    "moonshotai.kimi-k3.2-flash"
+   ],
+   "name": "Global Moonshot AI Kimi K3.2 Flash",
+   "scope": "global",
+   "to": [
+    "ap-northeast-1",
+    "ap-northeast-2",
+    "ap-northeast-3",
+    "ap-south-1",
+    "ap-southeast-1",
+    "ap-southeast-2",
+    "ca-central-1",
+    "eu-central-1",
+    "eu-north-1",
+    "eu-west-1",
+    "eu-west-2",
+    "eu-west-3",
+    "sa-east-1",
+    "us-east-1",
+    "us-east-2",
+    "us-west-1",
+    "us-west-2"
+   ]
+  },
   "global.openai.gpt-5.4": {
    "from": [
     "us-east-1",
@@ -15577,6 +15674,56 @@
     "moonshotai.kimi-k3.1"
    ],
    "name": "US Moonshot AI Kimi K3.1",
+   "scope": "us",
+   "to": [
+    "ca-central-1",
+    "us-east-1",
+    "us-east-2",
+    "us-west-1",
+    "us-west-2"
+   ],
+   "to_by_from": {
+    "ca-central-1": [
+     "ca-central-1",
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ],
+    "us-east-1": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ],
+    "us-east-2": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ],
+    "us-west-1": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-1",
+     "us-west-2"
+    ],
+    "us-west-2": [
+     "us-east-1",
+     "us-east-2",
+     "us-west-2"
+    ]
+   }
+  },
+  "us.moonshotai.kimi-k3.2-flash": {
+   "from": [
+    "us-east-1",
+    "us-east-2",
+    "us-west-1",
+    "us-west-2",
+    "ca-central-1"
+   ],
+   "models": [
+    "moonshotai.kimi-k3.2-flash"
+   ],
+   "name": "US Moonshot AI Kimi K3.2 Flash",
    "scope": "us",
    "to": [
     "ca-central-1",

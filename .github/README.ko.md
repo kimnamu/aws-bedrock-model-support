@@ -38,23 +38,23 @@ Bedrock 모델을 리전마다 맨 모델 ID로 불러야 하는지, `apac.`나 
 
 | 리전 | 모델 | 맨 ID | 지역 profile | global profile만 |
 |---|---|---|---|---|
-| [us-east-1](https://kimnamu.github.io/aws-bedrock-model-support/region/us-east-1/) | 87 | 50 | 37 | 0 |
-| [us-east-2](https://kimnamu.github.io/aws-bedrock-model-support/region/us-east-2/) | 75 | 35 | 40 | 0 |
-| [us-west-1](https://kimnamu.github.io/aws-bedrock-model-support/region/us-west-1/) | 39 | 0 | 39 | 0 |
-| [us-west-2](https://kimnamu.github.io/aws-bedrock-model-support/region/us-west-2/) | 87 | 47 | 40 | 0 |
-| [ca-central-1](https://kimnamu.github.io/aws-bedrock-model-support/region/ca-central-1/) | 45 | 7 | 34 | 4 |
-| [sa-east-1](https://kimnamu.github.io/aws-bedrock-model-support/region/sa-east-1/) | 72 | 36 | 0 | 36 |
-| [eu-central-1](https://kimnamu.github.io/aws-bedrock-model-support/region/eu-central-1/) | 58 | 17 | 17 | 24 |
-| [eu-west-1](https://kimnamu.github.io/aws-bedrock-model-support/region/eu-west-1/) | 73 | 32 | 17 | 24 |
-| [eu-west-2](https://kimnamu.github.io/aws-bedrock-model-support/region/eu-west-2/) | 77 | 46 | 6 | 25 |
-| [eu-west-3](https://kimnamu.github.io/aws-bedrock-model-support/region/eu-west-3/) | 46 | 5 | 17 | 24 |
-| [eu-north-1](https://kimnamu.github.io/aws-bedrock-model-support/region/eu-north-1/) | 58 | 18 | 16 | 24 |
-| [ap-northeast-1](https://kimnamu.github.io/aws-bedrock-model-support/region/ap-northeast-1/) | 80 | 42 | 10 | 28 |
-| [ap-northeast-2](https://kimnamu.github.io/aws-bedrock-model-support/region/ap-northeast-2/) | 42 | 5 | 3 | 34 |
-| [ap-northeast-3](https://kimnamu.github.io/aws-bedrock-model-support/region/ap-northeast-3/) | 37 | 1 | 7 | 29 |
-| [ap-south-1](https://kimnamu.github.io/aws-bedrock-model-support/region/ap-south-1/) | 77 | 37 | 12 | 28 |
-| [ap-southeast-1](https://kimnamu.github.io/aws-bedrock-model-support/region/ap-southeast-1/) | 42 | 3 | 3 | 36 |
-| [ap-southeast-2](https://kimnamu.github.io/aws-bedrock-model-support/region/ap-southeast-2/) | 78 | 41 | 10 | 27 |
+| [us-east-1](https://kimnamu.github.io/aws-bedrock-model-support/region/us-east-1/) | 88 | 50 | 38 | 0 |
+| [us-east-2](https://kimnamu.github.io/aws-bedrock-model-support/region/us-east-2/) | 76 | 35 | 41 | 0 |
+| [us-west-1](https://kimnamu.github.io/aws-bedrock-model-support/region/us-west-1/) | 40 | 0 | 40 | 0 |
+| [us-west-2](https://kimnamu.github.io/aws-bedrock-model-support/region/us-west-2/) | 88 | 47 | 41 | 0 |
+| [ca-central-1](https://kimnamu.github.io/aws-bedrock-model-support/region/ca-central-1/) | 46 | 7 | 35 | 4 |
+| [sa-east-1](https://kimnamu.github.io/aws-bedrock-model-support/region/sa-east-1/) | 73 | 36 | 0 | 37 |
+| [eu-central-1](https://kimnamu.github.io/aws-bedrock-model-support/region/eu-central-1/) | 59 | 17 | 17 | 25 |
+| [eu-west-1](https://kimnamu.github.io/aws-bedrock-model-support/region/eu-west-1/) | 74 | 32 | 17 | 25 |
+| [eu-west-2](https://kimnamu.github.io/aws-bedrock-model-support/region/eu-west-2/) | 78 | 46 | 6 | 26 |
+| [eu-west-3](https://kimnamu.github.io/aws-bedrock-model-support/region/eu-west-3/) | 47 | 5 | 17 | 25 |
+| [eu-north-1](https://kimnamu.github.io/aws-bedrock-model-support/region/eu-north-1/) | 59 | 18 | 16 | 25 |
+| [ap-northeast-1](https://kimnamu.github.io/aws-bedrock-model-support/region/ap-northeast-1/) | 81 | 42 | 10 | 29 |
+| [ap-northeast-2](https://kimnamu.github.io/aws-bedrock-model-support/region/ap-northeast-2/) | 43 | 5 | 3 | 35 |
+| [ap-northeast-3](https://kimnamu.github.io/aws-bedrock-model-support/region/ap-northeast-3/) | 38 | 1 | 7 | 30 |
+| [ap-south-1](https://kimnamu.github.io/aws-bedrock-model-support/region/ap-south-1/) | 78 | 37 | 12 | 29 |
+| [ap-southeast-1](https://kimnamu.github.io/aws-bedrock-model-support/region/ap-southeast-1/) | 43 | 3 | 3 | 37 |
+| [ap-southeast-2](https://kimnamu.github.io/aws-bedrock-model-support/region/ap-southeast-2/) | 79 | 41 | 10 | 28 |
 
 ### Converse에서 거부되는 파라미터
 
@@ -91,6 +91,7 @@ us-east-1에서 파라미터마다 Converse 요청을 하나씩 보낸 결과입
 
 | 모델 | ID | 출시일 | 리전 수 |
 |---|---|---|---|
+| Kimi K3.2 Flash | `moonshotai.kimi-k3.2-flash` | 2026-12-30 | 17 |
 | Claude Opus 5.6 | `anthropic.claude-opus-5-6` | 2026-12-21 | 17 |
 | Claude Sonnet 5.6 | `anthropic.claude-sonnet-5-6` | 2026-12-21 | 17 |
 | GPT-6.3 Astra | `openai.gpt-6.3-astra` | 2026-12-10 | 17 |

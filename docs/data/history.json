@@ -1,6 +1,6 @@
 {
 "baseline": "2026-01-26T13:20Z",
-"last_commit": "4a611901f0ea078f3f734ebda31af6ea401940c9",
+"last_commit": "2013a937745a132f97816b0c468944cf9fbb732e",
 "events": [
 {
 "t": "2026-02-03T03:10Z",
@@ -3566,6 +3566,15 @@
 "removed": [
 "us-east-1"
 ]
+},
+{
+"t": "2026-12-31T19:36Z",
+"model": "moonshotai.kimi-k3.2-flash",
+"provider": "Moonshot AI",
+"added": [
+"us-west-2"
+],
+"removed": []
 }
 ],
 "source": "docs/data/catalog.json"

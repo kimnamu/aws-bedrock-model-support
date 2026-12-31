@@ -1,12 +1,12 @@
 # Which Bedrock model ID to call, by region
 
-Generated from [catalog.json](docs/data/catalog.json) at 2026-12-31T19:35:01Z. "in-region" means the bare model ID has on-demand throughput there; otherwise call the inference profile shown. Legacy models are left out. Search and per-model detail: [the site](https://kimnamu.github.io/aws-bedrock-model-support/).
+Generated from [catalog.json](docs/data/catalog.json) at 2026-12-31T20:35:01Z. "in-region" means the bare model ID has on-demand throughput there; otherwise call the inference profile shown. Legacy models are left out. Search and per-model detail: [the site](https://kimnamu.github.io/aws-bedrock-model-support/).
 
 [us-east-1](#us-east-1), [us-east-2](#us-east-2), [us-west-1](#us-west-1), [us-west-2](#us-west-2), [ca-central-1](#ca-central-1), [sa-east-1](#sa-east-1), [eu-central-1](#eu-central-1), [eu-west-1](#eu-west-1), [eu-west-2](#eu-west-2), [eu-west-3](#eu-west-3), [eu-north-1](#eu-north-1), [ap-northeast-1](#ap-northeast-1), [ap-northeast-2](#ap-northeast-2), [ap-northeast-3](#ap-northeast-3), [ap-south-1](#ap-south-1), [ap-southeast-1](#ap-southeast-1), [ap-southeast-2](#ap-southeast-2)
 
 ## us-east-1
 
-88 models.
+89 models.
 
 | Model | Provider | ID to call | Route |
 |---|---|---|---|
@@ -59,6 +59,7 @@ Generated from [catalog.json](docs/data/catalog.json) at 2026-12-31T19:35:01Z. "
 | Pixtral Large (25.02) | Mistral AI | `us.mistral.pixtral-large-2502-v1:0` | US profile |
 | Mistral Small (24.02) | Mistral AI | `mistral.mistral-small-2402-v1:0` | in-region |
 | Mistral Large (24.02) | Mistral AI | `mistral.mistral-large-2402-v1:0` | in-region |
+| Kimi K3.2 Flash | Moonshot AI | `us.moonshotai.kimi-k3.2-flash` | US profile |
 | Kimi K3.1 | Moonshot AI | `us.moonshotai.kimi-k3.1` | US profile |
 | Kimi K3 | Moonshot AI | `us.moonshotai.kimi-k3` | US profile |
 | Kimi K2.5 | Moonshot AI | `moonshotai.kimi-k2.5` | in-region |
@@ -101,7 +102,7 @@ Generated from [catalog.json](docs/data/catalog.json) at 2026-12-31T19:35:01Z. "
 
 ## us-east-2
 
-76 models.
+77 models.
 
 | Model | Provider | ID to call | Route |
 |---|---|---|---|
@@ -143,6 +144,7 @@ Generated from [catalog.json](docs/data/catalog.json) at 2026-12-31T19:35:01Z. "
 | Voxtral Mini 3B 2507 | Mistral AI | `mistral.voxtral-mini-3b-2507` | in-region |
 | Voxtral Small 24B 2507 | Mistral AI | `mistral.voxtral-small-24b-2507` | in-region |
 | Pixtral Large (25.02) | Mistral AI | `us.mistral.pixtral-large-2502-v1:0` | US profile |
+| Kimi K3.2 Flash | Moonshot AI | `us.moonshotai.kimi-k3.2-flash` | US profile |
 | Kimi K3.1 | Moonshot AI | `us.moonshotai.kimi-k3.1` | US profile |
 | Kimi K3 | Moonshot AI | `us.moonshotai.kimi-k3` | US profile |
 | Kimi K2.5 | Moonshot AI | `moonshotai.kimi-k2.5` | in-region |
@@ -184,7 +186,7 @@ Generated from [catalog.json](docs/data/catalog.json) at 2026-12-31T19:35:01Z. "
 
 ## us-west-1
 
-40 models.
+41 models.
 
 | Model | Provider | ID to call | Route |
 |---|---|---|---|
@@ -208,6 +210,7 @@ Generated from [catalog.json](docs/data/catalog.json) at 2026-12-31T19:35:01Z. "
 | Claude Opus 4.6 | Anthropic | `us.anthropic.claude-opus-4-6-v1` | US profile |
 | Claude Haiku 4.5 | Anthropic | `us.anthropic.claude-haiku-4-5-20251001-v1:0` | US profile |
 | Embed v4 | Cohere | `us.cohere.embed-v4:0` | US profile |
+| Kimi K3.2 Flash | Moonshot AI | `us.moonshotai.kimi-k3.2-flash` | US profile |
 | Kimi K3.1 | Moonshot AI | `us.moonshotai.kimi-k3.1` | US profile |
 | Kimi K3 | Moonshot AI | `us.moonshotai.kimi-k3` | US profile |
 | GPT-6.3 Astra | OpenAI | `us.openai.gpt-6.3-astra` | US profile |
@@ -231,7 +234,7 @@ Generated from [catalog.json](docs/data/catalog.json) at 2026-12-31T19:35:01Z. "
 
 ## us-west-2
 
-88 models.
+89 models.
 
 | Model | Provider | ID to call | Route |
 |---|---|---|---|
@@ -285,6 +288,7 @@ Generated from [catalog.json](docs/data/catalog.json) at 2026-12-31T19:35:01Z. "
 | Pixtral Large (25.02) | Mistral AI | `us.mistral.pixtral-large-2502-v1:0` | US profile |
 | Mistral Large (24.07) | Mistral AI | `mistral.mistral-large-2407-v1:0` | in-region |
 | Mistral Large (24.02) | Mistral AI | `mistral.mistral-large-2402-v1:0` | in-region |
+| Kimi K3.2 Flash | Moonshot AI | `us.moonshotai.kimi-k3.2-flash` | US profile |
 | Kimi K3.1 | Moonshot AI | `us.moonshotai.kimi-k3.1` | US profile |
 | Kimi K3 | Moonshot AI | `us.moonshotai.kimi-k3` | US profile |
 | Kimi K2.5 | Moonshot AI | `moonshotai.kimi-k2.5` | in-region |
@@ -326,7 +330,7 @@ Generated from [catalog.json](docs/data/catalog.json) at 2026-12-31T19:35:01Z. "
 
 ## ca-central-1
 
-46 models.
+47 models.
 
 | Model | Provider | ID to call | Route |
 |---|---|---|---|
@@ -356,6 +360,7 @@ Generated from [catalog.json](docs/data/catalog.json) at 2026-12-31T19:35:01Z. "
 | Embed Multilingual | Cohere | `cohere.embed-multilingual-v3` | in-region |
 | Rerank 3.5 | Cohere | `cohere.rerank-v3-5:0` | in-region |
 | Mistral Large (24.02) | Mistral AI | `mistral.mistral-large-2402-v1:0` | in-region |
+| Kimi K3.2 Flash | Moonshot AI | `us.moonshotai.kimi-k3.2-flash` | US profile |
 | Kimi K3.1 | Moonshot AI | `us.moonshotai.kimi-k3.1` | US profile |
 | Kimi K3 | Moonshot AI | `us.moonshotai.kimi-k3` | US profile |
 | GPT-6.3 Astra | OpenAI | `us.openai.gpt-6.3-astra` | US profile |
@@ -379,7 +384,7 @@ Generated from [catalog.json](docs/data/catalog.json) at 2026-12-31T19:35:01Z. "
 
 ## sa-east-1
 
-73 models.
+74 models.
 
 | Model | Provider | ID to call | Route |
 |---|---|---|---|
@@ -420,6 +425,7 @@ Generated from [catalog.json](docs/data/catalog.json) at 2026-12-31T19:35:01Z. "
 | Voxtral Mini 3B 2507 | Mistral AI | `mistral.voxtral-mini-3b-2507` | in-region |
 | Voxtral Small 24B 2507 | Mistral AI | `mistral.voxtral-small-24b-2507` | in-region |
 | Mistral Large (24.02) | Mistral AI | `mistral.mistral-large-2402-v1:0` | in-region |
+| Kimi K3.2 Flash | Moonshot AI | `global.moonshotai.kimi-k3.2-flash` | global profile |
 | Kimi K3.1 | Moonshot AI | `global.moonshotai.kimi-k3.1` | global profile |
 | Kimi K3 | Moonshot AI | `global.moonshotai.kimi-k3` | global profile |
 | Kimi K2.5 | Moonshot AI | `moonshotai.kimi-k2.5` | in-region |
@@ -459,7 +465,7 @@ Generated from [catalog.json](docs/data/catalog.json) at 2026-12-31T19:35:01Z. "
 
 ## eu-central-1
 
-59 models.
+60 models.
 
 | Model | Provider | ID to call | Route |
 |---|---|---|---|
@@ -495,6 +501,7 @@ Generated from [catalog.json](docs/data/catalog.json) at 2026-12-31T19:35:01Z. "
 | MiniMax M2.1 | MiniMax | `minimax.minimax-m2.1` | in-region |
 | Devstral 2 123B | Mistral AI | `mistral.devstral-2-123b` | in-region |
 | Pixtral Large (25.02) | Mistral AI | `eu.mistral.pixtral-large-2502-v1:0` | EU profile |
+| Kimi K3.2 Flash | Moonshot AI | `global.moonshotai.kimi-k3.2-flash` | global profile |
 | Kimi K3.1 | Moonshot AI | `global.moonshotai.kimi-k3.1` | global profile |
 | Kimi K3 | Moonshot AI | `global.moonshotai.kimi-k3` | global profile |
 | NVIDIA Nemotron 3 Super 120B A12B | NVIDIA | `nvidia.nemotron-super-3-120b` | in-region |
@@ -525,7 +532,7 @@ Generated from [catalog.json](docs/data/catalog.json) at 2026-12-31T19:35:01Z. "
 
 ## eu-west-1
 
-74 models.
+75 models.
 
 | Model | Provider | ID to call | Route |
 |---|---|---|---|
@@ -569,6 +576,7 @@ Generated from [catalog.json](docs/data/catalog.json) at 2026-12-31T19:35:01Z. "
 | Voxtral Small 24B 2507 | Mistral AI | `mistral.voxtral-small-24b-2507` | in-region |
 | Pixtral Large (25.02) | Mistral AI | `eu.mistral.pixtral-large-2502-v1:0` | EU profile |
 | Mistral Large (24.02) | Mistral AI | `mistral.mistral-large-2402-v1:0` | in-region |
+| Kimi K3.2 Flash | Moonshot AI | `global.moonshotai.kimi-k3.2-flash` | global profile |
 | Kimi K3.1 | Moonshot AI | `global.moonshotai.kimi-k3.1` | global profile |
 | Kimi K3 | Moonshot AI | `global.moonshotai.kimi-k3` | global profile |
 | NVIDIA Nemotron 3 Super 120B A12B | NVIDIA | `nvidia.nemotron-super-3-120b` | in-region |
@@ -606,7 +614,7 @@ Generated from [catalog.json](docs/data/catalog.json) at 2026-12-31T19:35:01Z. "
 
 ## eu-west-2
 
-78 models.
+79 models.
 
 | Model | Provider | ID to call | Route |
 |---|---|---|---|
@@ -650,6 +658,7 @@ Generated from [catalog.json](docs/data/catalog.json) at 2026-12-31T19:35:01Z. "
 | Voxtral Mini 3B 2507 | Mistral AI | `mistral.voxtral-mini-3b-2507` | in-region |
 | Voxtral Small 24B 2507 | Mistral AI | `mistral.voxtral-small-24b-2507` | in-region |
 | Mistral Large (24.02) | Mistral AI | `mistral.mistral-large-2402-v1:0` | in-region |
+| Kimi K3.2 Flash | Moonshot AI | `global.moonshotai.kimi-k3.2-flash` | global profile |
 | Kimi K3.1 | Moonshot AI | `global.moonshotai.kimi-k3.1` | global profile |
 | Kimi K3 | Moonshot AI | `global.moonshotai.kimi-k3` | global profile |
 | Kimi K2.5 | Moonshot AI | `moonshotai.kimi-k2.5` | in-region |
@@ -691,7 +700,7 @@ Generated from [catalog.json](docs/data/catalog.json) at 2026-12-31T19:35:01Z. "
 
 ## eu-west-3
 
-47 models.
+48 models.
 
 | Model | Provider | ID to call | Route |
 |---|---|---|---|
@@ -722,6 +731,7 @@ Generated from [catalog.json](docs/data/catalog.json) at 2026-12-31T19:35:01Z. "
 | Embed Multilingual | Cohere | `cohere.embed-multilingual-v3` | in-region |
 | Pixtral Large (25.02) | Mistral AI | `eu.mistral.pixtral-large-2502-v1:0` | EU profile |
 | Mistral Large (24.02) | Mistral AI | `mistral.mistral-large-2402-v1:0` | in-region |
+| Kimi K3.2 Flash | Moonshot AI | `global.moonshotai.kimi-k3.2-flash` | global profile |
 | Kimi K3.1 | Moonshot AI | `global.moonshotai.kimi-k3.1` | global profile |
 | Kimi K3 | Moonshot AI | `global.moonshotai.kimi-k3` | global profile |
 | GPT-6.3 Astra | OpenAI | `global.openai.gpt-6.3-astra` | global profile |
@@ -745,7 +755,7 @@ Generated from [catalog.json](docs/data/catalog.json) at 2026-12-31T19:35:01Z. "
 
 ## eu-north-1
 
-59 models.
+60 models.
 
 | Model | Provider | ID to call | Route |
 |---|---|---|---|
@@ -778,6 +788,7 @@ Generated from [catalog.json](docs/data/catalog.json) at 2026-12-31T19:35:01Z. "
 | MiniMax M2.1 | MiniMax | `minimax.minimax-m2.1` | in-region |
 | Devstral 2 123B | Mistral AI | `mistral.devstral-2-123b` | in-region |
 | Pixtral Large (25.02) | Mistral AI | `eu.mistral.pixtral-large-2502-v1:0` | EU profile |
+| Kimi K3.2 Flash | Moonshot AI | `global.moonshotai.kimi-k3.2-flash` | global profile |
 | Kimi K3.1 | Moonshot AI | `global.moonshotai.kimi-k3.1` | global profile |
 | Kimi K3 | Moonshot AI | `global.moonshotai.kimi-k3` | global profile |
 | Kimi K2.5 | Moonshot AI | `moonshotai.kimi-k2.5` | in-region |
@@ -811,7 +822,7 @@ Generated from [catalog.json](docs/data/catalog.json) at 2026-12-31T19:35:01Z. "
 
 ## ap-northeast-1
 
-81 models.
+82 models.
 
 | Model | Provider | ID to call | Route |
 |---|---|---|---|
@@ -859,6 +870,7 @@ Generated from [catalog.json](docs/data/catalog.json) at 2026-12-31T19:35:01Z. "
 | Mistral Large 3 | Mistral AI | `mistral.mistral-large-3-675b-instruct` | in-region |
 | Voxtral Mini 3B 2507 | Mistral AI | `mistral.voxtral-mini-3b-2507` | in-region |
 | Voxtral Small 24B 2507 | Mistral AI | `mistral.voxtral-small-24b-2507` | in-region |
+| Kimi K3.2 Flash | Moonshot AI | `global.moonshotai.kimi-k3.2-flash` | global profile |
 | Kimi K3.1 | Moonshot AI | `global.moonshotai.kimi-k3.1` | global profile |
 | Kimi K3 | Moonshot AI | `global.moonshotai.kimi-k3` | global profile |
 | Kimi K2.5 | Moonshot AI | `moonshotai.kimi-k2.5` | in-region |
@@ -899,7 +911,7 @@ Generated from [catalog.json](docs/data/catalog.json) at 2026-12-31T19:35:01Z. "
 
 ## ap-northeast-2
 
-43 models.
+44 models.
 
 | Model | Provider | ID to call | Route |
 |---|---|---|---|
@@ -925,6 +937,7 @@ Generated from [catalog.json](docs/data/catalog.json) at 2026-12-31T19:35:01Z. "
 | Claude Opus 4.6 | Anthropic | `global.anthropic.claude-opus-4-6-v1` | global profile |
 | Claude Haiku 4.5 | Anthropic | `global.anthropic.claude-haiku-4-5-20251001-v1:0` | global profile |
 | Embed v4 | Cohere | `global.cohere.embed-v4:0` | global profile |
+| Kimi K3.2 Flash | Moonshot AI | `global.moonshotai.kimi-k3.2-flash` | global profile |
 | Kimi K3.1 | Moonshot AI | `global.moonshotai.kimi-k3.1` | global profile |
 | Kimi K3 | Moonshot AI | `global.moonshotai.kimi-k3` | global profile |
 | GPT-6.3 Astra | OpenAI | `global.openai.gpt-6.3-astra` | global profile |
@@ -949,7 +962,7 @@ Generated from [catalog.json](docs/data/catalog.json) at 2026-12-31T19:35:01Z. "
 
 ## ap-northeast-3
 
-38 models.
+39 models.
 
 | Model | Provider | ID to call | Route |
 |---|---|---|---|
@@ -971,6 +984,7 @@ Generated from [catalog.json](docs/data/catalog.json) at 2026-12-31T19:35:01Z. "
 | Claude Opus 4.6 | Anthropic | `global.anthropic.claude-opus-4-6-v1` | global profile |
 | Claude Haiku 4.5 | Anthropic | `jp.anthropic.claude-haiku-4-5-20251001-v1:0` | JP profile |
 | Embed v4 | Cohere | `global.cohere.embed-v4:0` | global profile |
+| Kimi K3.2 Flash | Moonshot AI | `global.moonshotai.kimi-k3.2-flash` | global profile |
 | Kimi K3.1 | Moonshot AI | `global.moonshotai.kimi-k3.1` | global profile |
 | Kimi K3 | Moonshot AI | `global.moonshotai.kimi-k3` | global profile |
 | GPT-6.3 Astra | OpenAI | `global.openai.gpt-6.3-astra` | global profile |
@@ -994,7 +1008,7 @@ Generated from [catalog.json](docs/data/catalog.json) at 2026-12-31T19:35:01Z. "
 
 ## ap-south-1
 
-78 models.
+79 models.
 
 | Model | Provider | ID to call | Route |
 |---|---|---|---|
@@ -1039,6 +1053,7 @@ Generated from [catalog.json](docs/data/catalog.json) at 2026-12-31T19:35:01Z. "
 | Voxtral Mini 3B 2507 | Mistral AI | `mistral.voxtral-mini-3b-2507` | in-region |
 | Voxtral Small 24B 2507 | Mistral AI | `mistral.voxtral-small-24b-2507` | in-region |
 | Mistral Large (24.02) | Mistral AI | `mistral.mistral-large-2402-v1:0` | in-region |
+| Kimi K3.2 Flash | Moonshot AI | `global.moonshotai.kimi-k3.2-flash` | global profile |
 | Kimi K3.1 | Moonshot AI | `in.moonshotai.kimi-k3.1` | IN profile |
 | Kimi K3 | Moonshot AI | `in.moonshotai.kimi-k3` | IN profile |
 | Kimi K2.5 | Moonshot AI | `moonshotai.kimi-k2.5` | in-region |
@@ -1079,7 +1094,7 @@ Generated from [catalog.json](docs/data/catalog.json) at 2026-12-31T19:35:01Z. "
 
 ## ap-southeast-1
 
-43 models.
+44 models.
 
 | Model | Provider | ID to call | Route |
 |---|---|---|---|
@@ -1106,6 +1121,7 @@ Generated from [catalog.json](docs/data/catalog.json) at 2026-12-31T19:35:01Z. "
 | Embed v4 | Cohere | `global.cohere.embed-v4:0` | global profile |
 | Embed English | Cohere | `cohere.embed-english-v3` | in-region |
 | Embed Multilingual | Cohere | `cohere.embed-multilingual-v3` | in-region |
+| Kimi K3.2 Flash | Moonshot AI | `global.moonshotai.kimi-k3.2-flash` | global profile |
 | Kimi K3.1 | Moonshot AI | `global.moonshotai.kimi-k3.1` | global profile |
 | Kimi K3 | Moonshot AI | `global.moonshotai.kimi-k3` | global profile |
 | GPT-6.3 Astra | OpenAI | `global.openai.gpt-6.3-astra` | global profile |
@@ -1129,7 +1145,7 @@ Generated from [catalog.json](docs/data/catalog.json) at 2026-12-31T19:35:01Z. "
 
 ## ap-southeast-2
 
-79 models.
+80 models.
 
 | Model | Provider | ID to call | Route |
 |---|---|---|---|
@@ -1174,6 +1190,7 @@ Generated from [catalog.json](docs/data/catalog.json) at 2026-12-31T19:35:01Z. "
 | Voxtral Mini 3B 2507 | Mistral AI | `mistral.voxtral-mini-3b-2507` | in-region |
 | Voxtral Small 24B 2507 | Mistral AI | `mistral.voxtral-small-24b-2507` | in-region |
 | Mistral Large (24.02) | Mistral AI | `mistral.mistral-large-2402-v1:0` | in-region |
+| Kimi K3.2 Flash | Moonshot AI | `global.moonshotai.kimi-k3.2-flash` | global profile |
 | Kimi K3.1 | Moonshot AI | `global.moonshotai.kimi-k3.1` | global profile |
 | Kimi K3 | Moonshot AI | `global.moonshotai.kimi-k3` | global profile |
 | Kimi K2.5 | Moonshot AI | `moonshotai.kimi-k2.5` | in-region |
