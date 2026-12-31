@@ -1,12 +1,12 @@
 # Which Bedrock model ID to call, by region
 
-Generated from [catalog.json](docs/data/catalog.json) at 2026-12-24T15:35:01Z. "in-region" means the bare model ID has on-demand throughput there; otherwise call the inference profile shown. Legacy models are left out. Search and per-model detail: [the site](https://kimnamu.github.io/aws-bedrock-model-support/).
+Generated from [catalog.json](docs/data/catalog.json) at 2026-12-31T03:35:01Z. "in-region" means the bare model ID has on-demand throughput there; otherwise call the inference profile shown. Legacy models are left out. Search and per-model detail: [the site](https://kimnamu.github.io/aws-bedrock-model-support/).
 
 [us-east-1](#us-east-1), [us-east-2](#us-east-2), [us-west-1](#us-west-1), [us-west-2](#us-west-2), [ca-central-1](#ca-central-1), [sa-east-1](#sa-east-1), [eu-central-1](#eu-central-1), [eu-west-1](#eu-west-1), [eu-west-2](#eu-west-2), [eu-west-3](#eu-west-3), [eu-north-1](#eu-north-1), [ap-northeast-1](#ap-northeast-1), [ap-northeast-2](#ap-northeast-2), [ap-northeast-3](#ap-northeast-3), [ap-south-1](#ap-south-1), [ap-southeast-1](#ap-southeast-1), [ap-southeast-2](#ap-southeast-2)
 
 ## us-east-1
 
-102 models.
+101 models.
 
 | Model | Provider | ID to call | Route |
 |---|---|---|---|
@@ -62,7 +62,6 @@ Generated from [catalog.json](docs/data/catalog.json) at 2026-12-24T15:35:01Z. "
 | Kimi K3.1 | Moonshot AI | `us.moonshotai.kimi-k3.1` | US profile |
 | Kimi K3 | Moonshot AI | `us.moonshotai.kimi-k3` | US profile |
 | Kimi K2.5 | Moonshot AI | `moonshotai.kimi-k2.5` | in-region |
-| Kimi K2 Thinking | Moonshot AI | `moonshot.kimi-k2-thinking` | in-region |
 | NVIDIA Nemotron 3 Super 120B A12B | NVIDIA | `nvidia.nemotron-super-3-120b` | in-region |
 | Nemotron Nano 3 30B | NVIDIA | `nvidia.nemotron-nano-3-30b` | in-region |
 | NVIDIA Nemotron Nano 12B v2 VL BF16 | NVIDIA | `nvidia.nemotron-nano-12b-v2` | in-region |
@@ -115,7 +114,7 @@ Generated from [catalog.json](docs/data/catalog.json) at 2026-12-24T15:35:01Z. "
 
 ## us-east-2
 
-92 models.
+91 models.
 
 | Model | Provider | ID to call | Route |
 |---|---|---|---|
@@ -161,7 +160,6 @@ Generated from [catalog.json](docs/data/catalog.json) at 2026-12-24T15:35:01Z. "
 | Kimi K3.1 | Moonshot AI | `us.moonshotai.kimi-k3.1` | US profile |
 | Kimi K3 | Moonshot AI | `us.moonshotai.kimi-k3` | US profile |
 | Kimi K2.5 | Moonshot AI | `moonshotai.kimi-k2.5` | in-region |
-| Kimi K2 Thinking | Moonshot AI | `moonshot.kimi-k2-thinking` | in-region |
 | NVIDIA Nemotron 3 Super 120B A12B | NVIDIA | `nvidia.nemotron-super-3-120b` | in-region |
 | Nemotron Nano 3 30B | NVIDIA | `nvidia.nemotron-nano-3-30b` | in-region |
 | NVIDIA Nemotron Nano 12B v2 VL BF16 | NVIDIA | `nvidia.nemotron-nano-12b-v2` | in-region |
@@ -261,7 +259,7 @@ Generated from [catalog.json](docs/data/catalog.json) at 2026-12-24T15:35:01Z. "
 
 ## us-west-2
 
-104 models.
+103 models.
 
 | Model | Provider | ID to call | Route |
 |---|---|---|---|
@@ -319,7 +317,6 @@ Generated from [catalog.json](docs/data/catalog.json) at 2026-12-24T15:35:01Z. "
 | Kimi K3.1 | Moonshot AI | `us.moonshotai.kimi-k3.1` | US profile |
 | Kimi K3 | Moonshot AI | `us.moonshotai.kimi-k3` | US profile |
 | Kimi K2.5 | Moonshot AI | `moonshotai.kimi-k2.5` | in-region |
-| Kimi K2 Thinking | Moonshot AI | `moonshot.kimi-k2-thinking` | in-region |
 | NVIDIA Nemotron 3 Super 120B A12B | NVIDIA | `nvidia.nemotron-super-3-120b` | in-region |
 | Nemotron Nano 3 30B | NVIDIA | `nvidia.nemotron-nano-3-30b` | in-region |
 | NVIDIA Nemotron Nano 12B v2 VL BF16 | NVIDIA | `nvidia.nemotron-nano-12b-v2` | in-region |
@@ -425,7 +422,7 @@ Generated from [catalog.json](docs/data/catalog.json) at 2026-12-24T15:35:01Z. "
 
 ## sa-east-1
 
-74 models.
+73 models.
 
 | Model | Provider | ID to call | Route |
 |---|---|---|---|
@@ -469,7 +466,6 @@ Generated from [catalog.json](docs/data/catalog.json) at 2026-12-24T15:35:01Z. "
 | Kimi K3.1 | Moonshot AI | `global.moonshotai.kimi-k3.1` | global profile |
 | Kimi K3 | Moonshot AI | `global.moonshotai.kimi-k3` | global profile |
 | Kimi K2.5 | Moonshot AI | `moonshotai.kimi-k2.5` | in-region |
-| Kimi K2 Thinking | Moonshot AI | `moonshot.kimi-k2-thinking` | in-region |
 | NVIDIA Nemotron 3 Super 120B A12B | NVIDIA | `nvidia.nemotron-super-3-120b` | in-region |
 | Nemotron Nano 3 30B | NVIDIA | `nvidia.nemotron-nano-3-30b` | in-region |
 | NVIDIA Nemotron Nano 12B v2 VL BF16 | NVIDIA | `nvidia.nemotron-nano-12b-v2` | in-region |
@@ -862,7 +858,7 @@ Generated from [catalog.json](docs/data/catalog.json) at 2026-12-24T15:35:01Z. "
 
 ## ap-northeast-1
 
-84 models.
+83 models.
 
 | Model | Provider | ID to call | Route |
 |---|---|---|---|
@@ -914,7 +910,6 @@ Generated from [catalog.json](docs/data/catalog.json) at 2026-12-24T15:35:01Z. "
 | Kimi K3.1 | Moonshot AI | `global.moonshotai.kimi-k3.1` | global profile |
 | Kimi K3 | Moonshot AI | `global.moonshotai.kimi-k3` | global profile |
 | Kimi K2.5 | Moonshot AI | `moonshotai.kimi-k2.5` | in-region |
-| Kimi K2 Thinking | Moonshot AI | `moonshot.kimi-k2-thinking` | in-region |
 | NVIDIA Nemotron 3 Super 120B A12B | NVIDIA | `nvidia.nemotron-super-3-120b` | in-region |
 | Nemotron Nano 3 30B | NVIDIA | `nvidia.nemotron-nano-3-30b` | in-region |
 | NVIDIA Nemotron Nano 12B v2 VL BF16 | NVIDIA | `nvidia.nemotron-nano-12b-v2` | in-region |
@@ -1048,7 +1043,7 @@ Generated from [catalog.json](docs/data/catalog.json) at 2026-12-24T15:35:01Z. "
 
 ## ap-south-1
 
-81 models.
+80 models.
 
 | Model | Provider | ID to call | Route |
 |---|---|---|---|
@@ -1097,7 +1092,6 @@ Generated from [catalog.json](docs/data/catalog.json) at 2026-12-24T15:35:01Z. "
 | Kimi K3.1 | Moonshot AI | `in.moonshotai.kimi-k3.1` | IN profile |
 | Kimi K3 | Moonshot AI | `in.moonshotai.kimi-k3` | IN profile |
 | Kimi K2.5 | Moonshot AI | `moonshotai.kimi-k2.5` | in-region |
-| Kimi K2 Thinking | Moonshot AI | `moonshot.kimi-k2-thinking` | in-region |
 | NVIDIA Nemotron 3 Super 120B A12B | NVIDIA | `nvidia.nemotron-super-3-120b` | in-region |
 | Nemotron Nano 3 30B | NVIDIA | `nvidia.nemotron-nano-3-30b` | in-region |
 | NVIDIA Nemotron Nano 12B v2 VL BF16 | NVIDIA | `nvidia.nemotron-nano-12b-v2` | in-region |
@@ -1186,7 +1180,7 @@ Generated from [catalog.json](docs/data/catalog.json) at 2026-12-24T15:35:01Z. "
 
 ## ap-southeast-2
 
-82 models.
+81 models.
 
 | Model | Provider | ID to call | Route |
 |---|---|---|---|
@@ -1235,7 +1229,6 @@ Generated from [catalog.json](docs/data/catalog.json) at 2026-12-24T15:35:01Z. "
 | Kimi K3.1 | Moonshot AI | `global.moonshotai.kimi-k3.1` | global profile |
 | Kimi K3 | Moonshot AI | `global.moonshotai.kimi-k3` | global profile |
 | Kimi K2.5 | Moonshot AI | `moonshotai.kimi-k2.5` | in-region |
-| Kimi K2 Thinking | Moonshot AI | `moonshot.kimi-k2-thinking` | in-region |
 | NVIDIA Nemotron 3 Super 120B A12B | NVIDIA | `nvidia.nemotron-super-3-120b` | in-region |
 | Nemotron Nano 3 30B | NVIDIA | `nvidia.nemotron-nano-3-30b` | in-region |
 | NVIDIA Nemotron Nano 12B v2 VL BF16 | NVIDIA | `nvidia.nemotron-nano-12b-v2` | in-region |

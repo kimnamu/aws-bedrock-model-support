@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T15:35:01Z",
+ "generated_at": "2026-12-31T03:35:01Z",
  "models": {
   "amazon.ergo-1.0": {
    "batch": true,
@@ -5755,7 +5755,7 @@
    "customization": [],
    "default_max_tokens": null,
    "documents": [],
-   "eol": null,
+   "eol": "2027-03-30T08:00:00Z",
    "extended": null,
    "family": "Kimi K2",
    "guardrails": true,
@@ -5763,7 +5763,7 @@
    "input": [
     "TEXT"
    ],
-   "legacy": null,
+   "legacy": "2026-09-30T08:00:00Z",
    "max_tokens": 262144,
    "name": "Kimi K2 Thinking",
    "no_sampling": false,
@@ -5800,7 +5800,7 @@
     ]
    },
    "released": "2025-12-02T00:00:00Z",
-   "status": "ACTIVE",
+   "status": "LEGACY",
    "streaming": true,
    "system_role": true,
    "videos": []
