@@ -38,23 +38,23 @@ Active models callable from each region, by the route the table above would pick
 
 | Region | Models | Bare ID | Geo profile | Global profile only |
 |---|---|---|---|---|
-| [us-east-1](https://kimnamu.github.io/aws-bedrock-model-support/region/us-east-1/) | 88 | 50 | 38 | 0 |
-| [us-east-2](https://kimnamu.github.io/aws-bedrock-model-support/region/us-east-2/) | 76 | 35 | 41 | 0 |
+| [us-east-1](https://kimnamu.github.io/aws-bedrock-model-support/region/us-east-1/) | 71 | 33 | 38 | 0 |
+| [us-east-2](https://kimnamu.github.io/aws-bedrock-model-support/region/us-east-2/) | 59 | 18 | 41 | 0 |
 | [us-west-1](https://kimnamu.github.io/aws-bedrock-model-support/region/us-west-1/) | 40 | 0 | 40 | 0 |
-| [us-west-2](https://kimnamu.github.io/aws-bedrock-model-support/region/us-west-2/) | 88 | 47 | 41 | 0 |
+| [us-west-2](https://kimnamu.github.io/aws-bedrock-model-support/region/us-west-2/) | 71 | 30 | 41 | 0 |
 | [ca-central-1](https://kimnamu.github.io/aws-bedrock-model-support/region/ca-central-1/) | 46 | 7 | 35 | 4 |
-| [sa-east-1](https://kimnamu.github.io/aws-bedrock-model-support/region/sa-east-1/) | 73 | 36 | 0 | 37 |
-| [eu-central-1](https://kimnamu.github.io/aws-bedrock-model-support/region/eu-central-1/) | 59 | 17 | 17 | 25 |
-| [eu-west-1](https://kimnamu.github.io/aws-bedrock-model-support/region/eu-west-1/) | 74 | 32 | 17 | 25 |
-| [eu-west-2](https://kimnamu.github.io/aws-bedrock-model-support/region/eu-west-2/) | 78 | 46 | 6 | 26 |
+| [sa-east-1](https://kimnamu.github.io/aws-bedrock-model-support/region/sa-east-1/) | 56 | 19 | 0 | 37 |
+| [eu-central-1](https://kimnamu.github.io/aws-bedrock-model-support/region/eu-central-1/) | 55 | 13 | 17 | 25 |
+| [eu-west-1](https://kimnamu.github.io/aws-bedrock-model-support/region/eu-west-1/) | 59 | 17 | 17 | 25 |
+| [eu-west-2](https://kimnamu.github.io/aws-bedrock-model-support/region/eu-west-2/) | 61 | 29 | 6 | 26 |
 | [eu-west-3](https://kimnamu.github.io/aws-bedrock-model-support/region/eu-west-3/) | 47 | 5 | 17 | 25 |
-| [eu-north-1](https://kimnamu.github.io/aws-bedrock-model-support/region/eu-north-1/) | 59 | 18 | 16 | 25 |
-| [ap-northeast-1](https://kimnamu.github.io/aws-bedrock-model-support/region/ap-northeast-1/) | 81 | 42 | 10 | 29 |
+| [eu-north-1](https://kimnamu.github.io/aws-bedrock-model-support/region/eu-north-1/) | 53 | 12 | 16 | 25 |
+| [ap-northeast-1](https://kimnamu.github.io/aws-bedrock-model-support/region/ap-northeast-1/) | 64 | 25 | 10 | 29 |
 | [ap-northeast-2](https://kimnamu.github.io/aws-bedrock-model-support/region/ap-northeast-2/) | 43 | 5 | 3 | 35 |
 | [ap-northeast-3](https://kimnamu.github.io/aws-bedrock-model-support/region/ap-northeast-3/) | 38 | 1 | 7 | 30 |
-| [ap-south-1](https://kimnamu.github.io/aws-bedrock-model-support/region/ap-south-1/) | 78 | 37 | 12 | 29 |
+| [ap-south-1](https://kimnamu.github.io/aws-bedrock-model-support/region/ap-south-1/) | 61 | 20 | 12 | 29 |
 | [ap-southeast-1](https://kimnamu.github.io/aws-bedrock-model-support/region/ap-southeast-1/) | 43 | 3 | 3 | 37 |
-| [ap-southeast-2](https://kimnamu.github.io/aws-bedrock-model-support/region/ap-southeast-2/) | 79 | 41 | 10 | 28 |
+| [ap-southeast-2](https://kimnamu.github.io/aws-bedrock-model-support/region/ap-southeast-2/) | 62 | 24 | 10 | 28 |
 
 ### Converse parameters that get rejected
 
@@ -81,11 +81,11 @@ The 12 soonest end-of-life dates, from the API or, when the API still says activ
 | Pegasus v1.2 | `twelvelabs.pegasus-1-2-v1:0` | 2026-09-22 | 2027-03-22 | API |
 | DeepSeek-R1 | `deepseek.r1-v1:0` | 2026-09-30 | 2027-03-30 | API |
 | DeepSeek-V3.1 | `deepseek.v3-v1:0` | 2026-09-30 | 2027-03-30 | API |
-| Devstral 2 123B | `mistral.devstral-2-123b` | 2026-09-30 | 2027-03-30 | AWS docs |
-| GLM 4.7 | `zai.glm-4.7` | 2026-09-30 | 2027-03-30 | AWS docs |
-| GLM 4.7 Flash | `zai.glm-4.7-flash` | 2026-09-30 | 2027-03-30 | AWS docs |
-| Gemma 3 12B IT | `google.gemma-3-12b-it` | 2026-09-30 | 2027-03-30 | AWS docs |
-| Gemma 3 27B PT | `google.gemma-3-27b-it` | 2026-09-30 | 2027-03-30 | AWS docs |
+| Devstral 2 123B | `mistral.devstral-2-123b` | 2026-09-30 | 2027-03-30 | API |
+| GLM 4.7 | `zai.glm-4.7` | 2026-09-30 | 2027-03-30 | API |
+| GLM 4.7 Flash | `zai.glm-4.7-flash` | 2026-09-30 | 2027-03-30 | API |
+| Gemma 3 12B IT | `google.gemma-3-12b-it` | 2026-09-30 | 2027-03-30 | API |
+| Gemma 3 27B PT | `google.gemma-3-27b-it` | 2026-09-30 | 2027-03-30 | API |
 
 ### New in the last 45 days
 

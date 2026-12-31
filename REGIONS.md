@@ -1,12 +1,12 @@
 # Which Bedrock model ID to call, by region
 
-Generated from [catalog.json](docs/data/catalog.json) at 2026-12-31T20:35:01Z. "in-region" means the bare model ID has on-demand throughput there; otherwise call the inference profile shown. Legacy models are left out. Search and per-model detail: [the site](https://kimnamu.github.io/aws-bedrock-model-support/).
+Generated from [catalog.json](docs/data/catalog.json) at 2026-12-31T23:35:01Z. "in-region" means the bare model ID has on-demand throughput there; otherwise call the inference profile shown. Legacy models are left out. Search and per-model detail: [the site](https://kimnamu.github.io/aws-bedrock-model-support/).
 
 [us-east-1](#us-east-1), [us-east-2](#us-east-2), [us-west-1](#us-west-1), [us-west-2](#us-west-2), [ca-central-1](#ca-central-1), [sa-east-1](#sa-east-1), [eu-central-1](#eu-central-1), [eu-west-1](#eu-west-1), [eu-west-2](#eu-west-2), [eu-west-3](#eu-west-3), [eu-north-1](#eu-north-1), [ap-northeast-1](#ap-northeast-1), [ap-northeast-2](#ap-northeast-2), [ap-northeast-3](#ap-northeast-3), [ap-south-1](#ap-south-1), [ap-southeast-1](#ap-southeast-1), [ap-southeast-2](#ap-southeast-2)
 
 ## us-east-1
 
-89 models.
+72 models.
 
 | Model | Provider | ID to call | Route |
 |---|---|---|---|
@@ -42,31 +42,17 @@ Generated from [catalog.json](docs/data/catalog.json) at 2026-12-31T20:35:01Z. "
 | Embed Multilingual | Cohere | `cohere.embed-multilingual-v3` | in-region |
 | Rerank 3.5 | Cohere | `cohere.rerank-v3-5:0` | in-region |
 | DeepSeek V3.2 | DeepSeek | `deepseek.v3.2` | in-region |
-| Gemma 3 12B IT | Google | `google.gemma-3-12b-it` | in-region |
-| Gemma 3 27B PT | Google | `google.gemma-3-27b-it` | in-region |
-| Gemma 3 4B IT | Google | `google.gemma-3-4b-it` | in-region |
 | MiniMax M2.5 | MiniMax | `minimax.minimax-m2.5` | in-region |
-| MiniMax M2.1 | MiniMax | `minimax.minimax-m2.1` | in-region |
-| MiniMax M2 | MiniMax | `minimax.minimax-m2` | in-region |
-| Devstral 2 123B | Mistral AI | `mistral.devstral-2-123b` | in-region |
 | Magistral Small 2509 | Mistral AI | `mistral.magistral-small-2509` | in-region |
-| Ministral 14B 3.0 | Mistral AI | `mistral.ministral-3-14b-instruct` | in-region |
-| Ministral 3 8B | Mistral AI | `mistral.ministral-3-8b-instruct` | in-region |
-| Ministral 3B | Mistral AI | `mistral.ministral-3-3b-instruct` | in-region |
 | Mistral Large 3 | Mistral AI | `mistral.mistral-large-3-675b-instruct` | in-region |
-| Voxtral Mini 3B 2507 | Mistral AI | `mistral.voxtral-mini-3b-2507` | in-region |
-| Voxtral Small 24B 2507 | Mistral AI | `mistral.voxtral-small-24b-2507` | in-region |
 | Pixtral Large (25.02) | Mistral AI | `us.mistral.pixtral-large-2502-v1:0` | US profile |
 | Mistral Small (24.02) | Mistral AI | `mistral.mistral-small-2402-v1:0` | in-region |
 | Mistral Large (24.02) | Mistral AI | `mistral.mistral-large-2402-v1:0` | in-region |
 | Kimi K3.2 Flash | Moonshot AI | `us.moonshotai.kimi-k3.2-flash` | US profile |
 | Kimi K3.1 | Moonshot AI | `us.moonshotai.kimi-k3.1` | US profile |
 | Kimi K3 | Moonshot AI | `us.moonshotai.kimi-k3` | US profile |
-| Kimi K2.5 | Moonshot AI | `moonshotai.kimi-k2.5` | in-region |
 | NVIDIA Nemotron 3 Super 120B A12B | NVIDIA | `nvidia.nemotron-super-3-120b` | in-region |
 | Nemotron Nano 3 30B | NVIDIA | `nvidia.nemotron-nano-3-30b` | in-region |
-| NVIDIA Nemotron Nano 12B v2 VL BF16 | NVIDIA | `nvidia.nemotron-nano-12b-v2` | in-region |
-| NVIDIA Nemotron Nano 9B v2 | NVIDIA | `nvidia.nemotron-nano-9b-v2` | in-region |
 | GPT-6.3 Astra | OpenAI | `us.openai.gpt-6.3-astra` | US profile |
 | GPT-6.2 Astra | OpenAI | `us.openai.gpt-6.2-astra` | US profile |
 | GPT-6.2 Sol | OpenAI | `us.openai.gpt-6.2-sol` | US profile |
@@ -88,21 +74,18 @@ Generated from [catalog.json](docs/data/catalog.json) at 2026-12-31T20:35:01Z. "
 | Qwen3 Next 80B A3B | Qwen | `qwen.qwen3-next-80b-a3b` | in-region |
 | Qwen3 VL 235B A22B | Qwen | `qwen.qwen3-vl-235b-a22b` | in-region |
 | Qwen3 32B (dense) | Qwen | `qwen.qwen3-32b-v1:0` | in-region |
-| Qwen3-Coder-30B-A3B-Instruct | Qwen | `qwen.qwen3-coder-30b-a3b-v1:0` | in-region |
 | Pegasus v1.5 | TwelveLabs | `us.twelvelabs.pegasus-1-5-v1:0` | US profile |
 | Marengo Embed 3.0 | TwelveLabs | `twelvelabs.marengo-embed-3-0-v1:0` | in-region |
 | Writer Palmyra Vision 7B | Writer | `writer.palmyra-vision-7b` | in-region |
 | GLM 5.3 | Z.AI | `us.zai.glm-5.3` | US profile |
 | GLM 5 | Z.AI | `zai.glm-5` | in-region |
-| GLM 4.7 | Z.AI | `zai.glm-4.7` | in-region |
-| GLM 4.7 Flash | Z.AI | `zai.glm-4.7-flash` | in-region |
 | GLM 5.4 | Z.AI | `us.zai.glm-5.4` | US profile |
 | Grok 4.7 | xAI | `us.xai.grok-4.7` | US profile |
 | Grok 4.6 | xAI | `us.xai.grok-4.6` | US profile |
 
 ## us-east-2
 
-77 models.
+60 models.
 
 | Model | Provider | ID to call | Route |
 |---|---|---|---|
@@ -129,29 +112,15 @@ Generated from [catalog.json](docs/data/catalog.json) at 2026-12-31T20:35:01Z. "
 | Claude Haiku 4.5 | Anthropic | `us.anthropic.claude-haiku-4-5-20251001-v1:0` | US profile |
 | Embed v4 | Cohere | `us.cohere.embed-v4:0` | US profile |
 | DeepSeek V3.2 | DeepSeek | `deepseek.v3.2` | in-region |
-| Gemma 3 12B IT | Google | `google.gemma-3-12b-it` | in-region |
-| Gemma 3 27B PT | Google | `google.gemma-3-27b-it` | in-region |
-| Gemma 3 4B IT | Google | `google.gemma-3-4b-it` | in-region |
 | MiniMax M2.5 | MiniMax | `minimax.minimax-m2.5` | in-region |
-| MiniMax M2.1 | MiniMax | `minimax.minimax-m2.1` | in-region |
-| MiniMax M2 | MiniMax | `minimax.minimax-m2` | in-region |
-| Devstral 2 123B | Mistral AI | `mistral.devstral-2-123b` | in-region |
 | Magistral Small 2509 | Mistral AI | `mistral.magistral-small-2509` | in-region |
-| Ministral 14B 3.0 | Mistral AI | `mistral.ministral-3-14b-instruct` | in-region |
-| Ministral 3 8B | Mistral AI | `mistral.ministral-3-8b-instruct` | in-region |
-| Ministral 3B | Mistral AI | `mistral.ministral-3-3b-instruct` | in-region |
 | Mistral Large 3 | Mistral AI | `mistral.mistral-large-3-675b-instruct` | in-region |
-| Voxtral Mini 3B 2507 | Mistral AI | `mistral.voxtral-mini-3b-2507` | in-region |
-| Voxtral Small 24B 2507 | Mistral AI | `mistral.voxtral-small-24b-2507` | in-region |
 | Pixtral Large (25.02) | Mistral AI | `us.mistral.pixtral-large-2502-v1:0` | US profile |
 | Kimi K3.2 Flash | Moonshot AI | `us.moonshotai.kimi-k3.2-flash` | US profile |
 | Kimi K3.1 | Moonshot AI | `us.moonshotai.kimi-k3.1` | US profile |
 | Kimi K3 | Moonshot AI | `us.moonshotai.kimi-k3` | US profile |
-| Kimi K2.5 | Moonshot AI | `moonshotai.kimi-k2.5` | in-region |
 | NVIDIA Nemotron 3 Super 120B A12B | NVIDIA | `nvidia.nemotron-super-3-120b` | in-region |
 | Nemotron Nano 3 30B | NVIDIA | `nvidia.nemotron-nano-3-30b` | in-region |
-| NVIDIA Nemotron Nano 12B v2 VL BF16 | NVIDIA | `nvidia.nemotron-nano-12b-v2` | in-region |
-| NVIDIA Nemotron Nano 9B v2 | NVIDIA | `nvidia.nemotron-nano-9b-v2` | in-region |
 | GPT-6.3 Astra | OpenAI | `us.openai.gpt-6.3-astra` | US profile |
 | GPT-6.2 Astra | OpenAI | `us.openai.gpt-6.2-astra` | US profile |
 | GPT-6.2 Sol | OpenAI | `us.openai.gpt-6.2-sol` | US profile |
@@ -173,13 +142,10 @@ Generated from [catalog.json](docs/data/catalog.json) at 2026-12-31T20:35:01Z. "
 | Qwen3 VL 235B A22B | Qwen | `qwen.qwen3-vl-235b-a22b` | in-region |
 | Qwen3 235B A22B 2507 | Qwen | `qwen.qwen3-235b-a22b-2507-v1:0` | in-region |
 | Qwen3 32B (dense) | Qwen | `qwen.qwen3-32b-v1:0` | in-region |
-| Qwen3-Coder-30B-A3B-Instruct | Qwen | `qwen.qwen3-coder-30b-a3b-v1:0` | in-region |
 | Pegasus v1.5 | TwelveLabs | `us.twelvelabs.pegasus-1-5-v1:0` | US profile |
 | Writer Palmyra Vision 7B | Writer | `writer.palmyra-vision-7b` | in-region |
 | GLM 5.3 | Z.AI | `us.zai.glm-5.3` | US profile |
 | GLM 5 | Z.AI | `zai.glm-5` | in-region |
-| GLM 4.7 | Z.AI | `zai.glm-4.7` | in-region |
-| GLM 4.7 Flash | Z.AI | `zai.glm-4.7-flash` | in-region |
 | GLM 5.4 | Z.AI | `us.zai.glm-5.4` | US profile |
 | Grok 4.7 | xAI | `us.xai.grok-4.7` | US profile |
 | Grok 4.6 | xAI | `us.xai.grok-4.6` | US profile |
@@ -234,7 +200,7 @@ Generated from [catalog.json](docs/data/catalog.json) at 2026-12-31T20:35:01Z. "
 
 ## us-west-2
 
-89 models.
+72 models.
 
 | Model | Provider | ID to call | Route |
 |---|---|---|---|
@@ -270,32 +236,18 @@ Generated from [catalog.json](docs/data/catalog.json) at 2026-12-31T20:35:01Z. "
 | Embed Multilingual | Cohere | `cohere.embed-multilingual-v3` | in-region |
 | Rerank 3.5 | Cohere | `cohere.rerank-v3-5:0` | in-region |
 | DeepSeek V3.2 | DeepSeek | `deepseek.v3.2` | in-region |
-| Gemma 3 12B IT | Google | `google.gemma-3-12b-it` | in-region |
-| Gemma 3 27B PT | Google | `google.gemma-3-27b-it` | in-region |
-| Gemma 3 4B IT | Google | `google.gemma-3-4b-it` | in-region |
 | Ray v2 | Luma AI | `luma.ray-v2:0` | in-region |
 | MiniMax M2.5 | MiniMax | `minimax.minimax-m2.5` | in-region |
-| MiniMax M2.1 | MiniMax | `minimax.minimax-m2.1` | in-region |
-| MiniMax M2 | MiniMax | `minimax.minimax-m2` | in-region |
-| Devstral 2 123B | Mistral AI | `mistral.devstral-2-123b` | in-region |
 | Magistral Small 2509 | Mistral AI | `mistral.magistral-small-2509` | in-region |
-| Ministral 14B 3.0 | Mistral AI | `mistral.ministral-3-14b-instruct` | in-region |
-| Ministral 3 8B | Mistral AI | `mistral.ministral-3-8b-instruct` | in-region |
-| Ministral 3B | Mistral AI | `mistral.ministral-3-3b-instruct` | in-region |
 | Mistral Large 3 | Mistral AI | `mistral.mistral-large-3-675b-instruct` | in-region |
-| Voxtral Mini 3B 2507 | Mistral AI | `mistral.voxtral-mini-3b-2507` | in-region |
-| Voxtral Small 24B 2507 | Mistral AI | `mistral.voxtral-small-24b-2507` | in-region |
 | Pixtral Large (25.02) | Mistral AI | `us.mistral.pixtral-large-2502-v1:0` | US profile |
 | Mistral Large (24.07) | Mistral AI | `mistral.mistral-large-2407-v1:0` | in-region |
 | Mistral Large (24.02) | Mistral AI | `mistral.mistral-large-2402-v1:0` | in-region |
 | Kimi K3.2 Flash | Moonshot AI | `us.moonshotai.kimi-k3.2-flash` | US profile |
 | Kimi K3.1 | Moonshot AI | `us.moonshotai.kimi-k3.1` | US profile |
 | Kimi K3 | Moonshot AI | `us.moonshotai.kimi-k3` | US profile |
-| Kimi K2.5 | Moonshot AI | `moonshotai.kimi-k2.5` | in-region |
 | NVIDIA Nemotron 3 Super 120B A12B | NVIDIA | `nvidia.nemotron-super-3-120b` | in-region |
 | Nemotron Nano 3 30B | NVIDIA | `nvidia.nemotron-nano-3-30b` | in-region |
-| NVIDIA Nemotron Nano 12B v2 VL BF16 | NVIDIA | `nvidia.nemotron-nano-12b-v2` | in-region |
-| NVIDIA Nemotron Nano 9B v2 | NVIDIA | `nvidia.nemotron-nano-9b-v2` | in-region |
 | GPT-6.3 Astra | OpenAI | `us.openai.gpt-6.3-astra` | US profile |
 | GPT-6.2 Astra | OpenAI | `us.openai.gpt-6.2-astra` | US profile |
 | GPT-6.2 Sol | OpenAI | `us.openai.gpt-6.2-sol` | US profile |
@@ -317,13 +269,10 @@ Generated from [catalog.json](docs/data/catalog.json) at 2026-12-31T20:35:01Z. "
 | Qwen3 VL 235B A22B | Qwen | `qwen.qwen3-vl-235b-a22b` | in-region |
 | Qwen3 235B A22B 2507 | Qwen | `qwen.qwen3-235b-a22b-2507-v1:0` | in-region |
 | Qwen3 32B (dense) | Qwen | `qwen.qwen3-32b-v1:0` | in-region |
-| Qwen3-Coder-30B-A3B-Instruct | Qwen | `qwen.qwen3-coder-30b-a3b-v1:0` | in-region |
 | Pegasus v1.5 | TwelveLabs | `us.twelvelabs.pegasus-1-5-v1:0` | US profile |
 | Writer Palmyra Vision 7B | Writer | `writer.palmyra-vision-7b` | in-region |
 | GLM 5.3 | Z.AI | `us.zai.glm-5.3` | US profile |
 | GLM 5 | Z.AI | `zai.glm-5` | in-region |
-| GLM 4.7 | Z.AI | `zai.glm-4.7` | in-region |
-| GLM 4.7 Flash | Z.AI | `zai.glm-4.7-flash` | in-region |
 | GLM 5.4 | Z.AI | `us.zai.glm-5.4` | US profile |
 | Grok 4.7 | xAI | `us.xai.grok-4.7` | US profile |
 | Grok 4.6 | xAI | `us.xai.grok-4.6` | US profile |
@@ -384,7 +333,7 @@ Generated from [catalog.json](docs/data/catalog.json) at 2026-12-31T20:35:01Z. "
 
 ## sa-east-1
 
-74 models.
+57 models.
 
 | Model | Provider | ID to call | Route |
 |---|---|---|---|
@@ -410,29 +359,15 @@ Generated from [catalog.json](docs/data/catalog.json) at 2026-12-31T20:35:01Z. "
 | Embed English | Cohere | `cohere.embed-english-v3` | in-region |
 | Embed Multilingual | Cohere | `cohere.embed-multilingual-v3` | in-region |
 | DeepSeek V3.2 | DeepSeek | `deepseek.v3.2` | in-region |
-| Gemma 3 12B IT | Google | `google.gemma-3-12b-it` | in-region |
-| Gemma 3 27B PT | Google | `google.gemma-3-27b-it` | in-region |
-| Gemma 3 4B IT | Google | `google.gemma-3-4b-it` | in-region |
 | MiniMax M2.5 | MiniMax | `minimax.minimax-m2.5` | in-region |
-| MiniMax M2.1 | MiniMax | `minimax.minimax-m2.1` | in-region |
-| MiniMax M2 | MiniMax | `minimax.minimax-m2` | in-region |
-| Devstral 2 123B | Mistral AI | `mistral.devstral-2-123b` | in-region |
 | Magistral Small 2509 | Mistral AI | `mistral.magistral-small-2509` | in-region |
-| Ministral 14B 3.0 | Mistral AI | `mistral.ministral-3-14b-instruct` | in-region |
-| Ministral 3 8B | Mistral AI | `mistral.ministral-3-8b-instruct` | in-region |
-| Ministral 3B | Mistral AI | `mistral.ministral-3-3b-instruct` | in-region |
 | Mistral Large 3 | Mistral AI | `mistral.mistral-large-3-675b-instruct` | in-region |
-| Voxtral Mini 3B 2507 | Mistral AI | `mistral.voxtral-mini-3b-2507` | in-region |
-| Voxtral Small 24B 2507 | Mistral AI | `mistral.voxtral-small-24b-2507` | in-region |
 | Mistral Large (24.02) | Mistral AI | `mistral.mistral-large-2402-v1:0` | in-region |
 | Kimi K3.2 Flash | Moonshot AI | `global.moonshotai.kimi-k3.2-flash` | global profile |
 | Kimi K3.1 | Moonshot AI | `global.moonshotai.kimi-k3.1` | global profile |
 | Kimi K3 | Moonshot AI | `global.moonshotai.kimi-k3` | global profile |
-| Kimi K2.5 | Moonshot AI | `moonshotai.kimi-k2.5` | in-region |
 | NVIDIA Nemotron 3 Super 120B A12B | NVIDIA | `nvidia.nemotron-super-3-120b` | in-region |
 | Nemotron Nano 3 30B | NVIDIA | `nvidia.nemotron-nano-3-30b` | in-region |
-| NVIDIA Nemotron Nano 12B v2 VL BF16 | NVIDIA | `nvidia.nemotron-nano-12b-v2` | in-region |
-| NVIDIA Nemotron Nano 9B v2 | NVIDIA | `nvidia.nemotron-nano-9b-v2` | in-region |
 | GPT-6.3 Astra | OpenAI | `global.openai.gpt-6.3-astra` | global profile |
 | GPT-6.2 Astra | OpenAI | `global.openai.gpt-6.2-astra` | global profile |
 | GPT-6.2 Sol | OpenAI | `global.openai.gpt-6.2-sol` | global profile |
@@ -453,19 +388,16 @@ Generated from [catalog.json](docs/data/catalog.json) at 2026-12-31T20:35:01Z. "
 | Qwen3 Next 80B A3B | Qwen | `qwen.qwen3-next-80b-a3b` | in-region |
 | Qwen3 VL 235B A22B | Qwen | `qwen.qwen3-vl-235b-a22b` | in-region |
 | Qwen3 32B (dense) | Qwen | `qwen.qwen3-32b-v1:0` | in-region |
-| Qwen3-Coder-30B-A3B-Instruct | Qwen | `qwen.qwen3-coder-30b-a3b-v1:0` | in-region |
 | Pegasus v1.5 | TwelveLabs | `global.twelvelabs.pegasus-1-5-v1:0` | global profile |
 | GLM 5.3 | Z.AI | `global.zai.glm-5.3` | global profile |
 | GLM 5 | Z.AI | `zai.glm-5` | in-region |
-| GLM 4.7 | Z.AI | `zai.glm-4.7` | in-region |
-| GLM 4.7 Flash | Z.AI | `zai.glm-4.7-flash` | in-region |
 | GLM 5.4 | Z.AI | `global.zai.glm-5.4` | global profile |
 | Grok 4.7 | xAI | `global.xai.grok-4.7` | global profile |
 | Grok 4.6 | xAI | `global.xai.grok-4.6` | global profile |
 
 ## eu-central-1
 
-60 models.
+56 models.
 
 | Model | Provider | ID to call | Route |
 |---|---|---|---|
@@ -498,8 +430,6 @@ Generated from [catalog.json](docs/data/catalog.json) at 2026-12-31T20:35:01Z. "
 | Embed Multilingual | Cohere | `cohere.embed-multilingual-v3` | in-region |
 | Rerank 3.5 | Cohere | `cohere.rerank-v3-5:0` | in-region |
 | MiniMax M2.5 | MiniMax | `minimax.minimax-m2.5` | in-region |
-| MiniMax M2.1 | MiniMax | `minimax.minimax-m2.1` | in-region |
-| Devstral 2 123B | Mistral AI | `mistral.devstral-2-123b` | in-region |
 | Pixtral Large (25.02) | Mistral AI | `eu.mistral.pixtral-large-2502-v1:0` | EU profile |
 | Kimi K3.2 Flash | Moonshot AI | `global.moonshotai.kimi-k3.2-flash` | global profile |
 | Kimi K3.1 | Moonshot AI | `global.moonshotai.kimi-k3.1` | global profile |
@@ -522,17 +452,15 @@ Generated from [catalog.json](docs/data/catalog.json) at 2026-12-31T20:35:01Z. "
 | gpt-oss-20b | OpenAI | `openai.gpt-oss-20b-1:0` | in-region |
 | Qwen3 235B A22B 2507 | Qwen | `qwen.qwen3-235b-a22b-2507-v1:0` | in-region |
 | Qwen3 32B (dense) | Qwen | `qwen.qwen3-32b-v1:0` | in-region |
-| Qwen3-Coder-30B-A3B-Instruct | Qwen | `qwen.qwen3-coder-30b-a3b-v1:0` | in-region |
 | Pegasus v1.5 | TwelveLabs | `global.twelvelabs.pegasus-1-5-v1:0` | global profile |
 | GLM 5.3 | Z.AI | `global.zai.glm-5.3` | global profile |
-| GLM 4.7 Flash | Z.AI | `zai.glm-4.7-flash` | in-region |
 | GLM 5.4 | Z.AI | `global.zai.glm-5.4` | global profile |
 | Grok 4.7 | xAI | `global.xai.grok-4.7` | global profile |
 | Grok 4.6 | xAI | `global.xai.grok-4.6` | global profile |
 
 ## eu-west-1
 
-75 models.
+60 models.
 
 | Model | Provider | ID to call | Route |
 |---|---|---|---|
@@ -561,19 +489,8 @@ Generated from [catalog.json](docs/data/catalog.json) at 2026-12-31T20:35:01Z. "
 | Embed v4 | Cohere | `cohere.embed-v4:0` | in-region |
 | Embed English | Cohere | `cohere.embed-english-v3` | in-region |
 | Embed Multilingual | Cohere | `cohere.embed-multilingual-v3` | in-region |
-| Gemma 3 12B IT | Google | `google.gemma-3-12b-it` | in-region |
-| Gemma 3 27B PT | Google | `google.gemma-3-27b-it` | in-region |
-| Gemma 3 4B IT | Google | `google.gemma-3-4b-it` | in-region |
 | MiniMax M2.5 | MiniMax | `minimax.minimax-m2.5` | in-region |
-| MiniMax M2.1 | MiniMax | `minimax.minimax-m2.1` | in-region |
-| MiniMax M2 | MiniMax | `minimax.minimax-m2` | in-region |
-| Devstral 2 123B | Mistral AI | `mistral.devstral-2-123b` | in-region |
 | Magistral Small 2509 | Mistral AI | `mistral.magistral-small-2509` | in-region |
-| Ministral 14B 3.0 | Mistral AI | `mistral.ministral-3-14b-instruct` | in-region |
-| Ministral 3 8B | Mistral AI | `mistral.ministral-3-8b-instruct` | in-region |
-| Ministral 3B | Mistral AI | `mistral.ministral-3-3b-instruct` | in-region |
-| Voxtral Mini 3B 2507 | Mistral AI | `mistral.voxtral-mini-3b-2507` | in-region |
-| Voxtral Small 24B 2507 | Mistral AI | `mistral.voxtral-small-24b-2507` | in-region |
 | Pixtral Large (25.02) | Mistral AI | `eu.mistral.pixtral-large-2502-v1:0` | EU profile |
 | Mistral Large (24.02) | Mistral AI | `mistral.mistral-large-2402-v1:0` | in-region |
 | Kimi K3.2 Flash | Moonshot AI | `global.moonshotai.kimi-k3.2-flash` | global profile |
@@ -581,8 +498,6 @@ Generated from [catalog.json](docs/data/catalog.json) at 2026-12-31T20:35:01Z. "
 | Kimi K3 | Moonshot AI | `global.moonshotai.kimi-k3` | global profile |
 | NVIDIA Nemotron 3 Super 120B A12B | NVIDIA | `nvidia.nemotron-super-3-120b` | in-region |
 | Nemotron Nano 3 30B | NVIDIA | `nvidia.nemotron-nano-3-30b` | in-region |
-| NVIDIA Nemotron Nano 12B v2 VL BF16 | NVIDIA | `nvidia.nemotron-nano-12b-v2` | in-region |
-| NVIDIA Nemotron Nano 9B v2 | NVIDIA | `nvidia.nemotron-nano-9b-v2` | in-region |
 | GPT-6.3 Astra | OpenAI | `global.openai.gpt-6.3-astra` | global profile |
 | GPT-6.2 Astra | OpenAI | `global.openai.gpt-6.2-astra` | global profile |
 | GPT-6.2 Sol | OpenAI | `global.openai.gpt-6.2-sol` | global profile |
@@ -603,18 +518,16 @@ Generated from [catalog.json](docs/data/catalog.json) at 2026-12-31T20:35:01Z. "
 | Qwen3 Next 80B A3B | Qwen | `qwen.qwen3-next-80b-a3b` | in-region |
 | Qwen3 VL 235B A22B | Qwen | `qwen.qwen3-vl-235b-a22b` | in-region |
 | Qwen3 32B (dense) | Qwen | `qwen.qwen3-32b-v1:0` | in-region |
-| Qwen3-Coder-30B-A3B-Instruct | Qwen | `qwen.qwen3-coder-30b-a3b-v1:0` | in-region |
 | Pegasus v1.5 | TwelveLabs | `global.twelvelabs.pegasus-1-5-v1:0` | global profile |
 | Marengo Embed 3.0 | TwelveLabs | `eu.twelvelabs.marengo-embed-3-0-v1:0` | EU profile |
 | GLM 5.3 | Z.AI | `global.zai.glm-5.3` | global profile |
-| GLM 4.7 Flash | Z.AI | `zai.glm-4.7-flash` | in-region |
 | GLM 5.4 | Z.AI | `global.zai.glm-5.4` | global profile |
 | Grok 4.7 | xAI | `global.xai.grok-4.7` | global profile |
 | Grok 4.6 | xAI | `global.xai.grok-4.6` | global profile |
 
 ## eu-west-2
 
-79 models.
+62 models.
 
 | Model | Provider | ID to call | Route |
 |---|---|---|---|
@@ -644,28 +557,14 @@ Generated from [catalog.json](docs/data/catalog.json) at 2026-12-31T20:35:01Z. "
 | Embed English | Cohere | `cohere.embed-english-v3` | in-region |
 | Embed Multilingual | Cohere | `cohere.embed-multilingual-v3` | in-region |
 | DeepSeek V3.2 | DeepSeek | `deepseek.v3.2` | in-region |
-| Gemma 3 12B IT | Google | `google.gemma-3-12b-it` | in-region |
-| Gemma 3 27B PT | Google | `google.gemma-3-27b-it` | in-region |
-| Gemma 3 4B IT | Google | `google.gemma-3-4b-it` | in-region |
 | MiniMax M2.5 | MiniMax | `minimax.minimax-m2.5` | in-region |
-| MiniMax M2.1 | MiniMax | `minimax.minimax-m2.1` | in-region |
-| MiniMax M2 | MiniMax | `minimax.minimax-m2` | in-region |
-| Devstral 2 123B | Mistral AI | `mistral.devstral-2-123b` | in-region |
 | Magistral Small 2509 | Mistral AI | `mistral.magistral-small-2509` | in-region |
-| Ministral 14B 3.0 | Mistral AI | `mistral.ministral-3-14b-instruct` | in-region |
-| Ministral 3 8B | Mistral AI | `mistral.ministral-3-8b-instruct` | in-region |
-| Ministral 3B | Mistral AI | `mistral.ministral-3-3b-instruct` | in-region |
-| Voxtral Mini 3B 2507 | Mistral AI | `mistral.voxtral-mini-3b-2507` | in-region |
-| Voxtral Small 24B 2507 | Mistral AI | `mistral.voxtral-small-24b-2507` | in-region |
 | Mistral Large (24.02) | Mistral AI | `mistral.mistral-large-2402-v1:0` | in-region |
 | Kimi K3.2 Flash | Moonshot AI | `global.moonshotai.kimi-k3.2-flash` | global profile |
 | Kimi K3.1 | Moonshot AI | `global.moonshotai.kimi-k3.1` | global profile |
 | Kimi K3 | Moonshot AI | `global.moonshotai.kimi-k3` | global profile |
-| Kimi K2.5 | Moonshot AI | `moonshotai.kimi-k2.5` | in-region |
 | NVIDIA Nemotron 3 Super 120B A12B | NVIDIA | `nvidia.nemotron-super-3-120b` | in-region |
 | Nemotron Nano 3 30B | NVIDIA | `nvidia.nemotron-nano-3-30b` | in-region |
-| NVIDIA Nemotron Nano 12B v2 VL BF16 | NVIDIA | `nvidia.nemotron-nano-12b-v2` | in-region |
-| NVIDIA Nemotron Nano 9B v2 | NVIDIA | `nvidia.nemotron-nano-9b-v2` | in-region |
 | GPT-6.3 Astra | OpenAI | `global.openai.gpt-6.3-astra` | global profile |
 | GPT-6.2 Astra | OpenAI | `global.openai.gpt-6.2-astra` | global profile |
 | GPT-6.2 Sol | OpenAI | `global.openai.gpt-6.2-sol` | global profile |
@@ -688,12 +587,9 @@ Generated from [catalog.json](docs/data/catalog.json) at 2026-12-31T20:35:01Z. "
 | Qwen3 VL 235B A22B | Qwen | `qwen.qwen3-vl-235b-a22b` | in-region |
 | Qwen3 235B A22B 2507 | Qwen | `qwen.qwen3-235b-a22b-2507-v1:0` | in-region |
 | Qwen3 32B (dense) | Qwen | `qwen.qwen3-32b-v1:0` | in-region |
-| Qwen3-Coder-30B-A3B-Instruct | Qwen | `qwen.qwen3-coder-30b-a3b-v1:0` | in-region |
 | Pegasus v1.5 | TwelveLabs | `global.twelvelabs.pegasus-1-5-v1:0` | global profile |
 | GLM 5.3 | Z.AI | `global.zai.glm-5.3` | global profile |
 | GLM 5 | Z.AI | `zai.glm-5` | in-region |
-| GLM 4.7 | Z.AI | `zai.glm-4.7` | in-region |
-| GLM 4.7 Flash | Z.AI | `zai.glm-4.7-flash` | in-region |
 | GLM 5.4 | Z.AI | `global.zai.glm-5.4` | global profile |
 | Grok 4.7 | xAI | `global.xai.grok-4.7` | global profile |
 | Grok 4.6 | xAI | `global.xai.grok-4.6` | global profile |
@@ -755,7 +651,7 @@ Generated from [catalog.json](docs/data/catalog.json) at 2026-12-31T20:35:01Z. "
 
 ## eu-north-1
 
-60 models.
+54 models.
 
 | Model | Provider | ID to call | Route |
 |---|---|---|---|
@@ -785,13 +681,10 @@ Generated from [catalog.json](docs/data/catalog.json) at 2026-12-31T20:35:01Z. "
 | Embed v4 | Cohere | `eu.cohere.embed-v4:0` | EU profile |
 | DeepSeek V3.2 | DeepSeek | `deepseek.v3.2` | in-region |
 | MiniMax M2.5 | MiniMax | `minimax.minimax-m2.5` | in-region |
-| MiniMax M2.1 | MiniMax | `minimax.minimax-m2.1` | in-region |
-| Devstral 2 123B | Mistral AI | `mistral.devstral-2-123b` | in-region |
 | Pixtral Large (25.02) | Mistral AI | `eu.mistral.pixtral-large-2502-v1:0` | EU profile |
 | Kimi K3.2 Flash | Moonshot AI | `global.moonshotai.kimi-k3.2-flash` | global profile |
 | Kimi K3.1 | Moonshot AI | `global.moonshotai.kimi-k3.1` | global profile |
 | Kimi K3 | Moonshot AI | `global.moonshotai.kimi-k3` | global profile |
-| Kimi K2.5 | Moonshot AI | `moonshotai.kimi-k2.5` | in-region |
 | NVIDIA Nemotron 3 Super 120B A12B | NVIDIA | `nvidia.nemotron-super-3-120b` | in-region |
 | GPT-6.3 Astra | OpenAI | `global.openai.gpt-6.3-astra` | global profile |
 | GPT-6.2 Astra | OpenAI | `global.openai.gpt-6.2-astra` | global profile |
@@ -810,19 +703,16 @@ Generated from [catalog.json](docs/data/catalog.json) at 2026-12-31T20:35:01Z. "
 | gpt-oss-20b | OpenAI | `openai.gpt-oss-20b-1:0` | in-region |
 | Qwen3 235B A22B 2507 | Qwen | `qwen.qwen3-235b-a22b-2507-v1:0` | in-region |
 | Qwen3 32B (dense) | Qwen | `qwen.qwen3-32b-v1:0` | in-region |
-| Qwen3-Coder-30B-A3B-Instruct | Qwen | `qwen.qwen3-coder-30b-a3b-v1:0` | in-region |
 | Pegasus v1.5 | TwelveLabs | `global.twelvelabs.pegasus-1-5-v1:0` | global profile |
 | GLM 5.3 | Z.AI | `global.zai.glm-5.3` | global profile |
 | GLM 5 | Z.AI | `zai.glm-5` | in-region |
-| GLM 4.7 | Z.AI | `zai.glm-4.7` | in-region |
-| GLM 4.7 Flash | Z.AI | `zai.glm-4.7-flash` | in-region |
 | GLM 5.4 | Z.AI | `global.zai.glm-5.4` | global profile |
 | Grok 4.7 | xAI | `global.xai.grok-4.7` | global profile |
 | Grok 4.6 | xAI | `global.xai.grok-4.6` | global profile |
 
 ## ap-northeast-1
 
-82 models.
+65 models.
 
 | Model | Provider | ID to call | Route |
 |---|---|---|---|
@@ -856,28 +746,14 @@ Generated from [catalog.json](docs/data/catalog.json) at 2026-12-31T20:35:01Z. "
 | Embed Multilingual | Cohere | `cohere.embed-multilingual-v3` | in-region |
 | Rerank 3.5 | Cohere | `cohere.rerank-v3-5:0` | in-region |
 | DeepSeek V3.2 | DeepSeek | `deepseek.v3.2` | in-region |
-| Gemma 3 12B IT | Google | `google.gemma-3-12b-it` | in-region |
-| Gemma 3 27B PT | Google | `google.gemma-3-27b-it` | in-region |
-| Gemma 3 4B IT | Google | `google.gemma-3-4b-it` | in-region |
 | MiniMax M2.5 | MiniMax | `minimax.minimax-m2.5` | in-region |
-| MiniMax M2.1 | MiniMax | `minimax.minimax-m2.1` | in-region |
-| MiniMax M2 | MiniMax | `minimax.minimax-m2` | in-region |
-| Devstral 2 123B | Mistral AI | `mistral.devstral-2-123b` | in-region |
 | Magistral Small 2509 | Mistral AI | `mistral.magistral-small-2509` | in-region |
-| Ministral 14B 3.0 | Mistral AI | `mistral.ministral-3-14b-instruct` | in-region |
-| Ministral 3 8B | Mistral AI | `mistral.ministral-3-8b-instruct` | in-region |
-| Ministral 3B | Mistral AI | `mistral.ministral-3-3b-instruct` | in-region |
 | Mistral Large 3 | Mistral AI | `mistral.mistral-large-3-675b-instruct` | in-region |
-| Voxtral Mini 3B 2507 | Mistral AI | `mistral.voxtral-mini-3b-2507` | in-region |
-| Voxtral Small 24B 2507 | Mistral AI | `mistral.voxtral-small-24b-2507` | in-region |
 | Kimi K3.2 Flash | Moonshot AI | `global.moonshotai.kimi-k3.2-flash` | global profile |
 | Kimi K3.1 | Moonshot AI | `global.moonshotai.kimi-k3.1` | global profile |
 | Kimi K3 | Moonshot AI | `global.moonshotai.kimi-k3` | global profile |
-| Kimi K2.5 | Moonshot AI | `moonshotai.kimi-k2.5` | in-region |
 | NVIDIA Nemotron 3 Super 120B A12B | NVIDIA | `nvidia.nemotron-super-3-120b` | in-region |
 | Nemotron Nano 3 30B | NVIDIA | `nvidia.nemotron-nano-3-30b` | in-region |
-| NVIDIA Nemotron Nano 12B v2 VL BF16 | NVIDIA | `nvidia.nemotron-nano-12b-v2` | in-region |
-| NVIDIA Nemotron Nano 9B v2 | NVIDIA | `nvidia.nemotron-nano-9b-v2` | in-region |
 | GPT-6.3 Astra | OpenAI | `global.openai.gpt-6.3-astra` | global profile |
 | GPT-6.2 Astra | OpenAI | `global.openai.gpt-6.2-astra` | global profile |
 | GPT-6.2 Sol | OpenAI | `global.openai.gpt-6.2-sol` | global profile |
@@ -899,12 +775,9 @@ Generated from [catalog.json](docs/data/catalog.json) at 2026-12-31T20:35:01Z. "
 | Qwen3 VL 235B A22B | Qwen | `qwen.qwen3-vl-235b-a22b` | in-region |
 | Qwen3 235B A22B 2507 | Qwen | `qwen.qwen3-235b-a22b-2507-v1:0` | in-region |
 | Qwen3 32B (dense) | Qwen | `qwen.qwen3-32b-v1:0` | in-region |
-| Qwen3-Coder-30B-A3B-Instruct | Qwen | `qwen.qwen3-coder-30b-a3b-v1:0` | in-region |
 | Pegasus v1.5 | TwelveLabs | `global.twelvelabs.pegasus-1-5-v1:0` | global profile |
 | GLM 5.3 | Z.AI | `global.zai.glm-5.3` | global profile |
 | GLM 5 | Z.AI | `zai.glm-5` | in-region |
-| GLM 4.7 | Z.AI | `zai.glm-4.7` | in-region |
-| GLM 4.7 Flash | Z.AI | `zai.glm-4.7-flash` | in-region |
 | GLM 5.4 | Z.AI | `global.zai.glm-5.4` | global profile |
 | Grok 4.7 | xAI | `global.xai.grok-4.7` | global profile |
 | Grok 4.6 | xAI | `global.xai.grok-4.6` | global profile |
@@ -1008,7 +881,7 @@ Generated from [catalog.json](docs/data/catalog.json) at 2026-12-31T20:35:01Z. "
 
 ## ap-south-1
 
-79 models.
+62 models.
 
 | Model | Provider | ID to call | Route |
 |---|---|---|---|
@@ -1038,29 +911,15 @@ Generated from [catalog.json](docs/data/catalog.json) at 2026-12-31T20:35:01Z. "
 | Embed English | Cohere | `cohere.embed-english-v3` | in-region |
 | Embed Multilingual | Cohere | `cohere.embed-multilingual-v3` | in-region |
 | DeepSeek V3.2 | DeepSeek | `deepseek.v3.2` | in-region |
-| Gemma 3 12B IT | Google | `google.gemma-3-12b-it` | in-region |
-| Gemma 3 27B PT | Google | `google.gemma-3-27b-it` | in-region |
-| Gemma 3 4B IT | Google | `google.gemma-3-4b-it` | in-region |
 | MiniMax M2.5 | MiniMax | `minimax.minimax-m2.5` | in-region |
-| MiniMax M2.1 | MiniMax | `minimax.minimax-m2.1` | in-region |
-| MiniMax M2 | MiniMax | `minimax.minimax-m2` | in-region |
-| Devstral 2 123B | Mistral AI | `mistral.devstral-2-123b` | in-region |
 | Magistral Small 2509 | Mistral AI | `mistral.magistral-small-2509` | in-region |
-| Ministral 14B 3.0 | Mistral AI | `mistral.ministral-3-14b-instruct` | in-region |
-| Ministral 3 8B | Mistral AI | `mistral.ministral-3-8b-instruct` | in-region |
-| Ministral 3B | Mistral AI | `mistral.ministral-3-3b-instruct` | in-region |
 | Mistral Large 3 | Mistral AI | `mistral.mistral-large-3-675b-instruct` | in-region |
-| Voxtral Mini 3B 2507 | Mistral AI | `mistral.voxtral-mini-3b-2507` | in-region |
-| Voxtral Small 24B 2507 | Mistral AI | `mistral.voxtral-small-24b-2507` | in-region |
 | Mistral Large (24.02) | Mistral AI | `mistral.mistral-large-2402-v1:0` | in-region |
 | Kimi K3.2 Flash | Moonshot AI | `global.moonshotai.kimi-k3.2-flash` | global profile |
 | Kimi K3.1 | Moonshot AI | `in.moonshotai.kimi-k3.1` | IN profile |
 | Kimi K3 | Moonshot AI | `in.moonshotai.kimi-k3` | IN profile |
-| Kimi K2.5 | Moonshot AI | `moonshotai.kimi-k2.5` | in-region |
 | NVIDIA Nemotron 3 Super 120B A12B | NVIDIA | `nvidia.nemotron-super-3-120b` | in-region |
 | Nemotron Nano 3 30B | NVIDIA | `nvidia.nemotron-nano-3-30b` | in-region |
-| NVIDIA Nemotron Nano 12B v2 VL BF16 | NVIDIA | `nvidia.nemotron-nano-12b-v2` | in-region |
-| NVIDIA Nemotron Nano 9B v2 | NVIDIA | `nvidia.nemotron-nano-9b-v2` | in-region |
 | GPT-6.3 Astra | OpenAI | `global.openai.gpt-6.3-astra` | global profile |
 | GPT-6.2 Astra | OpenAI | `global.openai.gpt-6.2-astra` | global profile |
 | GPT-6.2 Sol | OpenAI | `global.openai.gpt-6.2-sol` | global profile |
@@ -1082,12 +941,9 @@ Generated from [catalog.json](docs/data/catalog.json) at 2026-12-31T20:35:01Z. "
 | Qwen3 VL 235B A22B | Qwen | `qwen.qwen3-vl-235b-a22b` | in-region |
 | Qwen3 235B A22B 2507 | Qwen | `qwen.qwen3-235b-a22b-2507-v1:0` | in-region |
 | Qwen3 32B (dense) | Qwen | `qwen.qwen3-32b-v1:0` | in-region |
-| Qwen3-Coder-30B-A3B-Instruct | Qwen | `qwen.qwen3-coder-30b-a3b-v1:0` | in-region |
 | Pegasus v1.5 | TwelveLabs | `global.twelvelabs.pegasus-1-5-v1:0` | global profile |
 | GLM 5.3 | Z.AI | `global.zai.glm-5.3` | global profile |
 | GLM 5 | Z.AI | `zai.glm-5` | in-region |
-| GLM 4.7 | Z.AI | `zai.glm-4.7` | in-region |
-| GLM 4.7 Flash | Z.AI | `zai.glm-4.7-flash` | in-region |
 | GLM 5.4 | Z.AI | `global.zai.glm-5.4` | global profile |
 | Grok 4.7 | xAI | `global.xai.grok-4.7` | global profile |
 | Grok 4.6 | xAI | `global.xai.grok-4.6` | global profile |
@@ -1145,7 +1001,7 @@ Generated from [catalog.json](docs/data/catalog.json) at 2026-12-31T20:35:01Z. "
 
 ## ap-southeast-2
 
-80 models.
+63 models.
 
 | Model | Provider | ID to call | Route |
 |---|---|---|---|
@@ -1175,29 +1031,15 @@ Generated from [catalog.json](docs/data/catalog.json) at 2026-12-31T20:35:01Z. "
 | Embed English | Cohere | `cohere.embed-english-v3` | in-region |
 | Embed Multilingual | Cohere | `cohere.embed-multilingual-v3` | in-region |
 | DeepSeek V3.2 | DeepSeek | `deepseek.v3.2` | in-region |
-| Gemma 3 12B IT | Google | `google.gemma-3-12b-it` | in-region |
-| Gemma 3 27B PT | Google | `google.gemma-3-27b-it` | in-region |
-| Gemma 3 4B IT | Google | `google.gemma-3-4b-it` | in-region |
 | MiniMax M2.5 | MiniMax | `minimax.minimax-m2.5` | in-region |
-| MiniMax M2.1 | MiniMax | `minimax.minimax-m2.1` | in-region |
-| MiniMax M2 | MiniMax | `minimax.minimax-m2` | in-region |
-| Devstral 2 123B | Mistral AI | `mistral.devstral-2-123b` | in-region |
 | Magistral Small 2509 | Mistral AI | `mistral.magistral-small-2509` | in-region |
-| Ministral 14B 3.0 | Mistral AI | `mistral.ministral-3-14b-instruct` | in-region |
-| Ministral 3 8B | Mistral AI | `mistral.ministral-3-8b-instruct` | in-region |
-| Ministral 3B | Mistral AI | `mistral.ministral-3-3b-instruct` | in-region |
 | Mistral Large 3 | Mistral AI | `mistral.mistral-large-3-675b-instruct` | in-region |
-| Voxtral Mini 3B 2507 | Mistral AI | `mistral.voxtral-mini-3b-2507` | in-region |
-| Voxtral Small 24B 2507 | Mistral AI | `mistral.voxtral-small-24b-2507` | in-region |
 | Mistral Large (24.02) | Mistral AI | `mistral.mistral-large-2402-v1:0` | in-region |
 | Kimi K3.2 Flash | Moonshot AI | `global.moonshotai.kimi-k3.2-flash` | global profile |
 | Kimi K3.1 | Moonshot AI | `global.moonshotai.kimi-k3.1` | global profile |
 | Kimi K3 | Moonshot AI | `global.moonshotai.kimi-k3` | global profile |
-| Kimi K2.5 | Moonshot AI | `moonshotai.kimi-k2.5` | in-region |
 | NVIDIA Nemotron 3 Super 120B A12B | NVIDIA | `nvidia.nemotron-super-3-120b` | in-region |
 | Nemotron Nano 3 30B | NVIDIA | `nvidia.nemotron-nano-3-30b` | in-region |
-| NVIDIA Nemotron Nano 12B v2 VL BF16 | NVIDIA | `nvidia.nemotron-nano-12b-v2` | in-region |
-| NVIDIA Nemotron Nano 9B v2 | NVIDIA | `nvidia.nemotron-nano-9b-v2` | in-region |
 | GPT-6.3 Astra | OpenAI | `global.openai.gpt-6.3-astra` | global profile |
 | GPT-6.2 Astra | OpenAI | `global.openai.gpt-6.2-astra` | global profile |
 | GPT-6.2 Sol | OpenAI | `global.openai.gpt-6.2-sol` | global profile |
@@ -1220,12 +1062,9 @@ Generated from [catalog.json](docs/data/catalog.json) at 2026-12-31T20:35:01Z. "
 | Qwen3 VL 235B A22B | Qwen | `qwen.qwen3-vl-235b-a22b` | in-region |
 | Qwen3 235B A22B 2507 | Qwen | `qwen.qwen3-235b-a22b-2507-v1:0` | in-region |
 | Qwen3 32B (dense) | Qwen | `qwen.qwen3-32b-v1:0` | in-region |
-| Qwen3-Coder-30B-A3B-Instruct | Qwen | `qwen.qwen3-coder-30b-a3b-v1:0` | in-region |
 | Pegasus v1.5 | TwelveLabs | `global.twelvelabs.pegasus-1-5-v1:0` | global profile |
 | GLM 5.3 | Z.AI | `global.zai.glm-5.3` | global profile |
 | GLM 5 | Z.AI | `zai.glm-5` | in-region |
-| GLM 4.7 | Z.AI | `zai.glm-4.7` | in-region |
-| GLM 4.7 Flash | Z.AI | `zai.glm-4.7-flash` | in-region |
 | GLM 5.4 | Z.AI | `global.zai.glm-5.4` | global profile |
 | Grok 4.7 | xAI | `global.xai.grok-4.7` | global profile |
 | Grok 4.6 | xAI | `global.xai.grok-4.6` | global profile |

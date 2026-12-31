@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T20:35:01Z",
+ "generated_at": "2026-12-31T23:35:01Z",
  "models": {
   "amazon.ergo-1.0": {
    "batch": true,
@@ -3818,7 +3818,7 @@
    "customization": [],
    "default_max_tokens": null,
    "documents": [],
-   "eol": null,
+   "eol": "2027-03-30T08:00:00Z",
    "extended": null,
    "family": "Gemma 3",
    "guardrails": true,
@@ -3832,7 +3832,7 @@
     "TEXT",
     "IMAGE"
    ],
-   "legacy": null,
+   "legacy": "2026-09-30T08:00:00Z",
    "max_tokens": 131072,
    "name": "Gemma 3 12B IT",
    "no_sampling": false,
@@ -3875,7 +3875,7 @@
     ]
    },
    "released": "2025-12-02T00:00:00Z",
-   "status": "ACTIVE",
+   "status": "LEGACY",
    "streaming": true,
    "system_role": true,
    "videos": []
@@ -3887,7 +3887,7 @@
    "customization": [],
    "default_max_tokens": null,
    "documents": [],
-   "eol": null,
+   "eol": "2027-03-30T08:00:00Z",
    "extended": null,
    "family": "Gemma 3",
    "guardrails": true,
@@ -3901,7 +3901,7 @@
     "TEXT",
     "IMAGE"
    ],
-   "legacy": null,
+   "legacy": "2026-09-30T08:00:00Z",
    "max_tokens": 131072,
    "name": "Gemma 3 27B PT",
    "no_sampling": false,
@@ -3944,7 +3944,7 @@
     ]
    },
    "released": "2025-12-02T00:00:00Z",
-   "status": "ACTIVE",
+   "status": "LEGACY",
    "streaming": true,
    "system_role": true,
    "videos": []
@@ -3956,7 +3956,7 @@
    "customization": [],
    "default_max_tokens": null,
    "documents": [],
-   "eol": null,
+   "eol": "2027-03-30T08:00:00Z",
    "extended": null,
    "family": "Gemma 3",
    "guardrails": true,
@@ -3970,7 +3970,7 @@
     "TEXT",
     "IMAGE"
    ],
-   "legacy": null,
+   "legacy": "2026-09-30T08:00:00Z",
    "max_tokens": 131072,
    "name": "Gemma 3 4B IT",
    "no_sampling": false,
@@ -4013,7 +4013,7 @@
     ]
    },
    "released": "2025-12-02T00:00:00Z",
-   "status": "ACTIVE",
+   "status": "LEGACY",
    "streaming": true,
    "system_role": true,
    "videos": []
@@ -4689,7 +4689,7 @@
    "customization": [],
    "default_max_tokens": null,
    "documents": [],
-   "eol": null,
+   "eol": "2027-03-30T08:00:00Z",
    "extended": null,
    "family": "MiniMax M2",
    "guardrails": true,
@@ -4697,7 +4697,7 @@
    "input": [
     "TEXT"
    ],
-   "legacy": null,
+   "legacy": "2026-09-30T08:00:00Z",
    "max_tokens": 409600,
    "name": "MiniMax M2",
    "no_sampling": false,
@@ -4740,7 +4740,7 @@
     ]
    },
    "released": "2025-12-02T00:00:00Z",
-   "status": "ACTIVE",
+   "status": "LEGACY",
    "streaming": true,
    "system_role": true,
    "videos": []
@@ -4752,7 +4752,7 @@
    "customization": [],
    "default_max_tokens": null,
    "documents": [],
-   "eol": null,
+   "eol": "2027-03-30T08:00:00Z",
    "extended": null,
    "family": "MiniMax M2.1",
    "guardrails": true,
@@ -4760,7 +4760,7 @@
    "input": [
     "TEXT"
    ],
-   "legacy": null,
+   "legacy": "2026-09-30T08:00:00Z",
    "max_tokens": 196608,
    "name": "MiniMax M2.1",
    "no_sampling": false,
@@ -4809,7 +4809,7 @@
     ]
    },
    "released": "2026-02-06T18:00:00Z",
-   "status": "ACTIVE",
+   "status": "LEGACY",
    "streaming": true,
    "system_role": true,
    "videos": []
@@ -4890,7 +4890,7 @@
    "customization": [],
    "default_max_tokens": null,
    "documents": [],
-   "eol": null,
+   "eol": "2027-03-30T08:00:00Z",
    "extended": null,
    "family": "Devstral 2",
    "guardrails": true,
@@ -4898,7 +4898,7 @@
    "input": [
     "TEXT"
    ],
-   "legacy": null,
+   "legacy": "2026-09-30T08:00:00Z",
    "max_tokens": 262144,
    "name": "Devstral 2 123B",
    "no_sampling": false,
@@ -4947,7 +4947,7 @@
     ]
    },
    "released": "2026-02-17T18:00:00Z",
-   "status": "ACTIVE",
+   "status": "LEGACY",
    "streaming": true,
    "system_role": true,
    "videos": []
@@ -5028,7 +5028,7 @@
    "customization": [],
    "default_max_tokens": null,
    "documents": [],
-   "eol": null,
+   "eol": "2027-04-25T08:00:00Z",
    "extended": null,
    "family": "Ministral 3",
    "guardrails": true,
@@ -5042,7 +5042,7 @@
     "TEXT",
     "IMAGE"
    ],
-   "legacy": null,
+   "legacy": "2026-10-25T08:00:00Z",
    "max_tokens": 262144,
    "name": "Ministral 14B 3.0",
    "no_sampling": false,
@@ -5085,7 +5085,7 @@
     ]
    },
    "released": "2025-12-02T00:00:00Z",
-   "status": "ACTIVE",
+   "status": "LEGACY",
    "streaming": true,
    "system_role": true,
    "videos": []
@@ -5097,7 +5097,7 @@
    "customization": [],
    "default_max_tokens": null,
    "documents": [],
-   "eol": null,
+   "eol": "2027-04-25T08:00:00Z",
    "extended": null,
    "family": "Ministral 3",
    "guardrails": true,
@@ -5111,7 +5111,7 @@
     "TEXT",
     "IMAGE"
    ],
-   "legacy": null,
+   "legacy": "2026-10-25T08:00:00Z",
    "max_tokens": 262144,
    "name": "Ministral 3B",
    "no_sampling": false,
@@ -5154,7 +5154,7 @@
     ]
    },
    "released": "2025-12-02T00:00:00Z",
-   "status": "ACTIVE",
+   "status": "LEGACY",
    "streaming": true,
    "system_role": true,
    "videos": []
@@ -5166,7 +5166,7 @@
    "customization": [],
    "default_max_tokens": null,
    "documents": [],
-   "eol": null,
+   "eol": "2027-04-25T08:00:00Z",
    "extended": null,
    "family": "Ministral 3",
    "guardrails": true,
@@ -5180,7 +5180,7 @@
     "TEXT",
     "IMAGE"
    ],
-   "legacy": null,
+   "legacy": "2026-10-25T08:00:00Z",
    "max_tokens": 262144,
    "name": "Ministral 3 8B",
    "no_sampling": false,
@@ -5223,7 +5223,7 @@
     ]
    },
    "released": "2025-12-02T00:00:00Z",
-   "status": "ACTIVE",
+   "status": "LEGACY",
    "streaming": true,
    "system_role": true,
    "videos": []
@@ -5627,7 +5627,7 @@
    "customization": [],
    "default_max_tokens": null,
    "documents": [],
-   "eol": null,
+   "eol": "2027-03-30T08:00:00Z",
    "extended": null,
    "family": "Voxtral",
    "guardrails": true,
@@ -5636,7 +5636,7 @@
     "SPEECH",
     "TEXT"
    ],
-   "legacy": null,
+   "legacy": "2026-09-30T08:00:00Z",
    "max_tokens": 32768,
    "name": "Voxtral Mini 3B 2507",
    "no_sampling": false,
@@ -5679,7 +5679,7 @@
     ]
    },
    "released": "2025-12-02T00:00:00Z",
-   "status": "ACTIVE",
+   "status": "LEGACY",
    "streaming": true,
    "system_role": true,
    "videos": []
@@ -5691,7 +5691,7 @@
    "customization": [],
    "default_max_tokens": null,
    "documents": [],
-   "eol": null,
+   "eol": "2027-03-30T08:00:00Z",
    "extended": null,
    "family": "Voxtral",
    "guardrails": true,
@@ -5700,7 +5700,7 @@
     "SPEECH",
     "TEXT"
    ],
-   "legacy": null,
+   "legacy": "2026-09-30T08:00:00Z",
    "max_tokens": 32768,
    "name": "Voxtral Small 24B 2507",
    "no_sampling": false,
@@ -5743,7 +5743,7 @@
     ]
    },
    "released": "2025-12-02T00:00:00Z",
-   "status": "ACTIVE",
+   "status": "LEGACY",
    "streaming": true,
    "system_role": true,
    "videos": []
@@ -5812,7 +5812,7 @@
    "customization": [],
    "default_max_tokens": null,
    "documents": [],
-   "eol": null,
+   "eol": "2027-04-25T08:00:00Z",
    "extended": null,
    "family": "Kimi K2.5",
    "guardrails": true,
@@ -5826,7 +5826,7 @@
     "TEXT",
     "IMAGE"
    ],
-   "legacy": null,
+   "legacy": "2026-10-25T08:00:00Z",
    "max_tokens": 262144,
    "name": "Kimi K2.5",
    "no_sampling": false,
@@ -5869,7 +5869,7 @@
     ]
    },
    "released": "2026-02-06T18:00:00Z",
-   "status": "ACTIVE",
+   "status": "LEGACY",
    "streaming": true,
    "system_role": true,
    "videos": []
@@ -6192,7 +6192,7 @@
    "customization": [],
    "default_max_tokens": null,
    "documents": [],
-   "eol": null,
+   "eol": "2027-03-30T08:00:00Z",
    "extended": null,
    "family": "Nemotron Nano V2 VL",
    "guardrails": true,
@@ -6206,7 +6206,7 @@
     "TEXT",
     "IMAGE"
    ],
-   "legacy": null,
+   "legacy": "2026-09-30T08:00:00Z",
    "max_tokens": 131072,
    "name": "NVIDIA Nemotron Nano 12B v2 VL BF16",
    "no_sampling": false,
@@ -6249,7 +6249,7 @@
     ]
    },
    "released": "2025-12-02T00:00:00Z",
-   "status": "ACTIVE",
+   "status": "LEGACY",
    "streaming": true,
    "system_role": true,
    "videos": []
@@ -6324,7 +6324,7 @@
    "customization": [],
    "default_max_tokens": null,
    "documents": [],
-   "eol": null,
+   "eol": "2027-03-30T08:00:00Z",
    "extended": null,
    "family": "Nemotron Nano V2",
    "guardrails": true,
@@ -6332,7 +6332,7 @@
    "input": [
     "TEXT"
    ],
-   "legacy": null,
+   "legacy": "2026-09-30T08:00:00Z",
    "max_tokens": 131072,
    "name": "NVIDIA Nemotron Nano 9B v2",
    "no_sampling": false,
@@ -6375,7 +6375,7 @@
     ]
    },
    "released": "2025-12-02T00:00:00Z",
-   "status": "ACTIVE",
+   "status": "LEGACY",
    "streaming": true,
    "system_role": true,
    "videos": []
@@ -8196,7 +8196,7 @@
    "customization": [],
    "default_max_tokens": null,
    "documents": [],
-   "eol": null,
+   "eol": "2027-03-30T08:00:00Z",
    "extended": null,
    "family": "Qwen3-Coder",
    "guardrails": true,
@@ -8204,7 +8204,7 @@
    "input": [
     "TEXT"
    ],
-   "legacy": null,
+   "legacy": "2026-09-30T08:00:00Z",
    "max_tokens": 262144,
    "name": "Qwen3-Coder-30B-A3B-Instruct",
    "no_sampling": false,
@@ -8253,7 +8253,7 @@
     ]
    },
    "released": "2025-09-15T00:00:00Z",
-   "status": "ACTIVE",
+   "status": "LEGACY",
    "streaming": true,
    "system_role": true,
    "videos": []
@@ -9852,7 +9852,7 @@
    "customization": [],
    "default_max_tokens": null,
    "documents": [],
-   "eol": null,
+   "eol": "2027-03-30T08:00:00Z",
    "extended": null,
    "family": "GLM 4.7",
    "guardrails": true,
@@ -9860,7 +9860,7 @@
    "input": [
     "TEXT"
    ],
-   "legacy": null,
+   "legacy": "2026-09-30T08:00:00Z",
    "max_tokens": 202752,
    "name": "GLM 4.7",
    "no_sampling": false,
@@ -9903,7 +9903,7 @@
     ]
    },
    "released": "2026-02-06T18:00:00Z",
-   "status": "ACTIVE",
+   "status": "LEGACY",
    "streaming": true,
    "system_role": true,
    "videos": []
@@ -9915,7 +9915,7 @@
    "customization": [],
    "default_max_tokens": null,
    "documents": [],
-   "eol": null,
+   "eol": "2027-03-30T08:00:00Z",
    "extended": null,
    "family": "GLM 4.7",
    "guardrails": true,
@@ -9923,7 +9923,7 @@
    "input": [
     "TEXT"
    ],
-   "legacy": null,
+   "legacy": "2026-09-30T08:00:00Z",
    "max_tokens": 202752,
    "name": "GLM 4.7 Flash",
    "no_sampling": false,
@@ -9972,7 +9972,7 @@
     ]
    },
    "released": "2026-02-06T18:00:00Z",
-   "status": "ACTIVE",
+   "status": "LEGACY",
    "streaming": true,
    "system_role": true,
    "videos": []
