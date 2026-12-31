@@ -38,23 +38,23 @@ Bedrock 모델을 리전마다 맨 모델 ID로 불러야 하는지, `apac.`나 
 
 | 리전 | 모델 | 맨 ID | 지역 profile | global profile만 |
 |---|---|---|---|---|
-| [us-east-1](https://kimnamu.github.io/aws-bedrock-model-support/region/us-east-1/) | 100 | 50 | 50 | 0 |
-| [us-east-2](https://kimnamu.github.io/aws-bedrock-model-support/region/us-east-2/) | 90 | 37 | 53 | 0 |
+| [us-east-1](https://kimnamu.github.io/aws-bedrock-model-support/region/us-east-1/) | 87 | 50 | 37 | 0 |
+| [us-east-2](https://kimnamu.github.io/aws-bedrock-model-support/region/us-east-2/) | 75 | 35 | 40 | 0 |
 | [us-west-1](https://kimnamu.github.io/aws-bedrock-model-support/region/us-west-1/) | 39 | 0 | 39 | 0 |
-| [us-west-2](https://kimnamu.github.io/aws-bedrock-model-support/region/us-west-2/) | 102 | 49 | 53 | 0 |
+| [us-west-2](https://kimnamu.github.io/aws-bedrock-model-support/region/us-west-2/) | 87 | 47 | 40 | 0 |
 | [ca-central-1](https://kimnamu.github.io/aws-bedrock-model-support/region/ca-central-1/) | 45 | 7 | 34 | 4 |
 | [sa-east-1](https://kimnamu.github.io/aws-bedrock-model-support/region/sa-east-1/) | 72 | 36 | 0 | 36 |
 | [eu-central-1](https://kimnamu.github.io/aws-bedrock-model-support/region/eu-central-1/) | 58 | 17 | 17 | 24 |
 | [eu-west-1](https://kimnamu.github.io/aws-bedrock-model-support/region/eu-west-1/) | 73 | 32 | 17 | 24 |
-| [eu-west-2](https://kimnamu.github.io/aws-bedrock-model-support/region/eu-west-2/) | 79 | 48 | 6 | 25 |
+| [eu-west-2](https://kimnamu.github.io/aws-bedrock-model-support/region/eu-west-2/) | 77 | 46 | 6 | 25 |
 | [eu-west-3](https://kimnamu.github.io/aws-bedrock-model-support/region/eu-west-3/) | 46 | 5 | 17 | 24 |
-| [eu-north-1](https://kimnamu.github.io/aws-bedrock-model-support/region/eu-north-1/) | 60 | 20 | 16 | 24 |
-| [ap-northeast-1](https://kimnamu.github.io/aws-bedrock-model-support/region/ap-northeast-1/) | 82 | 44 | 10 | 28 |
+| [eu-north-1](https://kimnamu.github.io/aws-bedrock-model-support/region/eu-north-1/) | 58 | 18 | 16 | 24 |
+| [ap-northeast-1](https://kimnamu.github.io/aws-bedrock-model-support/region/ap-northeast-1/) | 80 | 42 | 10 | 28 |
 | [ap-northeast-2](https://kimnamu.github.io/aws-bedrock-model-support/region/ap-northeast-2/) | 42 | 5 | 3 | 34 |
 | [ap-northeast-3](https://kimnamu.github.io/aws-bedrock-model-support/region/ap-northeast-3/) | 37 | 1 | 7 | 29 |
-| [ap-south-1](https://kimnamu.github.io/aws-bedrock-model-support/region/ap-south-1/) | 79 | 39 | 12 | 28 |
+| [ap-south-1](https://kimnamu.github.io/aws-bedrock-model-support/region/ap-south-1/) | 77 | 37 | 12 | 28 |
 | [ap-southeast-1](https://kimnamu.github.io/aws-bedrock-model-support/region/ap-southeast-1/) | 42 | 3 | 3 | 36 |
-| [ap-southeast-2](https://kimnamu.github.io/aws-bedrock-model-support/region/ap-southeast-2/) | 80 | 43 | 10 | 27 |
+| [ap-southeast-2](https://kimnamu.github.io/aws-bedrock-model-support/region/ap-southeast-2/) | 78 | 41 | 10 | 27 |
 
 ### Converse에서 거부되는 파라미터
 
@@ -80,7 +80,7 @@ us-east-1에서 파라미터마다 Converse 요청을 하나씩 보낸 결과입
 | Marengo Embed 3.0 | `twelvelabs.marengo-embed-3-0-v1:0` | 2026-09-22 | 2027-03-22 | AWS 문서 |
 | Pegasus v1.2 | `twelvelabs.pegasus-1-2-v1:0` | 2026-09-22 | 2027-03-22 | API |
 | DeepSeek-R1 | `deepseek.r1-v1:0` | 2026-09-30 | 2027-03-30 | API |
-| DeepSeek-V3.1 | `deepseek.v3-v1:0` | 2026-09-30 | 2027-03-30 | AWS 문서 |
+| DeepSeek-V3.1 | `deepseek.v3-v1:0` | 2026-09-30 | 2027-03-30 | API |
 | Devstral 2 123B | `mistral.devstral-2-123b` | 2026-09-30 | 2027-03-30 | AWS 문서 |
 | GLM 4.7 | `zai.glm-4.7` | 2026-09-30 | 2027-03-30 | AWS 문서 |
 | GLM 4.7 Flash | `zai.glm-4.7-flash` | 2026-09-30 | 2027-03-30 | AWS 문서 |

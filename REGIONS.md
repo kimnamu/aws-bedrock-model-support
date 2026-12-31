@@ -1,12 +1,12 @@
 # Which Bedrock model ID to call, by region
 
-Generated from [catalog.json](docs/data/catalog.json) at 2026-12-31T03:35:01Z. "in-region" means the bare model ID has on-demand throughput there; otherwise call the inference profile shown. Legacy models are left out. Search and per-model detail: [the site](https://kimnamu.github.io/aws-bedrock-model-support/).
+Generated from [catalog.json](docs/data/catalog.json) at 2026-12-31T08:35:01Z. "in-region" means the bare model ID has on-demand throughput there; otherwise call the inference profile shown. Legacy models are left out. Search and per-model detail: [the site](https://kimnamu.github.io/aws-bedrock-model-support/).
 
 [us-east-1](#us-east-1), [us-east-2](#us-east-2), [us-west-1](#us-west-1), [us-west-2](#us-west-2), [ca-central-1](#ca-central-1), [sa-east-1](#sa-east-1), [eu-central-1](#eu-central-1), [eu-west-1](#eu-west-1), [eu-west-2](#eu-west-2), [eu-west-3](#eu-west-3), [eu-north-1](#eu-north-1), [ap-northeast-1](#ap-northeast-1), [ap-northeast-2](#ap-northeast-2), [ap-northeast-3](#ap-northeast-3), [ap-south-1](#ap-south-1), [ap-southeast-1](#ap-southeast-1), [ap-southeast-2](#ap-southeast-2)
 
 ## us-east-1
 
-101 models.
+88 models.
 
 | Model | Provider | ID to call | Route |
 |---|---|---|---|
@@ -88,19 +88,6 @@ Generated from [catalog.json](docs/data/catalog.json) at 2026-12-31T03:35:01Z. "
 | Qwen3 VL 235B A22B | Qwen | `qwen.qwen3-vl-235b-a22b` | in-region |
 | Qwen3 32B (dense) | Qwen | `qwen.qwen3-32b-v1:0` | in-region |
 | Qwen3-Coder-30B-A3B-Instruct | Qwen | `qwen.qwen3-coder-30b-a3b-v1:0` | in-region |
-| Stable Image Conservative Upscale | Stability AI | `us.stability.stable-conservative-upscale-v1:0` | US profile |
-| Stable Image Control Sketch | Stability AI | `us.stability.stable-image-control-sketch-v1:0` | US profile |
-| Stable Image Control Structure | Stability AI | `us.stability.stable-image-control-structure-v1:0` | US profile |
-| Stable Image Creative Upscale | Stability AI | `us.stability.stable-creative-upscale-v1:0` | US profile |
-| Stable Image Erase Object | Stability AI | `us.stability.stable-image-erase-object-v1:0` | US profile |
-| Stable Image Fast Upscale | Stability AI | `us.stability.stable-fast-upscale-v1:0` | US profile |
-| Stable Image Inpaint | Stability AI | `us.stability.stable-image-inpaint-v1:0` | US profile |
-| Stable Image Outpaint | Stability AI | `us.stability.stable-outpaint-v1:0` | US profile |
-| Stable Image Remove Background | Stability AI | `us.stability.stable-image-remove-background-v1:0` | US profile |
-| Stable Image Search and Recolor | Stability AI | `us.stability.stable-image-search-recolor-v1:0` | US profile |
-| Stable Image Search and Replace | Stability AI | `us.stability.stable-image-search-replace-v1:0` | US profile |
-| Stable Image Style Guide | Stability AI | `us.stability.stable-image-style-guide-v1:0` | US profile |
-| Stable Image Style Transfer | Stability AI | `us.stability.stable-style-transfer-v1:0` | US profile |
 | Pegasus v1.5 | TwelveLabs | `us.twelvelabs.pegasus-1-5-v1:0` | US profile |
 | Marengo Embed 3.0 | TwelveLabs | `twelvelabs.marengo-embed-3-0-v1:0` | in-region |
 | Writer Palmyra Vision 7B | Writer | `writer.palmyra-vision-7b` | in-region |
@@ -114,7 +101,7 @@ Generated from [catalog.json](docs/data/catalog.json) at 2026-12-31T03:35:01Z. "
 
 ## us-east-2
 
-91 models.
+76 models.
 
 | Model | Provider | ID to call | Route |
 |---|---|---|---|
@@ -141,7 +128,6 @@ Generated from [catalog.json](docs/data/catalog.json) at 2026-12-31T03:35:01Z. "
 | Claude Haiku 4.5 | Anthropic | `us.anthropic.claude-haiku-4-5-20251001-v1:0` | US profile |
 | Embed v4 | Cohere | `us.cohere.embed-v4:0` | US profile |
 | DeepSeek V3.2 | DeepSeek | `deepseek.v3.2` | in-region |
-| DeepSeek-V3.1 | DeepSeek | `deepseek.v3-v1:0` | in-region |
 | Gemma 3 12B IT | Google | `google.gemma-3-12b-it` | in-region |
 | Gemma 3 27B PT | Google | `google.gemma-3-27b-it` | in-region |
 | Gemma 3 4B IT | Google | `google.gemma-3-4b-it` | in-region |
@@ -185,21 +171,7 @@ Generated from [catalog.json](docs/data/catalog.json) at 2026-12-31T03:35:01Z. "
 | Qwen3 VL 235B A22B | Qwen | `qwen.qwen3-vl-235b-a22b` | in-region |
 | Qwen3 235B A22B 2507 | Qwen | `qwen.qwen3-235b-a22b-2507-v1:0` | in-region |
 | Qwen3 32B (dense) | Qwen | `qwen.qwen3-32b-v1:0` | in-region |
-| Qwen3 Coder 480B A35B Instruct | Qwen | `qwen.qwen3-coder-480b-a35b-v1:0` | in-region |
 | Qwen3-Coder-30B-A3B-Instruct | Qwen | `qwen.qwen3-coder-30b-a3b-v1:0` | in-region |
-| Stable Image Conservative Upscale | Stability AI | `us.stability.stable-conservative-upscale-v1:0` | US profile |
-| Stable Image Control Sketch | Stability AI | `us.stability.stable-image-control-sketch-v1:0` | US profile |
-| Stable Image Control Structure | Stability AI | `us.stability.stable-image-control-structure-v1:0` | US profile |
-| Stable Image Creative Upscale | Stability AI | `us.stability.stable-creative-upscale-v1:0` | US profile |
-| Stable Image Erase Object | Stability AI | `us.stability.stable-image-erase-object-v1:0` | US profile |
-| Stable Image Fast Upscale | Stability AI | `us.stability.stable-fast-upscale-v1:0` | US profile |
-| Stable Image Inpaint | Stability AI | `us.stability.stable-image-inpaint-v1:0` | US profile |
-| Stable Image Outpaint | Stability AI | `us.stability.stable-outpaint-v1:0` | US profile |
-| Stable Image Remove Background | Stability AI | `us.stability.stable-image-remove-background-v1:0` | US profile |
-| Stable Image Search and Recolor | Stability AI | `us.stability.stable-image-search-recolor-v1:0` | US profile |
-| Stable Image Search and Replace | Stability AI | `us.stability.stable-image-search-replace-v1:0` | US profile |
-| Stable Image Style Guide | Stability AI | `us.stability.stable-image-style-guide-v1:0` | US profile |
-| Stable Image Style Transfer | Stability AI | `us.stability.stable-style-transfer-v1:0` | US profile |
 | Pegasus v1.5 | TwelveLabs | `us.twelvelabs.pegasus-1-5-v1:0` | US profile |
 | Writer Palmyra Vision 7B | Writer | `writer.palmyra-vision-7b` | in-region |
 | GLM 5.3 | Z.AI | `us.zai.glm-5.3` | US profile |
@@ -259,7 +231,7 @@ Generated from [catalog.json](docs/data/catalog.json) at 2026-12-31T03:35:01Z. "
 
 ## us-west-2
 
-103 models.
+88 models.
 
 | Model | Provider | ID to call | Route |
 |---|---|---|---|
@@ -295,7 +267,6 @@ Generated from [catalog.json](docs/data/catalog.json) at 2026-12-31T03:35:01Z. "
 | Embed Multilingual | Cohere | `cohere.embed-multilingual-v3` | in-region |
 | Rerank 3.5 | Cohere | `cohere.rerank-v3-5:0` | in-region |
 | DeepSeek V3.2 | DeepSeek | `deepseek.v3.2` | in-region |
-| DeepSeek-V3.1 | DeepSeek | `deepseek.v3-v1:0` | in-region |
 | Gemma 3 12B IT | Google | `google.gemma-3-12b-it` | in-region |
 | Gemma 3 27B PT | Google | `google.gemma-3-27b-it` | in-region |
 | Gemma 3 4B IT | Google | `google.gemma-3-4b-it` | in-region |
@@ -342,21 +313,7 @@ Generated from [catalog.json](docs/data/catalog.json) at 2026-12-31T03:35:01Z. "
 | Qwen3 VL 235B A22B | Qwen | `qwen.qwen3-vl-235b-a22b` | in-region |
 | Qwen3 235B A22B 2507 | Qwen | `qwen.qwen3-235b-a22b-2507-v1:0` | in-region |
 | Qwen3 32B (dense) | Qwen | `qwen.qwen3-32b-v1:0` | in-region |
-| Qwen3 Coder 480B A35B Instruct | Qwen | `qwen.qwen3-coder-480b-a35b-v1:0` | in-region |
 | Qwen3-Coder-30B-A3B-Instruct | Qwen | `qwen.qwen3-coder-30b-a3b-v1:0` | in-region |
-| Stable Image Conservative Upscale | Stability AI | `us.stability.stable-conservative-upscale-v1:0` | US profile |
-| Stable Image Control Sketch | Stability AI | `us.stability.stable-image-control-sketch-v1:0` | US profile |
-| Stable Image Control Structure | Stability AI | `us.stability.stable-image-control-structure-v1:0` | US profile |
-| Stable Image Creative Upscale | Stability AI | `us.stability.stable-creative-upscale-v1:0` | US profile |
-| Stable Image Erase Object | Stability AI | `us.stability.stable-image-erase-object-v1:0` | US profile |
-| Stable Image Fast Upscale | Stability AI | `us.stability.stable-fast-upscale-v1:0` | US profile |
-| Stable Image Inpaint | Stability AI | `us.stability.stable-image-inpaint-v1:0` | US profile |
-| Stable Image Outpaint | Stability AI | `us.stability.stable-outpaint-v1:0` | US profile |
-| Stable Image Remove Background | Stability AI | `us.stability.stable-image-remove-background-v1:0` | US profile |
-| Stable Image Search and Recolor | Stability AI | `us.stability.stable-image-search-recolor-v1:0` | US profile |
-| Stable Image Search and Replace | Stability AI | `us.stability.stable-image-search-replace-v1:0` | US profile |
-| Stable Image Style Guide | Stability AI | `us.stability.stable-image-style-guide-v1:0` | US profile |
-| Stable Image Style Transfer | Stability AI | `us.stability.stable-style-transfer-v1:0` | US profile |
 | Pegasus v1.5 | TwelveLabs | `us.twelvelabs.pegasus-1-5-v1:0` | US profile |
 | Writer Palmyra Vision 7B | Writer | `writer.palmyra-vision-7b` | in-region |
 | GLM 5.3 | Z.AI | `us.zai.glm-5.3` | US profile |
@@ -649,7 +606,7 @@ Generated from [catalog.json](docs/data/catalog.json) at 2026-12-31T03:35:01Z. "
 
 ## eu-west-2
 
-80 models.
+78 models.
 
 | Model | Provider | ID to call | Route |
 |---|---|---|---|
@@ -679,7 +636,6 @@ Generated from [catalog.json](docs/data/catalog.json) at 2026-12-31T03:35:01Z. "
 | Embed English | Cohere | `cohere.embed-english-v3` | in-region |
 | Embed Multilingual | Cohere | `cohere.embed-multilingual-v3` | in-region |
 | DeepSeek V3.2 | DeepSeek | `deepseek.v3.2` | in-region |
-| DeepSeek-V3.1 | DeepSeek | `deepseek.v3-v1:0` | in-region |
 | Gemma 3 12B IT | Google | `google.gemma-3-12b-it` | in-region |
 | Gemma 3 27B PT | Google | `google.gemma-3-27b-it` | in-region |
 | Gemma 3 4B IT | Google | `google.gemma-3-4b-it` | in-region |
@@ -723,7 +679,6 @@ Generated from [catalog.json](docs/data/catalog.json) at 2026-12-31T03:35:01Z. "
 | Qwen3 VL 235B A22B | Qwen | `qwen.qwen3-vl-235b-a22b` | in-region |
 | Qwen3 235B A22B 2507 | Qwen | `qwen.qwen3-235b-a22b-2507-v1:0` | in-region |
 | Qwen3 32B (dense) | Qwen | `qwen.qwen3-32b-v1:0` | in-region |
-| Qwen3 Coder 480B A35B Instruct | Qwen | `qwen.qwen3-coder-480b-a35b-v1:0` | in-region |
 | Qwen3-Coder-30B-A3B-Instruct | Qwen | `qwen.qwen3-coder-30b-a3b-v1:0` | in-region |
 | Pegasus v1.5 | TwelveLabs | `global.twelvelabs.pegasus-1-5-v1:0` | global profile |
 | GLM 5.3 | Z.AI | `global.zai.glm-5.3` | global profile |
@@ -790,7 +745,7 @@ Generated from [catalog.json](docs/data/catalog.json) at 2026-12-31T03:35:01Z. "
 
 ## eu-north-1
 
-61 models.
+59 models.
 
 | Model | Provider | ID to call | Route |
 |---|---|---|---|
@@ -819,7 +774,6 @@ Generated from [catalog.json](docs/data/catalog.json) at 2026-12-31T03:35:01Z. "
 | Claude Haiku 4.5 | Anthropic | `eu.anthropic.claude-haiku-4-5-20251001-v1:0` | EU profile |
 | Embed v4 | Cohere | `eu.cohere.embed-v4:0` | EU profile |
 | DeepSeek V3.2 | DeepSeek | `deepseek.v3.2` | in-region |
-| DeepSeek-V3.1 | DeepSeek | `deepseek.v3-v1:0` | in-region |
 | MiniMax M2.5 | MiniMax | `minimax.minimax-m2.5` | in-region |
 | MiniMax M2.1 | MiniMax | `minimax.minimax-m2.1` | in-region |
 | Devstral 2 123B | Mistral AI | `mistral.devstral-2-123b` | in-region |
@@ -845,7 +799,6 @@ Generated from [catalog.json](docs/data/catalog.json) at 2026-12-31T03:35:01Z. "
 | gpt-oss-20b | OpenAI | `openai.gpt-oss-20b-1:0` | in-region |
 | Qwen3 235B A22B 2507 | Qwen | `qwen.qwen3-235b-a22b-2507-v1:0` | in-region |
 | Qwen3 32B (dense) | Qwen | `qwen.qwen3-32b-v1:0` | in-region |
-| Qwen3 Coder 480B A35B Instruct | Qwen | `qwen.qwen3-coder-480b-a35b-v1:0` | in-region |
 | Qwen3-Coder-30B-A3B-Instruct | Qwen | `qwen.qwen3-coder-30b-a3b-v1:0` | in-region |
 | Pegasus v1.5 | TwelveLabs | `global.twelvelabs.pegasus-1-5-v1:0` | global profile |
 | GLM 5.3 | Z.AI | `global.zai.glm-5.3` | global profile |
@@ -858,7 +811,7 @@ Generated from [catalog.json](docs/data/catalog.json) at 2026-12-31T03:35:01Z. "
 
 ## ap-northeast-1
 
-83 models.
+81 models.
 
 | Model | Provider | ID to call | Route |
 |---|---|---|---|
@@ -892,7 +845,6 @@ Generated from [catalog.json](docs/data/catalog.json) at 2026-12-31T03:35:01Z. "
 | Embed Multilingual | Cohere | `cohere.embed-multilingual-v3` | in-region |
 | Rerank 3.5 | Cohere | `cohere.rerank-v3-5:0` | in-region |
 | DeepSeek V3.2 | DeepSeek | `deepseek.v3.2` | in-region |
-| DeepSeek-V3.1 | DeepSeek | `deepseek.v3-v1:0` | in-region |
 | Gemma 3 12B IT | Google | `google.gemma-3-12b-it` | in-region |
 | Gemma 3 27B PT | Google | `google.gemma-3-27b-it` | in-region |
 | Gemma 3 4B IT | Google | `google.gemma-3-4b-it` | in-region |
@@ -935,7 +887,6 @@ Generated from [catalog.json](docs/data/catalog.json) at 2026-12-31T03:35:01Z. "
 | Qwen3 VL 235B A22B | Qwen | `qwen.qwen3-vl-235b-a22b` | in-region |
 | Qwen3 235B A22B 2507 | Qwen | `qwen.qwen3-235b-a22b-2507-v1:0` | in-region |
 | Qwen3 32B (dense) | Qwen | `qwen.qwen3-32b-v1:0` | in-region |
-| Qwen3 Coder 480B A35B Instruct | Qwen | `qwen.qwen3-coder-480b-a35b-v1:0` | in-region |
 | Qwen3-Coder-30B-A3B-Instruct | Qwen | `qwen.qwen3-coder-30b-a3b-v1:0` | in-region |
 | Pegasus v1.5 | TwelveLabs | `global.twelvelabs.pegasus-1-5-v1:0` | global profile |
 | GLM 5.3 | Z.AI | `global.zai.glm-5.3` | global profile |
@@ -1043,7 +994,7 @@ Generated from [catalog.json](docs/data/catalog.json) at 2026-12-31T03:35:01Z. "
 
 ## ap-south-1
 
-80 models.
+78 models.
 
 | Model | Provider | ID to call | Route |
 |---|---|---|---|
@@ -1073,7 +1024,6 @@ Generated from [catalog.json](docs/data/catalog.json) at 2026-12-31T03:35:01Z. "
 | Embed English | Cohere | `cohere.embed-english-v3` | in-region |
 | Embed Multilingual | Cohere | `cohere.embed-multilingual-v3` | in-region |
 | DeepSeek V3.2 | DeepSeek | `deepseek.v3.2` | in-region |
-| DeepSeek-V3.1 | DeepSeek | `deepseek.v3-v1:0` | in-region |
 | Gemma 3 12B IT | Google | `google.gemma-3-12b-it` | in-region |
 | Gemma 3 27B PT | Google | `google.gemma-3-27b-it` | in-region |
 | Gemma 3 4B IT | Google | `google.gemma-3-4b-it` | in-region |
@@ -1117,7 +1067,6 @@ Generated from [catalog.json](docs/data/catalog.json) at 2026-12-31T03:35:01Z. "
 | Qwen3 VL 235B A22B | Qwen | `qwen.qwen3-vl-235b-a22b` | in-region |
 | Qwen3 235B A22B 2507 | Qwen | `qwen.qwen3-235b-a22b-2507-v1:0` | in-region |
 | Qwen3 32B (dense) | Qwen | `qwen.qwen3-32b-v1:0` | in-region |
-| Qwen3 Coder 480B A35B Instruct | Qwen | `qwen.qwen3-coder-480b-a35b-v1:0` | in-region |
 | Qwen3-Coder-30B-A3B-Instruct | Qwen | `qwen.qwen3-coder-30b-a3b-v1:0` | in-region |
 | Pegasus v1.5 | TwelveLabs | `global.twelvelabs.pegasus-1-5-v1:0` | global profile |
 | GLM 5.3 | Z.AI | `global.zai.glm-5.3` | global profile |
@@ -1180,7 +1129,7 @@ Generated from [catalog.json](docs/data/catalog.json) at 2026-12-31T03:35:01Z. "
 
 ## ap-southeast-2
 
-81 models.
+79 models.
 
 | Model | Provider | ID to call | Route |
 |---|---|---|---|
@@ -1210,7 +1159,6 @@ Generated from [catalog.json](docs/data/catalog.json) at 2026-12-31T03:35:01Z. "
 | Embed English | Cohere | `cohere.embed-english-v3` | in-region |
 | Embed Multilingual | Cohere | `cohere.embed-multilingual-v3` | in-region |
 | DeepSeek V3.2 | DeepSeek | `deepseek.v3.2` | in-region |
-| DeepSeek-V3.1 | DeepSeek | `deepseek.v3-v1:0` | in-region |
 | Gemma 3 12B IT | Google | `google.gemma-3-12b-it` | in-region |
 | Gemma 3 27B PT | Google | `google.gemma-3-27b-it` | in-region |
 | Gemma 3 4B IT | Google | `google.gemma-3-4b-it` | in-region |
@@ -1255,7 +1203,6 @@ Generated from [catalog.json](docs/data/catalog.json) at 2026-12-31T03:35:01Z. "
 | Qwen3 VL 235B A22B | Qwen | `qwen.qwen3-vl-235b-a22b` | in-region |
 | Qwen3 235B A22B 2507 | Qwen | `qwen.qwen3-235b-a22b-2507-v1:0` | in-region |
 | Qwen3 32B (dense) | Qwen | `qwen.qwen3-32b-v1:0` | in-region |
-| Qwen3 Coder 480B A35B Instruct | Qwen | `qwen.qwen3-coder-480b-a35b-v1:0` | in-region |
 | Qwen3-Coder-30B-A3B-Instruct | Qwen | `qwen.qwen3-coder-30b-a3b-v1:0` | in-region |
 | Pegasus v1.5 | TwelveLabs | `global.twelvelabs.pegasus-1-5-v1:0` | global profile |
 | GLM 5.3 | Z.AI | `global.zai.glm-5.3` | global profile |
