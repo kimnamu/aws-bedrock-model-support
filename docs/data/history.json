@@ -1,6 +1,6 @@
 {
 "baseline": "2026-01-26T13:20Z",
-"last_commit": "2013a937745a132f97816b0c468944cf9fbb732e",
+"last_commit": "3cafb897c6e2c22996008243761a7d36a1145bd1",
 "events": [
 {
 "t": "2026-02-03T03:10Z",
@@ -3573,6 +3573,30 @@
 "provider": "Moonshot AI",
 "added": [
 "us-west-2"
+],
+"removed": []
+},
+{
+"t": "2026-12-31T20:36Z",
+"model": "moonshotai.kimi-k3.2-flash",
+"provider": "Moonshot AI",
+"added": [
+"ap-northeast-1",
+"ap-northeast-2",
+"ap-northeast-3",
+"ap-south-1",
+"ap-southeast-1",
+"ap-southeast-2",
+"ca-central-1",
+"eu-central-1",
+"eu-north-1",
+"eu-west-1",
+"eu-west-2",
+"eu-west-3",
+"sa-east-1",
+"us-east-1",
+"us-east-2",
+"us-west-1"
 ],
 "removed": []
 }
