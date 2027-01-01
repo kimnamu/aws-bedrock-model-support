@@ -22,8 +22,8 @@
   <div class="wrap">
     <div class="brand">
       <h1>Bedrock Model Explorer</h1>
-      <p class="tag">Which model, which region, which ID to call. Built from the public Bedrock <code>ListFoundationModels</code> and <code>ListInferenceProfiles</code> APIs.</p>
-      <p class="tag"><a href="https://github.com/kimnamu/aws-bedrock-model-support">Star on GitHub</a> · <a href="latency/">Latency by region</a> · <a href="region/">Model IDs by region</a> · <a href="model/">by model</a></p>
+      <p class="tag">Which model, which region, which ID to call, and when it stops working. Checked hourly against the public Bedrock APIs.</p>
+      <nav class="links" aria-label="More pages"><a href="latency/">Latency by region</a> <a href="region/">IDs by region</a> <a href="model/">IDs by model</a> <a href="https://github.com/kimnamu/aws-bedrock-model-support">Star on GitHub</a></nav>
     </div>
     <label class="myregion">My region
       <select id="region" aria-label="My region"></select>
@@ -32,27 +32,36 @@
 </header>
 
 <main class="wrap">
-  <section class="tiles" id="tiles" aria-label="Summary"></section>
-
-  <section class="card quick" aria-labelledby="q-title">
-    <h2 id="q-title">Which model ID do I call?</h2>
-    <div class="quick-row">
-      <input id="q-model" list="model-list" placeholder="Type a model, e.g. Claude Opus 5.5 or gpt-6" autocomplete="off" aria-label="Model">
-      <datalist id="model-list"></datalist>
-      <span class="from">from <b id="q-region-label"></b></span>
-    </div>
+  <section class="quick" aria-labelledby="q-title">
+    <h2 id="q-title">Which model ID do I call from <span id="q-region-label"></span>?</h2>
+    <input id="q-model" list="model-list" placeholder="Type a model, e.g. Claude Opus 5.6 or gpt-6" autocomplete="off" aria-labelledby="q-title">
+    <datalist id="model-list"></datalist>
     <div id="q-answer" class="q-answer" aria-live="polite"></div>
   </section>
 
-  <nav class="tabs" role="tablist">
-    <button role="tab" data-tab="models" aria-selected="true">Models</button>
-    <button role="tab" data-tab="params">What each model accepts</button>
-    <button role="tab" data-tab="regions">Region map</button>
-    <button role="tab" data-tab="new">What's new</button>
-    <button role="tab" data-tab="lifecycle">Retiring</button>
-  </nav>
+  <section class="card" aria-labelledby="b-title">
+    <div class="b-head">
+      <h2 id="b-title" tabindex="-1">My board</h2>
+      <div class="b-tools"><span id="b-regs" class="chips"></span><select id="b-add" aria-label="Add a region to the board"></select><button class="btn" id="b-share" data-act="share" hidden>Copy board link</button></div>
+    </div>
+    <p id="b-lead" class="sub"></p>
+    <p id="b-warn" class="warnbox" hidden></p>
+    <div id="board" class="table-wrap"></div>
+    <p class="legend" aria-hidden="true"><i class="key r-act"></i> active <i class="key r-leg"></i> Legacy <i class="key r-ext"></i> extended access <i class="key r-end"></i> end of life</p>
+    <p id="b-note" class="sub"></p>
+  </section>
 
-  <section id="tab-models" class="tab">
+  <section class="strip" id="strip" aria-label="Summary"></section>
+
+  <div class="tabs" role="tablist" aria-label="Views">
+    <button role="tab" id="t-models" aria-controls="tab-models" data-tab="models" aria-selected="true">Models</button>
+    <button role="tab" id="t-params" aria-controls="tab-params" data-tab="params">What each model accepts</button>
+    <button role="tab" id="t-regions" aria-controls="tab-regions" data-tab="regions">Region map</button>
+    <button role="tab" id="t-new" aria-controls="tab-new" data-tab="new">What's new</button>
+    <button role="tab" id="t-lifecycle" aria-controls="tab-lifecycle" data-tab="lifecycle">Retiring</button>
+  </div>
+
+  <section id="tab-models" class="tab" role="tabpanel" aria-labelledby="t-models">
     <div class="filters">
       <input id="search" type="search" placeholder="Search name or ID" aria-label="Search models">
       <select id="provider" aria-label="Provider"><option value="">All providers</option></select>
@@ -62,7 +71,7 @@
     <div class="table-wrap"><table class="models" id="models"></table></div>
   </section>
 
-  <section id="tab-params" class="tab" hidden>
+  <section id="tab-params" class="tab" role="tabpanel" aria-labelledby="t-params" hidden>
     <div class="filters">
       <select id="p-provider" aria-label="Provider"><option value="">All providers</option></select>
       <span class="legend"><span class="cell od" aria-hidden="true">✓</span> not rejected <span class="cell bad" aria-hidden="true">✕</span> rejected (hover for the error)</span>
@@ -71,7 +80,7 @@
     <div class="table-wrap map-wrap"><table class="map params" id="params"></table></div>
   </section>
 
-  <section id="tab-regions" class="tab" hidden>
+  <section id="tab-regions" class="tab" role="tabpanel" aria-labelledby="t-regions" hidden>
     <div class="filters">
       <select id="map-provider" aria-label="Provider"><option value="">All providers</option></select>
       <label class="chk"><input type="checkbox" id="map-legacy"> include legacy</label>
@@ -80,32 +89,41 @@
     <div class="table-wrap map-wrap"><table class="map" id="map"></table></div>
   </section>
 
-  <section id="tab-new" class="tab" hidden>
+  <section id="tab-new" class="tab" role="tabpanel" aria-labelledby="t-new" hidden>
     <div class="filters">
       <select id="new-window" aria-label="Time window"><option value="30">Last 30 days</option><option value="90" selected>Last 90 days</option><option value="365">Last 12 months</option></select>
     </div>
     <ol class="feed" id="feed"></ol>
   </section>
 
-  <section id="tab-lifecycle" class="tab" hidden>
-    <p class="sub">Models AWS has marked <b>Legacy</b>. After end of life, calls fail. Sorted by what ends first.</p>
+  <section id="tab-lifecycle" class="tab" role="tabpanel" aria-labelledby="t-lifecycle" hidden>
+    <div class="filters">
+      <select id="life-provider" aria-label="Provider"><option value="">All providers</option></select>
+      <label class="chk"><input type="checkbox" id="life-here"> only my region</label>
+      <label class="chk"><input type="checkbox" id="life-ended"> show ended</label>
+    </div>
+    <p class="count" id="life-count"></p>
+    <p class="sub">After end of life, calls fail and AWS does not move you to a newer model. Dates can differ by region. During extended access the provider can raise the price.</p>
+    <p class="warnbox" id="life-warn"></p>
     <div class="table-wrap"><table class="models" id="life"></table></div>
   </section>
 </main>
 
 <dialog id="detail" aria-labelledby="d-title">
   <div class="d-head">
+    <span id="d-pin"></span>
     <div><h2 id="d-title"></h2><p id="d-sub" class="sub"></p></div>
     <button class="close" id="d-close" aria-label="Close">✕</button>
   </div>
   <div id="d-body"></div>
 </dialog>
 
+<p id="say" class="vh" role="status"></p>
 <footer class="wrap foot">
   <p id="freshness"></p>
   <p>Independent community project, not an official AWS page. Covers regions open to the account that runs the collector; opt-in regions are listed as skipped. Data as JSON:
-    <a href="data/catalog.json">catalog.json</a> · <a href="data/history.json">history.json</a> · <a href="data/lifecycle.json">lifecycle.json</a> (AWS docs lifecycle table) ·
-    <a href="https://github.com/kimnamu/aws-bedrock-model-support">GitHub</a> (issues welcome).</p>
+    <a href="data/catalog.json">catalog.json</a>, <a href="data/history.json">history.json</a>, <a href="data/lifecycle.json">lifecycle.json</a> (AWS docs lifecycle table), <a href="data/quotas.json">quotas.json</a>.
+    Issues welcome on <a href="https://github.com/kimnamu/aws-bedrock-model-support">GitHub</a>.</p>
 </footer>
 <script src="app.js"></script>
 </body>

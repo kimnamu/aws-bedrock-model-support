@@ -141,7 +141,9 @@ On older Claude Code, run `/plugin marketplace add kimnamu/aws-bedrock-model-sup
 
 [![Bedrock model explorer](explorer.png)](https://kimnamu.github.io/aws-bedrock-model-support/)
 
-Search and filter every model, see where each inference profile routes from your region, compare what each model accepts, and follow region changes since January 2026. A model and region can go in the URL, for example [Claude Opus 5.5 from eu-central-1](https://kimnamu.github.io/aws-bedrock-model-support/#model=anthropic.claude-opus-5-5&region=eu-central-1).
+Pin the models and regions you look after and the board shows, for each one, the ID to call, how long it has left, the AWS default quota and the Converse parameters it rejects. Pins stay in your browser, with no account; "Copy board link" gives a link your team can open.
+
+Below the board you can search and filter every model, compare what each model accepts, follow region changes since January 2026, and see end-of-life dates by region. Region, tab and filters are kept in the URL, so a bookmark reopens the same view, for example [models that end in ap-northeast-2](https://kimnamu.github.io/aws-bedrock-model-support/#region=ap-northeast-2&tab=lifecycle&ends-here=1) or [Claude Opus 5.6 from eu-central-1](https://kimnamu.github.io/aws-bedrock-model-support/#region=eu-central-1&model=anthropic.claude-opus-5-6).
 
 ## Where the data comes from
 
