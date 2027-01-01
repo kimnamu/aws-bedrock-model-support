@@ -58,15 +58,15 @@ Active models callable from each region, by the route the table above would pick
 
 ### Converse parameters that get rejected
 
-One Converse request per parameter from us-east-1, 2026-12-31. Accepted only means the API returned no error. Per model: [probes.json](https://kimnamu.github.io/aws-bedrock-model-support/data/probes.json) or the model pages.
+One Converse request per parameter from us-east-1, 2027-01-01. Accepted only means the API returned no error. Per model: [probes.json](https://kimnamu.github.io/aws-bedrock-model-support/data/probes.json) or the model pages.
 
 | Parameter | Rejected by | Models |
 |---|---|---|
-| `temperature`, `topP` | — | 26 of 69 |
-| forced `toolChoice` | Claude Fable 5.1, Claude Fable 5.2, Claude Opus 5.5, Claude Opus 5.6, Claude Sonnet 5.5, Claude Sonnet 5.6, Writer Palmyra Vision 7B | 7 of 69 |
-| assistant prefill | Claude Fable 5, Claude Fable 5.1, Claude Fable 5.2, Claude Haiku 5.5, Claude Opus 4.6, Claude Opus 4.7, Claude Opus 4.8, Claude Opus 5, Claude Opus 5.5, Claude Opus 5.6, Claude Sonnet 4.6, Claude Sonnet 5, Claude Sonnet 5.5, Claude Sonnet 5.6, Devstral 2 123B, Magistral Small 2509, Ministral 14B 3.0, Ministral 3 8B, Ministral 3B, Mistral Large (24.02), Mistral Large 3, Mistral Small (24.02), Pixtral Large (25.02), Voxtral Mini 3B 2507, Voxtral Small 24B 2507 | 25 of 69 |
-| `cachePoint` | — | 40 of 69 |
-| `stopSequences` | — | 47 of 69 |
+| `temperature`, `topP` | — | 26 of 51 |
+| forced `toolChoice` | Claude Fable 5.1, Claude Fable 5.2, Claude Opus 5.5, Claude Opus 5.6, Claude Sonnet 5.5, Claude Sonnet 5.6, Writer Palmyra Vision 7B | 7 of 51 |
+| assistant prefill | Claude Fable 5, Claude Fable 5.1, Claude Fable 5.2, Claude Haiku 5.5, Claude Opus 4.6, Claude Opus 4.7, Claude Opus 4.8, Claude Opus 5, Claude Opus 5.5, Claude Opus 5.6, Claude Sonnet 4.6, Claude Sonnet 5, Claude Sonnet 5.5, Claude Sonnet 5.6, Magistral Small 2509, Mistral Large (24.02), Mistral Large 3, Mistral Small (24.02), Pixtral Large (25.02) | 19 of 51 |
+| `cachePoint` | DeepSeek V3.2, GPT 5.4, GPT 5.5, GPT OSS Safeguard 120B, GPT OSS Safeguard 20B, Grok 4.6, Grok 4.7, Magistral Small 2509, MiniMax M2.5, Mistral Large (24.02), Mistral Large 3, Mistral Small (24.02), NVIDIA Nemotron 3 Super 120B A12B, Nemotron Nano 3 30B, Pixtral Large (25.02), Qwen3 32B (dense), Qwen3 Coder Next, Qwen3 Next 80B A3B, Qwen3 VL 235B A22B, Writer Palmyra Vision 7B, gpt-oss-120b, gpt-oss-20b | 22 of 51 |
+| `stopSequences` | — | 29 of 51 |
 
 ### Retiring
 
