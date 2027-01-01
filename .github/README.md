@@ -38,23 +38,23 @@ Active models callable from each region, by the route the table above would pick
 
 | Region | Models | Bare ID | Geo profile | Global profile only |
 |---|---|---|---|---|
-| [us-east-1](https://kimnamu.github.io/aws-bedrock-model-support/region/us-east-1/) | 71 | 33 | 38 | 0 |
-| [us-east-2](https://kimnamu.github.io/aws-bedrock-model-support/region/us-east-2/) | 59 | 18 | 41 | 0 |
+| [us-east-1](https://kimnamu.github.io/aws-bedrock-model-support/region/us-east-1/) | 70 | 32 | 38 | 0 |
+| [us-east-2](https://kimnamu.github.io/aws-bedrock-model-support/region/us-east-2/) | 58 | 17 | 41 | 0 |
 | [us-west-1](https://kimnamu.github.io/aws-bedrock-model-support/region/us-west-1/) | 40 | 0 | 40 | 0 |
-| [us-west-2](https://kimnamu.github.io/aws-bedrock-model-support/region/us-west-2/) | 71 | 30 | 41 | 0 |
+| [us-west-2](https://kimnamu.github.io/aws-bedrock-model-support/region/us-west-2/) | 70 | 29 | 41 | 0 |
 | [ca-central-1](https://kimnamu.github.io/aws-bedrock-model-support/region/ca-central-1/) | 46 | 7 | 35 | 4 |
-| [sa-east-1](https://kimnamu.github.io/aws-bedrock-model-support/region/sa-east-1/) | 56 | 19 | 0 | 37 |
+| [sa-east-1](https://kimnamu.github.io/aws-bedrock-model-support/region/sa-east-1/) | 55 | 18 | 0 | 37 |
 | [eu-central-1](https://kimnamu.github.io/aws-bedrock-model-support/region/eu-central-1/) | 55 | 13 | 17 | 25 |
 | [eu-west-1](https://kimnamu.github.io/aws-bedrock-model-support/region/eu-west-1/) | 59 | 17 | 17 | 25 |
-| [eu-west-2](https://kimnamu.github.io/aws-bedrock-model-support/region/eu-west-2/) | 61 | 29 | 6 | 26 |
+| [eu-west-2](https://kimnamu.github.io/aws-bedrock-model-support/region/eu-west-2/) | 60 | 28 | 6 | 26 |
 | [eu-west-3](https://kimnamu.github.io/aws-bedrock-model-support/region/eu-west-3/) | 47 | 5 | 17 | 25 |
-| [eu-north-1](https://kimnamu.github.io/aws-bedrock-model-support/region/eu-north-1/) | 53 | 12 | 16 | 25 |
-| [ap-northeast-1](https://kimnamu.github.io/aws-bedrock-model-support/region/ap-northeast-1/) | 64 | 25 | 10 | 29 |
+| [eu-north-1](https://kimnamu.github.io/aws-bedrock-model-support/region/eu-north-1/) | 52 | 11 | 16 | 25 |
+| [ap-northeast-1](https://kimnamu.github.io/aws-bedrock-model-support/region/ap-northeast-1/) | 63 | 24 | 10 | 29 |
 | [ap-northeast-2](https://kimnamu.github.io/aws-bedrock-model-support/region/ap-northeast-2/) | 43 | 5 | 3 | 35 |
 | [ap-northeast-3](https://kimnamu.github.io/aws-bedrock-model-support/region/ap-northeast-3/) | 38 | 1 | 7 | 30 |
-| [ap-south-1](https://kimnamu.github.io/aws-bedrock-model-support/region/ap-south-1/) | 61 | 20 | 12 | 29 |
+| [ap-south-1](https://kimnamu.github.io/aws-bedrock-model-support/region/ap-south-1/) | 60 | 19 | 12 | 29 |
 | [ap-southeast-1](https://kimnamu.github.io/aws-bedrock-model-support/region/ap-southeast-1/) | 43 | 3 | 3 | 37 |
-| [ap-southeast-2](https://kimnamu.github.io/aws-bedrock-model-support/region/ap-southeast-2/) | 62 | 24 | 10 | 28 |
+| [ap-southeast-2](https://kimnamu.github.io/aws-bedrock-model-support/region/ap-southeast-2/) | 61 | 23 | 10 | 28 |
 
 ### Converse parameters that get rejected
 
@@ -96,8 +96,6 @@ The 12 soonest end-of-life dates, from the API or, when the API still says activ
 | Claude Sonnet 5.6 | `anthropic.claude-sonnet-5-6` | 2026-12-21 | 17 |
 | GPT-6.3 Astra | `openai.gpt-6.3-astra` | 2026-12-10 | 17 |
 | Ergo 1.0 | `amazon.ergo-1.0` | 2026-12-01 | 17 |
-| GPT-6.2 Astra | `openai.gpt-6.2-astra` | 2026-11-16 | 17 |
-| GPT-6.2 Sol | `openai.gpt-6.2-sol` | 2026-11-16 | 17 |
 
 <!-- generated:end -->
 

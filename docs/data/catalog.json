@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T23:35:01Z",
+ "generated_at": "2027-01-01T20:35:01Z",
  "models": {
   "amazon.ergo-1.0": {
    "batch": true,
@@ -9984,7 +9984,7 @@
    "customization": [],
    "default_max_tokens": null,
    "documents": [],
-   "eol": null,
+   "eol": "2027-04-25T08:00:00Z",
    "extended": null,
    "family": "GLM 5",
    "guardrails": true,
@@ -9992,7 +9992,7 @@
    "input": [
     "TEXT"
    ],
-   "legacy": null,
+   "legacy": "2026-10-25T08:00:00Z",
    "max_tokens": 202752,
    "name": "GLM 5",
    "no_sampling": false,
@@ -10035,7 +10035,7 @@
     ]
    },
    "released": "2026-03-18T17:00:00Z",
-   "status": "ACTIVE",
+   "status": "LEGACY",
    "streaming": true,
    "system_role": true,
    "videos": []
